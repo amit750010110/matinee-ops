@@ -253,7 +253,7 @@ it cannot call the model. Record `evals/answers/candidate.json` yourself and com
 
 ## One door to every language model
 
-Every call goes through `src/booth/gateway.py`. A test fails if another module in `src/booth` opens an address.
+Every call goes through `src/booth/gateway.py`. A test fails if another module in `src/booth` uses `urllib.request`.
 
 `gateway.py` needs PyYAML, so `requirements.lock` has one more package: install from it again.
 

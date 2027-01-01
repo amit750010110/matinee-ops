@@ -38,7 +38,7 @@ A person runs it.
 
 Deletion is a job with a check:
 
-    python -m src.booth.forget VIEWER_ID APP_ID --who daniel delete, then count again
+    python -m src.booth.forget VIEWER_ID APP_ID --who daniel     delete, then count again
     python -m src.booth.forget --check                       has anyone deleted come back?
 
 Never write a real id in a document: the first run found ours in three of them.
@@ -63,7 +63,8 @@ Read from each installed package's own metadata, 2027-01-01.
 
 ## One month's bill
 
-The hours, prices and shares are made up. Rs 300 for each leaver reached is Phase 13's assumption.
+The hours, prices and shares are made up. Rs 300 for each leaver reached is Phase 13's assumption, and churn's worth
+counts them against sending no offers at all.
 An hour is Rs 1,500. The shared Rs 18,900 (platform care Rs 12,000, machine Rs 6,000, storage Rs 900) is
 split by use: churn 20%, tagger 10%, usher 70%.
 
