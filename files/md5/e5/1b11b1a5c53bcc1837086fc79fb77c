@@ -1,0 +1,2001 @@
+viewer,household,plan,fee,profiles,age,city,device,signup_date,hours_watched,days_since_visit,support_tickets,payment_failures,promo_code,cancel_reason,cancelled
+V120001,H00001,Basic,249,1,20,Hyderabad,phone,2026-01-25,12.8,4,0,0,,,0
+V120002,H00002,Premium,649,2,43,Pune,smart-tv,2024-08-22,18.2,28,1,0,,nothing new to watch,1
+V120003,H00003,Mobile,179,1,16,Dubai,phone,2021-01-10,0.0,9,2,0,,,0
+V120004,H00004,Mobile,179,2,39,Bengaluru,phone,2026-07-16,25.8,4,0,0,,,0
+V120005,H00005,Mobile,179,1,36,Delhi,smart-tv,2024-07-14,2.5,15,0,0,,,0
+V120006,H00006,Premium,649,3,39,Delhi,smart-tv,2024-12-13,41.8,5,1,0,,,0
+V120007,H00007,Mobile,179,1,26,Delhi,smart-tv,2021-01-10,13.9,6,0,0,,,0
+V120008,H00008,Premium,649,1,19,Dubai,laptop,2024-03-22,49.0,9,0,0,,,0
+V120009,H00009,Basic,249,3,16,Mumbai,phone,2025-12-06,19.5,18,0,0,,,0
+V120010,H00010,Mobile,179,1,36,Bengaluru,laptop,2025-07-25,7.8,0,0,0,,,0
+V120011,H00011,Basic,249,1,26,Mumbai,smart-tv,2026-08-25,22.2,3,0,0,DIWALI25,,0
+V120012,H00012,Premium,649,2,41,Bengaluru,tablet,2025-01-21,40.6,0,0,0,,,0
+V120013,H00013,Mobile,179,1,35,Delhi,phone,2021-10-23,8.4,17,0,0,,,0
+V120014,H00014,Mobile,179,1,25,Pune,smart-tv,2026-10-01,9.3,4,0,0,,,0
+V120015,H00014,Basic,249,2,20,Pune,smart-tv,2026-01-30,18.3,7,0,0,,,0
+V120016,H00015,Mobile,179,2,31,Dubai,phone,2025-03-09,0.0,15,0,0,,,0
+V120017,H00016,Mobile,179,1,26,Lisbon,smart-tv,2023-07-12,11.4,8,1,0,,,0
+V120018,H00017,Mobile,179,1,39,Bengaluru,tablet,2026-08-26,,2,1,0,,,0
+V120019,H00018,Mobile,179,2,31,Pune,laptop,2026-02-08,,3,1,0,,,0
+V120020,H00019,Mobile,179,2,21,Pune,smart-tv,2026-11-27,9.0,2,0,1,,,0
+V120021,H00020,Mobile,179,1,29,Lisbon,phone,2026-09-16,,8,0,1,,,0
+V120022,H00020,Premium,649,1,44,Lisbon,phone,2026-09-27,14.2,3,0,1,,exams,1
+V120023,H00021,Premium,649,2,37,Pune,phone,2021-03-11,30.9,6,0,0,,,0
+V120024,H00022,Premium,649,3,23,Bengaluru,smart-tv,2025-06-22,,0,0,0,,nothing new to watch,1
+V120025,H00023,Basic,249,2,32,Nairobi,phone,2026-08-06,12.0,17,0,1,,,0
+V120026,H00024,Mobile,179,1,30,Jaipur,smart-tv,2026-02-02,3.7,1,0,0,,,0
+V120027,H00025,Mobile,179,1,20,London,phone,2025-12-04,10.7,0,0,0,,,0
+V120028,H00026,Mobile,179,1,20,Singapore,phone,2025-05-01,0.0,47,0,0,,,0
+V120029,H00026,Basic,249,1,20,Singapore,phone,2024-08-05,16.8,11,1,0,,,0
+V120030,H00027,Mobile,179,1,33,Mumbai,phone,2026-07-29,2.6,0,2,0,,,0
+V120031,H00027,Basic,249,1,16,Mumbai,phone,2026-09-29,8.7,12,0,0,,,0
+V120032,H00028,Mobile,179,1,51,Delhi,phone,2024-03-12,9.5,3,0,0,,,0
+V120033,H00028,Premium,649,2,30,Delhi,phone,2026-07-17,27.8,13,0,0,,,0
+V120034,H00028,Mobile,179,2,40,Delhi,phone,2026-08-24,,8,0,0,,,0
+V120035,H00029,Premium,649,3,35,Mumbai,phone,2026-06-05,35.1,4,1,0,,,0
+V120036,H00030,Basic,249,2,27,Delhi,phone,2026-03-26,5.8,6,0,0,,too many apps,1
+V120037,H00031,Basic,249,1,16,Nairobi,phone,2026-08-05,20.8,11,0,0,,,0
+V120038,H00031,Basic,249,3,16,Nairobi,phone,2026-03-28,11.3,0,0,0,,,0
+V120039,H00032,Basic,249,1,32,Hyderabad,phone,2026-10-08,4.1,0,1,0,,,0
+V120040,H00033,Basic,249,2,41,Mumbai,laptop,2026-11-28,20.0,3,0,0,,,0
+V120041,H00034,Mobile,179,1,26,Bengaluru,phone,2026-03-20,3.4,21,2,0,,,0
+V120042,H00035,Premium,649,3,38,Hyderabad,smart-tv,2026-07-12,37.2,1,0,1,,,0
+V120043,H00036,Basic,249,1,34,Pune,phone,2023-08-13,15.0,8,0,0,,,0
+V120044,H00037,Mobile,179,1,35,Singapore,car-screen,2026-04-21,,10,0,0,,,0
+V120045,H00038,Mobile,179,1,25,Pune,phone,2026-11-04,15.4,13,0,1,,,0
+V120046,H00039,Premium,649,1,,Chennai,laptop,2023-06-25,13.5,16,0,0,,,0
+V120047,H00040,Mobile,179,1,26,Delhi,phone,2026-10-28,9.8,6,0,0,,,0
+V120048,H00041,Premium,649,4,34,Jaipur,phone,2024-07-20,7.0,8,0,0,,price,1
+V120049,H00042,Mobile,179,1,54,Pune,laptop,2025-07-04,7.0,0,0,2,,,0
+V120050,H00043,Mobile,179,1,27,Jaipur,laptop,2026-01-20,24.4,3,0,0,,,0
+V120051,H00044,Premium,649,1,31,Lisbon,laptop,2025-05-11,32.3,8,1,0,,,0
+V120052,H00045,Basic,249,2,23,Bengaluru,phone,2024-11-29,18.9,0,0,0,,,0
+V120053,H00046,Mobile,179,1,32,Bengaluru,car-screen,2024-01-13,5.4,0,0,0,,,0
+V120054,H00047,Premium,649,1,24,Lisbon,smart-tv,2026-07-25,37.9,7,0,0,,,0
+V120055,H00048,Mobile,179,1,60,Bengaluru,smart-tv,2024-11-08,12.7,6,1,1,,,0
+V120056,H00049,Basic,249,2,39,Pune,phone,2026-02-01,25.5,2,0,0,,,0
+V120057,H00050,Mobile,179,1,31,Hyderabad,phone,2025-11-26,9.4,4,2,0,,,0
+V120058,H00051,Premium,649,4,29,Bengaluru,smart-tv,2026-05-19,20.5,1,0,0,,,0
+V120059,H00052,Basic,249,3,43,Nairobi,car-screen,2026-01-05,13.8,18,0,0,,,0
+V120060,H00053,Mobile,179,2,44,London,phone,2023-10-22,14.0,3,1,1,,,0
+V120061,H00053,Mobile,179,1,34,London,phone,2025-02-15,14.0,4,0,1,,,0
+V120062,H00053,Mobile,179,1,33,London,phone,2025-09-12,8.9,5,0,0,WELCOME50,,0
+V120063,H00054,Mobile,179,1,22,Lisbon,smart-tv,2026-08-12,18.2,5,0,0,DIWALI25,,0
+V120064,H00055,Mobile,179,1,41,Singapore,smart-tv,2024-01-20,4.0,0,0,0,,,0
+V120065,H00056,Mobile,179,1,44,Bengaluru,phone,2026-11-02,0.0,69,0,0,,moving to another app,1
+V120066,H00057,Mobile,179,1,30,Pune,phone,2026-01-29,11.6,12,1,0,,,0
+V120067,H00058,Mobile,179,2,38,Bengaluru,smart-tv,2025-09-16,7.5,10,0,0,,,0
+V120068,H00059,Premium,649,2,28,Delhi,car-screen,2025-05-21,,2,0,1,,,0
+V120069,H00060,Mobile,179,1,33,Mumbai,phone,2026-10-29,6.2,17,1,0,,,0
+V120070,H00061,Basic,249,1,46,Singapore,laptop,2026-05-06,17.4,2,1,1,,,0
+V120071,H00062,Premium,649,4,42,Nairobi,smart-tv,2025-10-27,18.8,0,0,0,,,0
+V120072,H00063,Basic,249,2,26,Hyderabad,phone,2024-03-25,22.7,1,0,0,,,0
+V120073,H00063,Mobile,179,1,29,Hyderabad,phone,2026-06-13,13.6,1,0,1,,,0
+V120074,H00064,Mobile,179,1,31,Nairobi,phone,2024-05-12,6.0,10,0,2,,,0
+V120075,H00065,Mobile,179,1,38,Lisbon,phone,2026-06-16,18.1,1,0,0,,,0
+V120076,H00066,Mobile,179,1,40,Delhi,phone,2026-05-27,3.5,0,0,1,,,0
+V120077,H00067,Mobile,179,1,16,Toronto,phone,2024-08-19,17.9,1,0,0,,,0
+V120078,H00068,Mobile,179,1,52,Hyderabad,phone,2025-06-18,14.5,0,0,0,,,0
+V120079,H00069,Premium,649,1,39,Pune,smart-tv,2026-03-09,24.0,11,0,1,,payment problems,1
+V120080,H00070,Mobile,179,2,23,São Paulo,tablet,2026-01-07,16.4,1,0,0,,,0
+V120081,H00070,Mobile,179,1,26,São Paulo,phone,2021-01-31,9.4,3,0,0,,,0
+V120082,H00071,Mobile,179,1,31,Hyderabad,tablet,2026-05-05,6.7,17,0,0,,,0
+V120083,H00071,Mobile,179,1,,Hyderabad,laptop,2026-07-07,9.1,2,1,0,,,0
+V120084,H00071,Mobile,179,1,29,Hyderabad,phone,2025-10-13,6.4,8,2,0,,,0
+V120085,H00071,Mobile,179,1,,Hyderabad,laptop,2024-07-16,23.1,5,0,0,,,0
+V120086,H00071,Mobile,179,1,37,Hyderabad,tablet,2026-06-27,16.7,0,1,1,,,0
+V120087,H00072,Basic,249,1,33,Singapore,phone,2025-06-14,11.8,8,1,0,FRIEND100,nothing new to watch,1
+V120088,H00072,Mobile,179,1,57,Singapore,phone,2025-11-21,12.7,12,0,0,,,0
+V120089,H00072,Basic,249,1,36,Singapore,phone,2025-04-09,9.3,7,1,0,,moving to another app,1
+V120090,H00073,Basic,249,1,41,Bengaluru,phone,2026-07-10,7.0,0,0,0,,,0
+V120091,H00074,Premium,649,4,23,Mumbai,smart-tv,2024-08-11,45.0,1,1,0,,,0
+V120092,H00075,Premium,649,1,16,Chennai,smart-tv,2026-09-20,27.2,1,0,1,,,0
+V120093,H00076,Mobile,179,2,36,Pune,tablet,2022-08-26,6.7,26,0,1,,,0
+V120094,H00077,Premium,649,3,38,Hyderabad,phone,2026-10-22,26.1,0,1,0,,,0
+V120095,H00078,Mobile,179,1,30,Bengaluru,phone,2024-07-20,4.6,12,0,0,,,0
+V120096,H00079,Basic,249,2,35,Toronto,phone,2026-08-24,9.5,5,1,0,,,0
+V120097,H00080,Premium,649,2,30,Delhi,phone,2026-08-17,23.4,12,0,0,,,0
+V120098,H00081,Mobile,179,1,16,Nairobi,phone,2026-03-11,13.9,1,1,0,,,0
+V120099,H00082,Mobile,179,2,47,São Paulo,phone,2026-04-17,10.1,16,0,0,,,0
+V120100,H00083,Mobile,179,1,37,Dubai,phone,2024-07-03,4.3,5,2,0,,,0
+V120101,H00084,Premium,649,2,0,Delhi,smart-tv,2026-05-13,23.6,7,0,0,,,0
+V120102,H00085,Basic,249,2,33,Chennai,tablet,2026-03-10,10.3,8,1,0,,,0
+V120103,H00086,Mobile,179,1,32,Bengaluru,phone,2025-09-01,13.0,0,0,0,,,0
+V120104,H00087,Mobile,179,1,30,Pune,smart-tv,2022-04-02,11.0,4,0,0,,,0
+V120105,H00088,Basic,249,2,36,Mumbai,phone,2024-12-13,0.0,37,0,0,,,0
+V120106,H00089,Mobile,179,1,29,Bengaluru,phone,2026-03-19,8.9,6,1,1,,,0
+V120107,H00090,Mobile,179,1,22,Dubai,phone,2026-02-25,5.8,5,1,0,,,0
+V120108,H00091,Mobile,179,1,24,Delhi,laptop,2026-09-25,13.1,12,1,0,,,0
+V120109,H00092,Premium,649,3,23,Kolkata,laptop,2026-03-10,8.3,0,2,0,,,0
+V120110,H00092,Basic,249,2,21,Kolkata,laptop,2025-06-13,13.7,1,0,0,,,0
+V120111,H00093,Mobile,179,1,20,Pune,phone,2025-07-05,8.5,5,0,0,,,0
+V120112,H00094,Mobile,179,1,30,Toronto,phone,2026-10-22,0.0,1,0,0,,,0
+V120113,H00095,Basic,249,2,29,Pune,smart-tv,2025-09-30,12.6,3,1,0,,,0
+V120114,H00096,Mobile,179,1,33,Delhi,laptop,2025-05-23,16.5,1,0,0,,,0
+V120115,H00097,Basic,249,1,28,Dubai,phone,2025-11-26,16.3,1,0,0,,,0
+V120116,H00098,Mobile,179,1,27,Pune,phone,2022-04-20,11.2,3,0,0,,,0
+V120117,H00099,Basic,249,1,37,Bengaluru,phone,2026-09-26,0.6,13,0,1,,,0
+V120118,H00100,Premium,649,4,32,Pune,smart-tv,2026-07-18,45.6,4,0,0,,,0
+V120119,H00101,Basic,249,1,16,Singapore,smart-tv,2026-09-24,18.6,28,1,0,,,0
+V120120,H00102,Mobile,179,1,,Mumbai,tablet,2021-01-10,16.7,4,0,1,,,0
+V120121,H00102,Premium,649,3,,Mumbai,tablet,2026-09-01,30.2,0,1,0,,,0
+V120122,H00103,Basic,249,2,54,Delhi,phone,2026-04-05,7.3,1,0,0,,,0
+V120123,H00104,Mobile,179,1,44,Kolkata,car-screen,2026-01-02,10.7,9,0,0,,,0
+V120124,H00105,Basic,249,2,24,Hyderabad,laptop,2021-03-15,13.0,4,0,0,,,0
+V120125,H00105,Premium,649,2,29,Hyderabad,laptop,2026-03-17,,7,1,0,,,0
+V120126,H00106,Mobile,179,1,39,London,phone,2021-11-28,5.5,5,0,1,,,0
+V120127,H00107,Premium,649,3,35,Mumbai,smart-tv,2024-10-31,25.9,3,0,0,,,0
+V120128,H00107,Basic,249,2,45,Mumbai,smart-tv,2025-11-29,12.5,0,0,0,,,0
+V120129,H00107,Basic,249,2,46,Mumbai,phone,2025-11-19,18.7,4,0,0,,,0
+V120130,H00107,Mobile,179,1,35,Mumbai,smart-tv,2026-11-18,15.4,10,0,1,,,0
+V120131,H00108,Mobile,179,1,16,Mumbai,phone,2024-10-10,,35,0,0,,,0
+V120132,H00109,Mobile,179,1,16,Bengaluru,laptop,2026-08-17,7.4,15,3,0,,,0
+V120133,H00110,Mobile,179,1,32,Pune,smart-tv,2026-03-22,,5,0,0,,,0
+V120134,H00111,Basic,249,1,45,Pune,phone,2025-01-06,9.7,9,0,0,,,0
+V120135,H00112,Basic,249,2,24,Chennai,phone,2024-05-06,23.0,28,0,0,,,0
+V120136,H00112,Mobile,179,2,26,Chennai,phone,2026-09-09,19.8,11,1,0,,,0
+V120137,H00113,Mobile,179,1,40,Hyderabad,smart-tv,2021-01-10,6.5,0,1,0,,,0
+V120138,H00114,Mobile,179,1,30,Mumbai,phone,2026-09-10,1.7,0,1,0,,moving to another app,1
+V120139,H00115,Basic,249,2,42,Mumbai,phone,2026-11-07,13.2,1,1,0,,,0
+V120140,H00116,Premium,649,2,50,Delhi,laptop,2026-11-09,26.1,2,0,0,,nothing new to watch,1
+V120141,H00117,Basic,249,1,29,São Paulo,phone,2026-02-10,22.3,6,0,1,,,0
+V120142,H00118,Mobile,179,1,56,Hyderabad,laptop,2026-11-13,11.3,14,1,0,,,0
+V120143,H00119,Basic,249,2,31,Bengaluru,tablet,2022-12-07,19.1,8,0,0,,,0
+V120144,H00119,Mobile,179,1,38,Bengaluru,tablet,2025-09-08,15.2,3,0,0,,,0
+V120145,H00120,Basic,249,1,40,Lisbon,phone,2023-06-14,24.1,3,1,1,,,0
+V120146,H00120,Mobile,179,1,22,Lisbon,phone,2024-01-23,8.3,4,0,0,,,0
+V120147,H00121,Premium,649,3,33,São Paulo,tablet,2026-06-05,31.8,1,1,0,,,0
+V120148,H00122,Mobile,179,2,22,Nairobi,phone,2022-12-01,12.9,0,0,1,,,0
+V120149,H00122,Mobile,179,1,31,Nairobi,phone,2026-11-28,10.2,9,0,0,,,0
+V120150,H00122,Premium Annual,6499,3,33,Nairobi,phone,2026-05-25,35.4,2,0,0,,,0
+V120151,H00123,Mobile,179,1,24,Chennai,tablet,2023-09-29,15.1,3,2,0,,,0
+V120152,H00124,Basic,249,3,21,Lisbon,tablet,2023-08-13,29.5,3,0,1,,,0
+V120153,H00125,Premium,649,3,36,São Paulo,smart-tv,2024-11-12,22.3,11,0,0,,,0
+V120154,H00126,Basic,249,2,23,Mumbai,phone,2026-08-05,14.8,4,0,0,,,0
+V120155,H00127,Mobile,179,1,,Nairobi,phone,2025-08-05,5.3,0,0,0,,,0
+V120156,H00128,Premium,649,4,,Delhi,phone,2026-03-08,,1,0,0,,,0
+V120157,H00129,Mobile,179,2,21,Mumbai,phone,2025-06-05,10.5,5,0,0,,,0
+V120158,H00130,Premium,649,1,47,Pune,phone,2026-01-04,28.3,4,0,0,,,0
+V120159,H00131,Mobile,179,1,25,Mumbai,smart-tv,2025-11-09,0.3,3,0,1,,,0
+V120160,H00132,Basic,249,2,31,Hyderabad,phone,2025-09-21,29.8,4,0,0,,,0
+V120161,H00133,Basic,249,2,30,Jaipur,phone,2026-02-18,23.2,7,0,1,,,0
+V120162,H00134,Mobile,179,1,37,Chennai,phone,2026-04-27,10.8,3,0,0,,,0
+V120163,H00135,Mobile,179,1,47,Lisbon,phone,2026-03-24,11.7,4,0,0,,,0
+V120164,H00136,Premium,649,1,38,Pune,smart-tv,2023-05-13,24.5,2,0,0,,nothing new to watch,1
+V120165,H00137,Mobile,179,1,21,Delhi,phone,2024-12-31,12.3,6,1,0,,,0
+V120166,H00138,Mobile,179,2,21,Pune,phone,2025-08-21,,9,0,0,,,0
+V120167,H00139,Mobile,179,2,29,Bengaluru,smart-tv,2023-09-27,9.9,2,0,0,,,0
+V120168,H00140,Basic,249,1,16,Bengaluru,phone,2024-07-22,20.1,15,0,0,,,0
+V120169,H00140,Premium,649,1,32,Bengaluru,car-screen,2026-01-11,,15,0,0,,,0
+V120170,H00141,Premium,649,1,36,Pune,smart-tv,2026-09-28,35.7,1,1,0,,,0
+V120171,H00142,Mobile,179,2,20,Hyderabad,phone,2026-04-05,1.7,59,2,0,,,0
+V120172,H00143,Mobile,179,2,26,Mumbai,phone,2024-08-18,15.6,18,0,1,,,0
+V120173,H00144,Premium,649,2,16,Chennai,smart-tv,2025-09-26,,2,0,0,,,0
+V120174,H00145,Mobile,179,2,58,Toronto,phone,2024-12-06,,2,1,0,,,0
+V120175,H00146,Premium,649,2,25,Jaipur,smart-tv,2025-09-24,35.8,3,1,0,,,0
+V120176,H00147,Mobile,179,1,32,Toronto,smart-tv,2026-09-15,6.8,0,0,0,,,0
+V120177,H00148,Basic,249,2,30,Dubai,smart-tv,2025-01-23,7.2,0,0,0,,,0
+V120178,H00148,Mobile,179,1,21,Dubai,smart-tv,2023-12-17,12.3,2,0,0,,,0
+V120179,H00149,Mobile,179,1,43,Pune,phone,2025-11-01,9.4,0,0,0,,,0
+V120180,H00150,Mobile,179,1,0,Mumbai,phone,2025-10-21,0.0,22,1,0,,,0
+V120181,H00151,Mobile,179,1,38,Mumbai,smart-tv,2025-09-29,21.6,3,0,0,,,0
+V120182,H00152,Basic,249,1,42,Lisbon,laptop,2026-10-02,18.3,12,0,0,,,0
+V120183,H00153,Basic,249,1,18,Delhi,phone,2026-11-05,27.2,5,0,0,,,0
+V120184,H00154,Mobile,179,1,21,Jaipur,phone,2026-02-19,3.4,9,0,0,,,0
+V120185,H00155,Basic,249,2,16,Lisbon,smart-tv,2023-11-03,3.8,4,0,0,,,0
+V120186,H00156,Premium,649,1,44,Nairobi,smart-tv,2026-10-12,28.0,0,0,0,,,0
+V120187,H00157,Basic,249,1,31,Bengaluru,phone,2024-03-10,15.8,1,0,0,,,0
+V120188,H00158,Premium,649,4,18,Toronto,smart-tv,2026-11-29,31.0,0,0,1,,,0
+V120189,H00159,Basic,249,1,28,Delhi,phone,2026-11-29,16.8,8,0,0,,,0
+V120190,H00160,Mobile,179,2,28,Lisbon,phone,2026-11-28,15.7,9,0,0,,,0
+V120191,H00161,Basic,249,2,16,Bengaluru,phone,2025-12-11,20.4,3,0,1,,,0
+V120192,H00162,Mobile,179,1,26,Pune,phone,2023-11-13,2.0,16,0,0,,,0
+V120193,H00163,Premium,649,4,28,Lisbon,smart-tv,2025-04-29,23.1,3,0,0,,,0
+V120194,H00164,Mobile,179,1,42,Kolkata,laptop,2022-11-30,6.2,8,1,0,,,0
+V120195,H00164,Mobile,179,1,37,Kolkata,laptop,2026-07-05,2.9,9,0,0,,,0
+V120196,H00165,Mobile,179,1,43,Pune,phone,2026-04-14,0.2,8,1,0,,,0
+V120197,H00165,Mobile,179,1,16,Pune,tablet,2026-11-05,7.0,29,0,0,,,0
+V120198,H00165,Mobile,179,2,42,Pune,phone,2026-04-07,8.3,11,0,0,,,0
+V120199,H00166,Premium Annual,6499,2,38,London,smart-tv,2025-03-10,39.1,0,0,0,,,0
+V120200,H00167,Mobile,179,1,18,Chennai,phone,2025-02-07,2.1,5,0,0,,,0
+V120201,H00167,Premium,649,2,32,Chennai,phone,2026-07-22,14.8,5,0,0,,,0
+V120202,H00167,Mobile,179,1,23,Chennai,phone,2026-10-20,8.0,6,1,0,,,0
+V120203,H00167,Mobile,179,1,0,Chennai,phone,2026-09-27,0.2,12,1,0,,,0
+V120204,H00168,Basic,249,2,25,Bengaluru,phone,2024-10-01,10.5,1,2,1,,,0
+V120205,H00169,Mobile,179,1,16,Chennai,car-screen,2023-09-17,16.1,9,1,0,,,0
+V120206,H00170,Mobile,179,1,33,Mumbai,phone,2026-07-19,11.8,0,0,0,,,0
+V120207,H00171,Basic,249,2,21,Hyderabad,phone,2024-10-10,28.0,2,1,0,,,0
+V120208,H00172,Mobile,179,1,33,Nairobi,phone,2026-10-14,7.7,1,0,2,,payment problems,1
+V120209,H00172,Basic,249,2,26,Nairobi,phone,2025-09-15,8.7,3,2,0,,,0
+V120210,H00173,Premium,649,1,39,Delhi,smart-tv,2025-06-27,18.4,1,0,0,WELCOME50,,0
+V120211,H00173,Mobile,179,1,0,Delhi,smart-tv,2026-09-25,0.0,9,0,0,,,0
+V120212,H00173,Mobile,179,1,22,Delhi,phone,2024-05-23,,5,1,0,,,0
+V120213,H00173,Premium,649,1,34,Delhi,smart-tv,2026-09-04,14.9,16,0,0,,exams,1
+V120214,H00174,Basic,249,2,25,Delhi,phone,2025-11-22,0.0,18,0,0,,,0
+V120215,H00175,Basic,249,1,41,Hyderabad,tablet,2023-08-02,22.9,1,0,0,,,0
+V120216,H00176,Basic,249,2,36,Pune,phone,2024-02-02,18.0,9,1,0,,,0
+V120217,H00177,Mobile,179,1,16,Kolkata,car-screen,2026-07-31,9.8,2,0,0,,,0
+V120218,H00178,Premium,649,1,46,Lisbon,phone,2023-07-24,,11,0,0,,,0
+V120219,H00178,Premium,649,3,16,Lisbon,phone,2026-07-10,33.5,10,1,0,,,0
+V120220,H00179,Mobile,179,1,40,Dubai,tablet,2024-06-25,0.0,20,0,0,,,0
+V120221,H00180,Premium,649,3,16,Mumbai,phone,2026-02-15,28.4,2,0,0,,,0
+V120222,H00181,Basic,249,2,50,Bengaluru,phone,2026-10-31,8.6,7,1,0,,,0
+V120223,H00182,Basic,249,1,16,Bengaluru,phone,2026-06-12,12.6,9,0,0,,,0
+V120224,H00183,Mobile,179,1,43,Bengaluru,smart-tv,2025-09-28,19.1,13,0,0,,,0
+V120225,H00184,Basic,249,1,27,Toronto,tablet,2025-08-07,13.0,2,0,0,,,0
+V120226,H00185,Mobile,179,1,37,Pune,phone,2026-10-01,13.3,4,1,0,,,0
+V120227,H00186,Premium Annual,6499,2,40,Toronto,smart-tv,2025-09-16,16.6,2,1,0,,,0
+V120228,H00187,Mobile,179,1,44,Mumbai,phone,2022-10-31,11.3,0,1,0,,,0
+V120229,H00188,Mobile,179,2,27,Mumbai,phone,2025-11-27,8.1,11,0,0,,,0
+V120230,H00189,Premium,649,1,32,Mumbai,phone,2025-09-23,14.4,11,0,0,,,0
+V120231,H00190,Mobile,179,1,29,Pune,phone,2025-09-09,6.8,21,0,0,,,0
+V120232,H00191,Premium,649,2,34,Nairobi,phone,2026-08-14,,4,1,0,,,0
+V120233,H00192,Basic,249,2,19,Mumbai,car-screen,2026-11-11,13.8,5,0,0,,,0
+V120234,H00193,Basic,249,1,42,Bengaluru,laptop,2026-09-19,12.4,4,0,0,,,0
+V120235,H00194,Basic,249,2,31,Jaipur,laptop,2025-01-29,15.3,9,0,0,,,0
+V120236,H00195,Basic,249,3,16,Lisbon,phone,2025-01-12,10.5,68,2,0,,exams,1
+V120237,H00195,Mobile,179,1,29,Lisbon,phone,2025-05-25,15.1,0,0,0,,,0
+V120238,H00195,Mobile,179,1,54,Lisbon,phone,2026-11-05,7.4,14,0,0,,,0
+V120239,H00196,Premium,649,3,29,Lisbon,tablet,2026-09-03,38.2,0,0,0,WELCOME50,,0
+V120240,H00196,Basic,249,2,42,Lisbon,tablet,2026-06-26,12.0,8,0,0,,,0
+V120241,H00197,Mobile,179,1,16,Jaipur,phone,2024-08-15,1.9,77,0,0,WELCOME50,exams,1
+V120242,H00198,Basic,249,2,26,Pune,phone,2026-11-08,17.2,1,0,0,,,0
+V120243,H00199,Basic,249,2,33,Delhi,phone,2025-03-20,17.7,0,1,0,,,0
+V120244,H00200,Mobile,179,1,22,Pune,phone,2026-04-21,7.9,19,0,0,,,0
+V120245,H00201,Mobile,179,1,30,London,laptop,2026-03-18,11.7,4,0,0,,,0
+V120246,H00202,Mobile,179,1,22,Hyderabad,phone,2026-04-08,8.7,8,0,1,,,0
+V120247,H00203,Premium,649,1,38,Pune,smart-tv,2024-06-06,34.9,10,0,0,,,0
+V120248,H00203,Mobile,179,1,25,Pune,smart-tv,2025-10-29,5.7,5,0,0,,,0
+V120249,H00204,Mobile,179,1,28,Chennai,phone,2024-08-07,9.0,4,0,0,,,0
+V120250,H00205,Basic,249,2,36,Dubai,phone,2026-02-16,6.5,2,0,0,,,0
+V120251,H00205,Basic,249,3,34,Dubai,phone,2026-10-05,25.1,7,0,0,,,0
+V120252,H00205,Premium,649,1,34,Dubai,phone,2021-10-01,30.8,1,1,0,,,0
+V120253,H00206,Mobile,179,1,,Mumbai,laptop,2026-05-04,5.4,9,0,0,STUDENT30,,0
+V120254,H00206,Basic,249,1,32,Mumbai,laptop,2022-08-08,13.2,2,0,0,,,0
+V120255,H00206,Mobile,179,1,30,Mumbai,laptop,2026-05-21,9.8,13,0,0,,,0
+V120256,H00207,Basic,249,1,,Mumbai,phone,2025-05-16,23.6,17,0,0,,,0
+V120257,H00208,Mobile,179,1,25,Lisbon,laptop,2026-09-11,15.7,1,1,0,,,0
+V120258,H00209,Premium,649,2,39,London,laptop,2025-04-24,32.3,0,0,0,,,0
+V120259,H00210,Premium,649,3,23,Hyderabad,smart-tv,2026-08-12,33.3,0,1,0,,,0
+V120260,H00210,Premium,649,3,35,Hyderabad,smart-tv,2023-02-15,34.1,3,0,0,WELCOME50,,0
+V120261,H00211,Premium,649,2,32,London,tablet,2026-10-17,29.0,3,0,0,,,0
+V120262,H00212,Mobile,179,2,34,Delhi,smart-tv,2024-07-31,3.5,14,0,0,,,0
+V120263,H00212,Mobile,179,1,30,Delhi,smart-tv,2025-09-06,9.9,3,0,1,FRIEND100,,0
+V120264,H00212,Premium,649,3,24,Delhi,smart-tv,2025-12-25,19.9,1,0,0,DIWALI25,,0
+V120265,H00213,Mobile,179,1,46,Nairobi,laptop,2025-12-28,10.0,3,0,0,,,0
+V120266,H00214,Mobile,179,1,48,Chennai,laptop,2026-02-28,,6,2,0,,,0
+V120267,H00215,Premium,649,4,19,London,smart-tv,2026-02-10,31.3,5,0,0,,,0
+V120268,H00216,Premium,649,1,20,Delhi,smart-tv,2025-02-12,24.7,1,0,0,,,0
+V120269,H00217,Mobile,179,2,25,London,laptop,2025-12-16,11.8,1,0,0,,,0
+V120270,H00218,Basic,249,1,22,Bengaluru,car-screen,2025-12-19,14.7,1,0,0,,,0
+V120271,H00219,Basic,249,1,17,Hyderabad,phone,2025-07-02,19.5,3,1,0,,,0
+V120272,H00220,Basic,249,1,38,Delhi,phone,2024-12-05,11.7,2,0,0,,,0
+V120273,H00221,Premium,649,3,39,London,phone,2024-05-11,24.4,7,0,0,,,0
+V120274,H00221,Premium,649,3,48,London,smart-tv,2024-08-01,21.2,3,1,1,,,0
+V120275,H00222,Mobile,179,1,43,Singapore,laptop,2026-02-24,3.6,44,1,0,,,0
+V120276,H00223,Mobile,179,1,38,Hyderabad,phone,2026-11-05,6.6,0,0,0,,,0
+V120277,H00223,Mobile,179,1,28,Hyderabad,phone,2025-10-31,,2,0,0,,,0
+V120278,H00223,Mobile,179,1,,Hyderabad,phone,2025-08-25,10.2,8,1,0,,,0
+V120279,H00224,Basic,249,1,32,São Paulo,smart-tv,2025-10-03,27.6,3,0,0,,,0
+V120280,H00225,Basic,249,1,50,Mumbai,laptop,2026-11-17,11.5,18,1,1,,,0
+V120281,H00225,Basic,249,2,20,Mumbai,laptop,2026-07-07,10.4,3,0,0,,,0
+V120282,H00225,Mobile,179,1,52,Mumbai,laptop,2025-10-03,14.7,16,0,0,,,0
+V120283,H00225,Basic,249,1,34,Mumbai,laptop,2025-05-08,34.5,0,0,1,,,0
+V120284,H00225,Basic,249,3,23,Mumbai,laptop,2025-07-16,18.7,9,0,0,,,0
+V120285,H00226,Premium,649,2,28,Dubai,smart-tv,2022-07-04,43.4,1,0,1,,,0
+V120286,H00227,Mobile,179,1,20,São Paulo,phone,2026-10-28,8.4,1,0,0,,,0
+V120287,H00228,Mobile,179,1,49,São Paulo,smart-tv,2025-07-21,11.2,43,0,0,WELCOME50,moving to another app,1
+V120288,H00229,Basic,249,1,56,Nairobi,smart-tv,2026-11-28,4.4,0,0,0,,,0
+V120289,H00230,Basic,249,1,32,Delhi,phone,2025-09-23,23.9,11,0,0,,,0
+V120290,H00231,Mobile,179,1,23,Pune,phone,2026-10-05,11.1,1,0,0,,,0
+V120291,H00232,Basic,249,1,31,Bengaluru,phone,2026-09-16,19.9,8,1,0,,,0
+V120292,H00233,Basic,249,3,40,Hyderabad,tablet,2025-01-06,25.8,0,0,0,,,0
+V120293,H00233,Mobile,179,1,,Hyderabad,phone,2026-07-18,,6,0,0,,,0
+V120294,H00233,Basic,249,1,27,Hyderabad,tablet,2024-11-14,14.5,4,0,0,,,0
+V120295,H00234,Premium,649,4,36,Mumbai,tablet,2021-01-10,28.0,1,1,0,,,0
+V120296,H00235,Mobile,179,1,24,Pune,phone,2026-02-01,10.2,5,1,0,,,0
+V120297,H00236,Mobile,179,1,35,Bengaluru,phone,2021-01-10,5.7,3,0,0,,,0
+V120298,H00237,Mobile,179,1,26,São Paulo,phone,2024-11-25,0.0,37,1,0,,,0
+V120299,H00238,Premium,649,1,25,Mumbai,smart-tv,2026-05-22,23.1,0,0,0,,nothing new to watch,1
+V120300,H00238,Mobile,179,1,42,Mumbai,smart-tv,2025-10-03,9.3,31,2,0,,price,1
+V120301,H00238,Premium Annual,6499,1,33,Mumbai,smart-tv,2025-01-31,31.2,3,0,0,,,0
+V120302,H00239,Mobile,179,1,16,Lisbon,smart-tv,2024-07-24,0.0,17,0,0,,,0
+V120303,H00240,Mobile,179,2,45,Mumbai,phone,2025-06-07,8.4,24,0,0,,,0
+V120304,H00241,Mobile,179,1,36,Bengaluru,phone,2026-02-20,18.6,7,0,0,,,0
+V120305,H00242,Mobile,179,1,23,Dubai,phone,2026-11-28,12.3,15,0,0,,,0
+V120306,H00243,Mobile,179,2,41,Bengaluru,phone,2025-10-15,3.8,4,1,0,,,0
+V120307,H00244,Basic,249,1,37,Delhi,phone,2026-02-24,25.1,2,0,0,,,0
+V120308,H00245,Mobile,179,1,33,Delhi,car-screen,2023-09-09,18.1,1,0,0,,,0
+V120309,H00245,Mobile,179,1,33,Delhi,car-screen,2026-08-25,12.1,0,0,0,,,0
+V120310,H00246,Mobile,179,1,40,Dubai,laptop,2026-09-14,0.0,12,0,0,,,0
+V120311,H00247,Mobile,179,1,38,Lisbon,laptop,2026-07-27,10.6,0,1,0,,,0
+V120312,H00248,Premium,649,3,55,Hyderabad,smart-tv,2026-06-10,34.4,3,0,0,,,0
+V120313,H00248,Mobile,179,1,38,Hyderabad,smart-tv,2026-09-01,10.8,0,1,0,,,0
+V120314,H00248,Basic,249,1,29,Hyderabad,smart-tv,2026-07-17,9.8,4,0,0,,,0
+V120315,H00248,Basic,249,1,18,Hyderabad,laptop,2026-08-26,20.8,19,0,0,,,0
+V120316,H00249,Basic,249,1,23,Nairobi,phone,2026-06-09,24.2,0,1,1,,,0
+V120317,H00250,Basic,249,2,39,Pune,phone,2025-10-14,22.7,1,0,0,WELCOME50,,0
+V120318,H00251,Premium,649,3,29,Bengaluru,phone,2026-10-16,37.1,1,0,1,,,0
+V120319,H00252,Premium,649,3,16,Mumbai,smart-tv,2026-09-15,,0,0,0,,,0
+V120320,H00253,Premium Annual,6499,2,26,Pune,laptop,2024-06-27,41.3,6,0,0,STUDENT30,,0
+V120321,H00254,Basic,249,1,23,São Paulo,phone,2026-04-17,12.0,12,1,1,,,0
+V120322,H00255,Basic,249,1,29,Delhi,phone,2025-07-09,,18,0,0,,,0
+V120323,H00255,Basic,249,1,34,Delhi,laptop,2025-01-11,,35,1,0,,price,1
+V120324,H00255,Basic,249,2,39,Delhi,phone,2026-09-13,15.3,18,0,0,,,0
+V120325,H00255,Premium,649,3,37,Delhi,phone,2026-08-11,22.5,6,0,0,STUDENT30,,0
+V120326,H00255,Basic,249,2,24,Delhi,phone,2022-10-28,10.1,7,1,0,,,0
+V120327,H00256,Premium,649,3,26,Pune,smart-tv,2026-03-12,41.4,2,1,0,DIWALI25,,0
+V120328,H00257,Premium Annual,6499,4,16,Kolkata,phone,2026-02-10,33.7,11,0,0,,,0
+V120329,H00258,Mobile,179,1,32,Kolkata,phone,2026-10-15,4.4,14,3,1,,,0
+V120330,H00259,Premium,649,2,36,Bengaluru,laptop,2026-02-23,34.2,3,1,0,,,0
+V120331,H00259,Basic,249,1,29,Bengaluru,laptop,2026-06-18,15.0,9,1,0,,,0
+V120332,H00260,Basic,249,2,36,Mumbai,phone,2026-07-27,23.4,4,0,0,,,0
+V120333,H00260,Premium,649,1,36,Mumbai,phone,2025-05-03,6.2,4,2,1,,nothing new to watch,1
+V120334,H00261,Mobile,179,1,57,Delhi,phone,2025-09-07,12.5,3,1,0,,,0
+V120335,H00262,Basic,249,2,23,Lisbon,laptop,2026-08-09,4.8,5,0,0,,,0
+V120336,H00263,Premium,649,3,33,Pune,phone,2026-10-01,25.3,0,0,1,,,0
+V120337,H00263,Premium,649,2,16,Pune,phone,2025-11-26,13.0,0,1,2,WELCOME50,price,1
+V120338,H00263,Premium,649,1,32,Pune,phone,2026-05-10,22.0,0,0,0,,,0
+V120339,H00264,Basic,249,1,28,Nairobi,phone,2024-09-01,21.0,10,0,1,,,0
+V120340,H00265,Mobile,179,1,36,Delhi,phone,2024-03-11,6.6,16,0,0,,,0
+V120341,H00265,Basic,249,2,32,Delhi,phone,2026-10-21,33.7,1,1,0,,,0
+V120342,H00266,Mobile,179,1,16,Hyderabad,phone,2025-01-21,17.6,1,0,0,,,0
+V120343,H00267,Basic,249,2,40,Singapore,phone,2025-11-18,18.5,1,0,0,,,0
+V120344,H00268,Premium,649,3,28,Singapore,laptop,2024-04-09,26.8,4,2,0,,,0
+V120345,H00269,Mobile,179,1,35,Hyderabad,car-screen,2025-06-18,12.2,4,2,0,,,0
+V120346,H00270,Mobile,179,1,19,Delhi,phone,2024-01-17,0.0,1,1,0,,,0
+V120347,H00271,Basic,249,2,26,Kolkata,phone,2023-05-25,8.9,3,1,0,,,0
+V120348,H00272,Mobile,179,1,40,Delhi,phone,2025-11-30,3.7,0,1,0,,,0
+V120349,H00273,Mobile,179,1,21,Mumbai,phone,2022-05-16,8.3,13,1,0,,,0
+V120350,H00274,Mobile,179,1,33,Bengaluru,laptop,2025-08-20,3.8,4,0,0,,,0
+V120351,H00275,Basic,249,1,37,Delhi,smart-tv,2026-10-22,19.7,4,2,0,,,0
+V120352,H00276,Basic,249,1,36,Mumbai,phone,2024-09-16,6.5,4,0,0,,,0
+V120353,H00277,Basic,249,1,19,Singapore,tablet,2025-08-07,10.5,5,1,0,,,0
+V120354,H00278,Mobile,179,1,46,Mumbai,tablet,2026-11-27,4.1,26,0,0,,moving to another app,1
+V120355,H00279,Premium,649,1,16,Nairobi,phone,2024-05-31,9.8,5,0,0,,moving to another app,1
+V120356,H00280,Premium,649,3,34,Dubai,smart-tv,2025-09-13,15.6,5,0,0,,too many apps,1
+V120357,H00281,Mobile,179,1,30,São Paulo,phone,2024-10-15,0.0,53,1,0,,,0
+V120358,H00281,Mobile,179,1,25,São Paulo,phone,2026-06-18,9.5,2,0,0,,,0
+V120359,H00282,Basic,249,2,41,Mumbai,tablet,2024-01-13,18.2,6,0,0,,,0
+V120360,H00282,Mobile,179,1,34,Mumbai,tablet,2025-11-15,17.9,0,0,0,,,0
+V120361,H00283,Mobile,179,1,,Pune,phone,2024-07-18,10.9,1,1,0,,,0
+V120362,H00284,Premium,649,4,48,Chennai,smart-tv,2026-07-22,,4,0,0,,,0
+V120363,H00285,Mobile,179,1,37,Chennai,phone,2026-09-24,8.3,23,2,0,,,0
+V120364,H00286,Premium,649,1,38,Bengaluru,smart-tv,2026-08-22,36.7,12,0,0,,moving to another app,1
+V120365,H00286,Mobile,179,1,19,Bengaluru,smart-tv,2025-12-05,0.0,4,0,0,,,0
+V120366,H00287,Basic,249,1,34,Hyderabad,phone,2021-07-11,9.2,0,1,0,,,0
+V120367,H00288,Mobile,179,2,18,Mumbai,smart-tv,2026-11-07,8.2,35,0,0,,,0
+V120368,H00289,Mobile,179,1,21,Hyderabad,laptop,2025-03-05,14.7,5,0,0,,,0
+V120369,H00290,Mobile,179,1,40,Chennai,phone,2025-08-25,4.7,39,0,0,,,0
+V120370,H00291,Basic,249,1,26,Jaipur,phone,2023-09-25,8.0,1,0,0,,,0
+V120371,H00292,Mobile,179,1,37,Dubai,phone,2024-12-15,6.8,3,0,1,,,0
+V120372,H00292,Premium,649,2,35,Dubai,laptop,2022-06-16,23.1,1,1,1,,moving to another app,1
+V120373,H00292,Premium,649,3,45,Dubai,phone,2026-10-23,21.2,5,0,0,,too many apps,1
+V120374,H00292,Mobile,179,1,25,Dubai,phone,2024-05-29,14.9,3,0,0,,,0
+V120375,H00292,Mobile,179,1,35,Dubai,phone,2025-10-22,1.0,19,0,0,,,0
+V120376,H00293,Premium,649,2,36,Chennai,smart-tv,2023-06-19,,0,1,0,,,0
+V120377,H00294,Basic,249,3,26,Singapore,phone,2023-03-08,17.2,6,1,0,STUDENT30,,0
+V120378,H00294,Premium,649,4,16,Singapore,phone,2025-08-13,32.7,1,0,0,,,0
+V120379,H00295,Mobile,179,1,43,Bengaluru,tablet,2026-04-30,21.6,3,0,0,,,0
+V120380,H00296,Basic,249,2,25,Bengaluru,smart-tv,2026-11-11,30.3,5,2,1,,,0
+V120381,H00297,Premium,649,4,35,Kolkata,laptop,2025-12-22,20.2,3,0,0,,nothing new to watch,1
+V120382,H00298,Premium,649,3,38,Kolkata,tablet,2026-05-31,30.1,13,0,0,,,0
+V120383,H00298,Premium,649,2,31,Kolkata,tablet,2023-10-04,20.2,3,0,0,,,0
+V120384,H00298,Mobile,179,1,25,Kolkata,phone,2025-08-16,3.9,1,0,1,,,0
+V120385,H00298,Basic,249,2,24,Kolkata,tablet,2026-02-13,17.4,3,0,1,,,0
+V120386,H00299,Basic,249,1,21,Dubai,phone,2026-10-05,,3,0,0,,,0
+V120387,H00300,Basic,249,3,39,Delhi,smart-tv,2026-07-27,24.1,2,0,0,,,0
+V120388,H00301,Mobile,179,1,26,Bengaluru,tablet,2023-08-19,8.3,15,0,0,,,0
+V120389,H00302,Mobile,179,1,37,Nairobi,tablet,2026-04-01,4.3,1,2,0,,,0
+V120390,H00303,Mobile,179,1,16,Delhi,phone,2026-01-28,15.8,2,1,1,,,0
+V120391,H00304,Mobile,179,1,23,Nairobi,tablet,2026-11-02,17.3,5,0,0,,,0
+V120392,H00304,Basic,249,1,30,Nairobi,tablet,2026-09-03,10.9,1,0,0,,,0
+V120393,H00305,Mobile,179,1,38,Nairobi,smart-tv,2026-07-09,12.7,0,0,0,,,0
+V120394,H00306,Mobile,179,1,28,Bengaluru,phone,2025-06-18,24.2,0,2,0,,,0
+V120395,H00306,Basic,249,1,42,Bengaluru,phone,2026-11-16,14.6,2,0,0,,payment problems,1
+V120396,H00306,Basic,249,2,49,Bengaluru,phone,2026-02-10,14.5,1,0,0,,moving to another app,1
+V120397,H00307,Mobile,179,1,40,Nairobi,laptop,2025-02-09,0.0,23,1,1,,payment problems,1
+V120398,H00307,Premium,649,3,19,Nairobi,laptop,2025-05-03,28.1,1,0,0,,,0
+V120399,H00308,Mobile,179,2,35,Mumbai,smart-tv,2022-08-02,,0,1,0,,,0
+V120400,H00309,Mobile,179,1,19,Pune,smart-tv,2026-02-28,0.0,10,0,0,,,0
+V120401,H00310,Mobile,179,1,29,Kolkata,phone,2026-09-01,15.4,7,0,0,,,0
+V120402,H00311,Mobile,179,1,17,Toronto,phone,2025-11-29,12.7,29,1,0,,,0
+V120403,H00312,Mobile,179,1,16,Singapore,phone,2026-02-04,15.3,4,0,0,,,0
+V120404,H00312,Premium,649,1,18,Singapore,phone,2025-05-03,36.9,4,0,1,,,0
+V120405,H00313,Mobile,179,1,30,Bengaluru,tablet,2026-09-20,16.1,1,0,0,,,0
+V120406,H00314,Premium,649,4,33,Kolkata,phone,2026-10-30,31.6,6,1,0,,,0
+V120407,H00315,Basic,249,2,34,Pune,tablet,2026-11-26,10.4,1,0,0,,,0
+V120408,H00316,Mobile,179,1,16,Jaipur,tablet,2024-02-08,6.1,9,0,0,,,0
+V120409,H00317,Mobile,179,1,19,Toronto,phone,2025-08-02,5.2,10,0,0,,,0
+V120410,H00318,Basic,249,1,35,Mumbai,phone,2026-09-19,24.4,10,1,0,,,0
+V120411,H00319,Mobile,179,1,,Delhi,phone,2026-07-10,0.0,22,0,0,,,0
+V120412,H00320,Premium,649,2,36,Bengaluru,laptop,2026-09-16,33.3,0,0,0,,,0
+V120413,H00320,Mobile,179,1,32,Bengaluru,laptop,2022-09-11,0.0,31,0,0,,,0
+V120414,H00320,Premium,649,3,37,Bengaluru,phone,2026-05-01,29.1,2,0,0,,,0
+V120415,H00320,Mobile,179,1,26,Bengaluru,laptop,2026-11-30,7.2,43,1,0,,nothing new to watch,1
+V120416,H00320,Basic,249,2,16,Bengaluru,phone,2021-01-10,19.8,7,1,0,,,0
+V120417,H00321,Basic,249,1,37,Nairobi,tablet,2026-02-03,30.1,26,1,1,,,0
+V120418,H00322,Mobile,179,1,42,Toronto,phone,2022-08-14,9.3,12,1,0,,,0
+V120419,H00323,Mobile,179,1,23,Kolkata,smart-tv,2024-08-05,1.9,33,0,0,,,0
+V120420,H00324,Premium Annual,6499,3,34,Bengaluru,smart-tv,2026-06-18,,13,0,0,,,0
+V120421,H00325,Basic,249,3,38,Chennai,phone,2026-01-22,14.3,8,0,0,,,0
+V120422,H00326,Mobile,179,1,45,Toronto,phone,2026-04-08,8.7,15,0,1,,,0
+V120423,H00327,Mobile,179,1,23,Mumbai,phone,2022-04-10,9.9,3,0,0,,,0
+V120424,H00328,Basic,249,2,22,Pune,phone,2026-03-17,8.7,3,0,0,,,0
+V120425,H00328,Mobile,179,1,,Pune,phone,2023-04-19,15.2,0,0,0,,,0
+V120426,H00328,Premium,649,4,33,Pune,phone,2025-10-17,30.6,1,0,0,,,0
+V120427,H00328,Mobile,179,2,37,Pune,phone,2025-11-17,6.1,1,1,0,,,0
+V120428,H00329,Basic,249,2,35,Bengaluru,phone,2024-11-25,2.1,18,0,0,,,0
+V120429,H00330,Mobile,179,2,23,Bengaluru,phone,2026-05-29,8.3,0,0,0,FRIEND100,,0
+V120430,H00331,Basic,249,1,36,Pune,phone,2026-09-20,24.5,2,2,0,,,0
+V120431,H00332,Mobile,179,1,36,Singapore,laptop,2025-09-25,2.6,5,0,0,,,0
+V120432,H00332,Mobile,179,1,32,Singapore,smart-tv,2024-01-18,8.2,7,0,0,,,0
+V120433,H00333,Premium,649,3,,Chennai,tablet,2026-08-03,9.9,11,1,1,,payment problems,1
+V120434,H00334,Mobile,179,1,16,Hyderabad,phone,2026-08-19,5.9,4,0,0,,,0
+V120435,H00335,Mobile,179,1,46,Dubai,phone,2026-03-23,3.5,14,2,1,FRIEND100,payment problems,1
+V120436,H00336,Premium,649,1,,Mumbai,smart-tv,2023-11-15,31.2,0,0,0,,,0
+V120437,H00337,Mobile,179,1,26,Jaipur,phone,2025-11-21,15.0,0,1,0,,,0
+V120438,H00338,Mobile,179,1,18,Bengaluru,car-screen,2026-07-28,15.6,16,1,1,,,0
+V120439,H00339,Mobile,179,1,16,Mumbai,smart-tv,2024-10-27,2.5,1,0,0,,,0
+V120440,H00340,Premium,649,3,44,Delhi,phone,2026-10-08,,7,0,0,,too many apps,1
+V120441,H00341,Mobile,179,1,33,Delhi,phone,2026-08-31,,5,1,0,,,0
+V120442,H00342,Mobile,179,1,20,London,smart-tv,2025-11-21,0.0,36,0,0,,,0
+V120443,H00343,Mobile,179,1,49,Hyderabad,smart-tv,2026-11-04,7.6,0,0,0,,,0
+V120444,H00344,Premium,649,1,30,Chennai,tablet,2025-09-03,28.4,3,0,0,,,0
+V120445,H00345,Mobile,179,1,31,São Paulo,laptop,2023-12-24,6.6,3,0,0,,,0
+V120446,H00346,Premium,649,1,42,Hyderabad,smart-tv,2024-09-28,35.4,4,0,1,,,0
+V120447,H00347,Mobile,179,1,36,Nairobi,phone,2026-08-31,0.1,48,2,0,,payment problems,1
+V120448,H00348,Premium,649,3,21,London,smart-tv,2026-07-21,29.0,8,0,0,,nothing new to watch,1
+V120449,H00349,Mobile,179,1,39,Singapore,phone,2023-04-11,20.3,0,1,0,,,0
+V120450,H00350,Premium,649,3,46,Kolkata,phone,2026-06-13,24.8,2,1,0,,,0
+V120451,H00351,Mobile,179,1,36,Bengaluru,laptop,2026-11-06,4.8,2,0,1,,,0
+V120452,H00352,Mobile,179,1,42,Delhi,phone,2025-05-21,3.7,29,1,0,,,0
+V120453,H00352,Basic,249,1,28,Delhi,phone,2026-10-06,13.7,0,1,0,,,0
+V120454,H00352,Mobile,179,1,45,Delhi,phone,2026-09-04,5.1,16,0,0,,,0
+V120455,H00353,Basic,249,2,26,Mumbai,smart-tv,2024-11-02,22.0,4,0,0,,,0
+V120456,H00354,Premium,649,3,32,Bengaluru,smart-tv,2026-11-26,,4,0,0,,too many apps,1
+V120457,H00355,Mobile,179,1,35,Chennai,phone,2025-02-02,3.0,12,0,0,,,0
+V120458,H00356,Mobile,179,1,59,Jaipur,smart-tv,2026-07-09,5.6,1,1,0,STUDENT30,,0
+V120459,H00357,Basic,249,1,34,Hyderabad,smart-tv,2025-12-09,15.7,35,0,0,,,0
+V120460,H00358,Premium Annual,6499,4,34,Chennai,smart-tv,2026-07-21,32.3,36,1,1,,,0
+V120461,H00359,Mobile,179,1,22,London,smart-tv,2026-08-30,24.5,1,0,0,,,0
+V120462,H00360,Mobile,179,1,35,Singapore,phone,2026-11-03,15.0,1,0,0,,,0
+V120463,H00361,Premium,649,3,41,Chennai,smart-tv,2024-04-20,29.5,2,1,0,DIWALI25,,0
+V120464,H00362,Basic,249,1,66,Lisbon,phone,2025-11-12,12.7,3,0,0,,,0
+V120465,H00363,Mobile,179,1,25,São Paulo,laptop,2026-11-30,0.0,45,0,0,,too many apps,1
+V120466,H00364,Premium,649,3,32,Mumbai,smart-tv,2026-10-29,,3,0,0,,,0
+V120467,H00365,Basic,249,2,,Hyderabad,phone,2026-02-06,19.5,8,0,0,,,0
+V120468,H00365,Mobile,179,1,37,Hyderabad,phone,2025-08-31,4.3,1,0,1,,,0
+V120469,H00365,Mobile,179,1,42,Hyderabad,phone,2025-12-12,9.8,12,0,0,,,0
+V120470,H00365,Mobile,179,1,25,Hyderabad,phone,2026-08-04,10.5,20,0,0,,,0
+V120471,H00366,Premium,649,1,55,Chennai,smart-tv,2024-07-28,35.1,3,0,0,FRIEND100,,0
+V120472,H00367,Basic,249,2,35,Pune,phone,2026-05-08,11.9,3,0,0,,,0
+V120473,H00367,Mobile,179,1,42,Pune,phone,2026-11-18,9.6,1,0,0,,,0
+V120474,H00367,Premium,649,3,28,Pune,phone,2026-11-25,29.9,2,0,0,,,0
+V120475,H00367,Basic,249,2,34,Pune,phone,2025-06-22,19.0,7,1,0,,,0
+V120476,H00368,Mobile,179,1,32,Pune,phone,2024-08-28,12.6,3,1,0,,,0
+V120477,H00369,Mobile,179,1,,Nairobi,phone,2025-11-24,10.6,3,1,0,,,0
+V120478,H00370,Mobile,179,1,26,Jaipur,tablet,2021-04-25,1.8,45,0,0,,,0
+V120479,H00370,Premium,649,1,29,Jaipur,laptop,2024-06-01,12.6,8,0,1,,,0
+V120480,H00370,Mobile,179,1,0,Jaipur,smart-tv,2026-05-16,10.4,8,0,0,,,0
+V120481,H00370,Premium,649,4,29,Jaipur,tablet,2026-09-01,35.0,0,0,0,,,0
+V120482,H00371,Mobile,179,1,35,Singapore,phone,2026-06-20,11.4,3,1,0,,,0
+V120483,H00371,Mobile,179,1,39,Singapore,car-screen,2021-01-10,11.7,23,0,0,,price,1
+V120484,H00372,Mobile,179,1,29,Pune,phone,2026-07-21,4.4,19,0,0,,,0
+V120485,H00373,Mobile,179,1,23,Nairobi,laptop,2026-09-20,7.4,13,0,0,,,0
+V120486,H00374,Mobile,179,1,40,Jaipur,phone,2026-05-13,6.7,2,0,0,,,0
+V120487,H00375,Mobile,179,1,48,Mumbai,phone,2025-08-24,14.3,31,0,0,,,0
+V120488,H00376,Mobile,179,1,36,Nairobi,phone,2026-05-25,12.2,1,0,0,,,0
+V120489,H00376,Mobile,179,1,16,Nairobi,phone,2024-11-22,10.6,30,1,1,,,0
+V120490,H00377,Mobile,179,2,23,Toronto,laptop,2025-10-25,2.8,0,0,0,,,0
+V120491,H00378,Mobile,179,1,42,Singapore,phone,2026-10-08,1.4,16,0,0,,,0
+V120492,H00379,Premium,649,3,28,Hyderabad,smart-tv,2026-07-03,21.7,33,1,0,,too many apps,1
+V120493,H00380,Premium,649,4,38,Bengaluru,smart-tv,2026-08-25,29.3,2,0,0,,,0
+V120494,H00380,Mobile,179,1,36,Bengaluru,phone,2026-08-19,0.0,27,0,0,,,0
+V120495,H00380,Mobile,179,1,35,Bengaluru,phone,2022-04-24,5.3,1,2,0,,,0
+V120496,H00380,Mobile,179,1,41,Bengaluru,phone,2026-08-14,14.5,1,0,0,,,0
+V120497,H00381,Mobile,179,1,16,Mumbai,phone,2026-08-21,14.4,2,1,1,,,0
+V120498,H00382,Basic,249,1,34,London,phone,2026-09-22,9.9,1,0,0,,,0
+V120499,H00383,Mobile,179,1,35,Jaipur,smart-tv,2024-02-28,8.0,8,1,0,,,0
+V120500,H00384,Premium,649,3,41,Hyderabad,smart-tv,2026-09-04,33.7,1,1,1,,,0
+V120501,H00385,Mobile,179,1,39,Delhi,phone,2025-04-10,10.9,4,0,0,,,0
+V120502,H00386,Premium,649,1,29,Chennai,phone,2026-01-08,21.5,0,0,0,,moving to another app,1
+V120503,H00386,Mobile,179,1,28,Chennai,laptop,2025-06-18,6.9,9,1,1,,too many apps,1
+V120504,H00386,Basic,249,3,33,Chennai,phone,2026-10-23,17.1,2,0,0,,,0
+V120505,H00386,Mobile,179,1,19,Chennai,phone,2025-06-30,14.6,34,2,0,,,0
+V120506,H00387,Basic,249,2,33,London,phone,2026-07-12,16.3,1,0,0,,,0
+V120507,H00388,Mobile,179,1,37,Pune,phone,2026-10-16,15.2,23,0,0,,,0
+V120508,H00389,Premium,649,2,16,Nairobi,phone,2026-11-24,8.8,3,0,2,,too many apps,1
+V120509,H00390,Basic,249,1,16,Delhi,smart-tv,2026-05-10,22.6,15,0,0,,,0
+V120510,H00391,Mobile,179,1,,Mumbai,laptop,2025-08-23,11.1,48,0,2,,,0
+V120511,H00392,Premium,649,4,35,London,smart-tv,2026-11-12,36.5,6,0,0,,,0
+V120512,H00393,Premium,649,3,27,Pune,smart-tv,2025-06-25,28.6,3,0,0,,moving to another app,1
+V120513,H00394,Mobile,179,1,18,London,smart-tv,2026-08-15,0.0,26,0,0,,,0
+V120514,H00395,Mobile,179,1,37,Singapore,phone,2026-11-09,6.9,1,1,0,,,0
+V120515,H00396,Premium,649,4,35,Kolkata,smart-tv,2023-02-10,,2,0,0,,,0
+V120516,H00397,Basic,249,2,32,Dubai,tablet,2026-11-02,7.9,5,0,0,,,0
+V120517,H00398,Mobile,179,1,46,Mumbai,phone,2026-01-15,20.7,26,1,1,,,0
+V120518,H00399,Basic,249,3,34,Chennai,phone,2026-02-11,26.4,0,0,1,,,0
+V120519,H00400,Mobile,179,1,30,Mumbai,car-screen,2025-05-03,3.3,1,0,0,,,0
+V120520,H00401,Mobile,179,1,,Bengaluru,phone,2025-12-03,6.0,29,0,1,,too many apps,1
+V120521,H00402,Basic,249,1,32,Mumbai,smart-tv,2026-09-07,16.8,14,0,0,,,0
+V120522,H00403,Mobile,179,1,42,Mumbai,laptop,2024-01-16,11.7,6,0,0,,,0
+V120523,H00404,Mobile,179,2,49,Toronto,phone,2026-11-08,12.8,15,0,0,,,0
+V120524,H00405,Mobile,179,2,33,São Paulo,laptop,2026-11-15,13.2,1,0,0,,,0
+V120525,H00406,Premium,649,3,51,London,tablet,2025-01-21,29.8,1,0,0,,,0
+V120526,H00407,Basic,249,1,38,Lisbon,phone,2026-06-26,22.7,14,0,0,,,0
+V120527,H00408,Basic,249,1,,Singapore,phone,2026-09-11,13.5,4,0,0,,,0
+V120528,H00409,Premium,649,3,44,Bengaluru,phone,2025-04-09,37.8,2,0,0,,,0
+V120529,H00410,Basic,249,1,,Hyderabad,phone,2021-01-10,16.5,0,0,0,,price,1
+V120530,H00411,Basic,249,2,21,Dubai,smart-tv,2024-07-04,12.2,8,0,0,FRIEND100,,0
+V120531,H00412,Basic,249,3,42,Delhi,phone,2026-07-03,25.9,4,0,0,,,0
+V120532,H00413,Basic,249,1,27,Bengaluru,phone,2025-12-14,9.5,12,1,0,STUDENT30,,0
+V120533,H00414,Mobile,179,1,30,Jaipur,smart-tv,2026-11-02,9.1,2,0,0,,,0
+V120534,H00415,Premium,649,4,34,Pune,smart-tv,2026-10-28,25.3,11,0,0,,moving to another app,1
+V120535,H00416,Mobile,179,1,26,Lisbon,phone,2025-08-25,15.7,3,0,0,,,0
+V120536,H00417,Basic,249,2,44,Lisbon,laptop,2026-02-17,22.9,5,1,0,,,0
+V120537,H00417,Basic,249,1,28,Lisbon,laptop,2023-05-20,22.0,9,2,0,,,0
+V120538,H00417,Mobile,179,1,35,Lisbon,phone,2026-11-01,6.5,7,1,0,,,0
+V120539,H00418,Premium Annual,6499,3,16,Lisbon,tablet,2021-11-05,37.9,3,0,0,,,0
+V120540,H00419,Mobile,179,1,43,Nairobi,phone,2021-11-27,3.9,4,0,1,,payment problems,1
+V120541,H00420,Basic,249,3,24,Kolkata,smart-tv,2024-04-01,23.3,7,0,0,,,0
+V120542,H00421,Basic,249,1,18,Lisbon,tablet,2025-07-16,25.1,0,0,0,,,0
+V120543,H00422,Mobile,179,1,21,Hyderabad,laptop,2026-01-22,9.4,7,0,0,,,0
+V120544,H00422,Basic,249,2,41,Hyderabad,laptop,2026-10-23,14.3,2,0,0,,,0
+V120545,H00422,Mobile,179,1,29,Hyderabad,laptop,2024-12-03,8.5,2,0,0,,,0
+V120546,H00423,Mobile,179,2,30,Pune,phone,2025-05-01,0.8,3,0,1,,,0
+V120547,H00424,Mobile,179,1,42,Toronto,laptop,2024-01-31,0.9,16,1,1,,,0
+V120548,H00425,Premium,649,4,34,Chennai,phone,2022-12-15,36.2,0,1,0,FRIEND100,,0
+V120549,H00426,Mobile,179,1,32,Singapore,phone,2026-10-18,2.5,12,0,1,,,0
+V120550,H00426,Premium,649,2,37,Singapore,phone,2024-07-16,35.5,3,0,0,,,0
+V120551,H00426,Mobile,179,1,19,Singapore,phone,2026-10-01,13.5,7,1,0,,,0
+V120552,H00426,Mobile,179,1,33,Singapore,phone,2026-08-24,19.8,0,0,0,,,0
+V120553,H00427,Basic,249,2,23,Bengaluru,smart-tv,2026-03-07,10.3,7,0,1,,,0
+V120554,H00427,Mobile,179,1,44,Bengaluru,tablet,2026-09-13,10.6,2,1,0,DIWALI25,,0
+V120555,H00428,Basic,249,1,38,Hyderabad,phone,2026-06-17,14.9,10,0,0,,,0
+V120556,H00428,Premium,649,1,34,Hyderabad,phone,2026-11-04,33.9,1,0,0,,,0
+V120557,H00429,Premium,649,3,27,Nairobi,smart-tv,2026-07-15,,0,0,0,,,0
+V120558,H00430,Basic,249,2,20,Pune,laptop,2024-09-17,18.5,12,0,1,,,0
+V120559,H00431,Mobile,179,1,17,Mumbai,phone,2026-08-08,8.6,9,0,0,,,0
+V120560,H00432,Mobile,179,1,18,Chennai,laptop,2026-11-17,19.2,5,0,0,,,0
+V120561,H00432,Mobile,179,1,17,Chennai,laptop,2026-02-20,,8,0,0,,,0
+V120562,H00432,Basic,249,1,28,Chennai,laptop,2025-10-06,12.8,4,0,0,,,0
+V120563,H00432,Mobile,179,2,24,Chennai,laptop,2026-07-03,13.0,14,0,1,,,0
+V120564,H00433,Basic,249,2,29,Jaipur,smart-tv,2025-07-16,17.7,1,1,0,,,0
+V120565,H00433,Basic,249,1,22,Jaipur,smart-tv,2026-09-20,9.6,3,1,1,,,0
+V120566,H00433,Premium,649,3,37,Jaipur,phone,2024-08-13,18.6,1,1,0,WELCOME50,,0
+V120567,H00434,Mobile,179,1,38,Pune,phone,2025-09-30,5.9,0,0,0,,,0
+V120568,H00435,Premium,649,1,37,Kolkata,phone,2024-05-03,22.1,0,0,0,,,0
+V120569,H00435,Mobile,179,1,,Kolkata,phone,2026-02-22,11.7,7,1,1,,,0
+V120570,H00435,Premium,649,3,0,Kolkata,phone,2025-10-16,18.3,3,2,0,,exams,1
+V120571,H00435,Basic,249,1,21,Kolkata,phone,2026-09-23,22.3,3,1,0,,,0
+V120572,H00436,Mobile,179,1,21,Delhi,phone,2026-04-22,11.7,4,0,0,,,0
+V120573,H00437,Premium,649,3,37,Pune,smart-tv,2025-12-07,31.5,4,0,0,,,0
+V120574,H00438,Basic,249,2,39,Hyderabad,phone,2025-09-04,6.0,8,1,0,WELCOME50,,0
+V120575,H00439,Mobile,179,1,,Nairobi,phone,2026-07-09,12.7,16,0,0,,,0
+V120576,H00440,Basic,249,1,29,Bengaluru,phone,2026-05-13,22.4,1,1,1,,,0
+V120577,H00441,Mobile,179,1,22,Pune,phone,2026-07-23,6.3,11,0,0,,,0
+V120578,H00442,Premium,649,2,33,Hyderabad,phone,2021-01-10,30.1,2,0,0,FRIEND100,,0
+V120579,H00443,Mobile,179,1,17,Toronto,phone,2026-08-21,11.8,11,1,0,,,0
+V120580,H00444,Basic,249,1,35,Hyderabad,phone,2022-05-13,19.5,23,0,0,,too many apps,1
+V120581,H00444,Mobile,179,1,29,Hyderabad,phone,2026-10-02,8.7,4,0,0,,,0
+V120582,H00445,Mobile,179,1,28,Mumbai,smart-tv,2026-01-22,3.4,1,0,0,,,0
+V120583,H00446,Premium,649,2,35,Pune,smart-tv,2024-03-31,25.0,11,1,0,,too many apps,1
+V120584,H00446,Premium,649,4,26,Pune,smart-tv,2026-03-09,27.8,6,0,0,,,0
+V120585,H00447,Mobile,179,1,29,Nairobi,phone,2026-02-14,8.6,27,1,0,,,0
+V120586,H00448,Basic,249,2,28,Delhi,phone,2026-07-01,26.2,12,1,0,STUDENT30,,0
+V120587,H00448,Mobile,179,1,29,Delhi,laptop,2026-01-20,19.5,5,0,1,,,0
+V120588,H00449,Mobile,179,1,33,Delhi,tablet,2025-11-10,2.0,32,0,0,,,0
+V120589,H00450,Premium,649,1,29,Hyderabad,laptop,2026-11-03,30.1,3,0,0,,price,1
+V120590,H00451,Premium,649,2,27,Mumbai,phone,2026-07-21,23.6,3,1,0,,,0
+V120591,H00452,Basic,249,2,39,Delhi,phone,2022-02-17,16.1,16,0,0,,,0
+V120592,H00453,Mobile,179,1,37,Delhi,phone,2026-09-20,8.3,15,0,0,,,0
+V120593,H00454,Basic,249,3,26,Delhi,phone,2025-06-08,25.4,3,0,0,,,0
+V120594,H00455,Basic,249,2,27,Delhi,phone,2024-08-31,16.4,3,0,0,,,0
+V120595,H00456,Premium,649,2,40,Bengaluru,laptop,2025-08-30,37.8,20,0,0,,,0
+V120596,H00456,Premium,649,3,16,Bengaluru,laptop,2026-10-06,36.4,8,0,0,,,0
+V120597,H00456,Basic,249,2,39,Bengaluru,laptop,2025-04-16,27.4,0,0,0,,,0
+V120598,H00457,Premium,649,1,16,Jaipur,laptop,2024-09-13,21.1,5,0,0,,,0
+V120599,H00458,Basic,249,2,48,Nairobi,tablet,2026-06-13,20.9,2,0,0,,,0
+V120600,H00459,Basic,249,2,20,Delhi,phone,2026-04-20,20.1,6,0,0,,,0
+V120601,H00460,Mobile,179,1,27,Chennai,car-screen,2024-06-23,7.9,20,1,0,,nothing new to watch,1
+V120602,H00461,Mobile,179,1,33,Mumbai,car-screen,2026-11-26,3.8,3,1,0,,,0
+V120603,H00462,Mobile,179,1,44,Kolkata,tablet,2024-09-13,15.7,8,0,0,,,0
+V120604,H00463,Premium,649,4,16,Mumbai,tablet,2023-09-20,27.3,1,0,0,,,0
+V120605,H00464,Mobile,179,1,0,Pune,phone,2026-04-19,2.0,6,1,1,,,0
+V120606,H00465,Mobile,179,1,,Toronto,phone,2026-04-17,15.1,38,0,0,,,0
+V120607,H00466,Mobile,179,1,39,Pune,tablet,2025-01-27,6.1,0,0,0,,price,1
+V120608,H00467,Mobile,179,1,35,Toronto,phone,2023-06-03,3.4,40,0,0,,,0
+V120609,H00467,Basic,249,1,33,Toronto,phone,2025-10-28,21.3,6,0,0,WELCOME50,,0
+V120610,H00467,Mobile,179,2,38,Toronto,laptop,2026-07-27,8.3,0,0,0,,,0
+V120611,H00467,Basic,249,2,46,Toronto,phone,2026-08-28,8.8,3,0,2,,,0
+V120612,H00468,Premium,649,2,26,Nairobi,phone,2025-02-03,33.3,3,1,0,,,0
+V120613,H00469,Mobile,179,1,16,Pune,phone,2026-01-14,20.2,3,0,1,,,0
+V120614,H00470,Premium,649,4,32,Delhi,smart-tv,2025-04-06,34.1,0,0,0,,,0
+V120615,H00471,Premium,649,3,21,Kolkata,phone,2025-02-08,20.4,4,0,1,FRIEND100,nothing new to watch,1
+V120616,H00472,Basic,249,2,29,Pune,car-screen,2026-04-08,9.8,3,0,0,,,0
+V120617,H00473,Mobile,179,1,27,Chennai,laptop,2026-09-19,20.0,5,1,0,,,0
+V120618,H00474,Premium,649,2,,Bengaluru,smart-tv,2026-10-05,29.0,3,0,0,,,0
+V120619,H00474,Mobile,179,1,30,Bengaluru,smart-tv,2025-12-09,16.0,11,0,0,,,0
+V120620,H00475,Basic,249,1,29,Kolkata,phone,2026-10-03,9.7,13,0,0,,,0
+V120621,H00476,Mobile,179,1,26,Pune,laptop,2026-09-24,14.3,0,0,0,,,0
+V120622,H00477,Mobile,179,1,41,Delhi,tablet,2025-07-03,4.3,12,0,0,,,0
+V120623,H00478,Basic,249,1,31,Jaipur,phone,2026-02-25,15.3,2,0,0,,,0
+V120624,H00479,Premium,649,4,16,Jaipur,laptop,2026-07-02,45.0,1,1,0,,,0
+V120625,H00480,Premium,649,1,24,Delhi,smart-tv,2025-05-22,32.0,1,0,0,,,0
+V120626,H00481,Mobile,179,1,19,London,smart-tv,2026-09-03,10.2,6,1,0,,,0
+V120627,H00482,Basic,249,1,34,Pune,laptop,2025-06-03,12.9,14,0,0,,,0
+V120628,H00483,Basic,249,2,36,Dubai,smart-tv,2026-09-13,11.8,20,1,0,,,0
+V120629,H00484,Mobile,179,1,38,Lisbon,phone,2025-11-19,0.0,23,0,0,,,0
+V120630,H00484,Premium,649,4,23,Lisbon,phone,2025-09-13,27.4,11,0,0,,,0
+V120631,H00484,Premium,649,2,38,Lisbon,phone,2026-10-10,27.3,4,0,0,,,0
+V120632,H00484,Premium,649,1,26,Lisbon,phone,2026-06-20,14.2,6,0,2,,,0
+V120633,H00485,Mobile,179,1,25,Pune,laptop,2025-06-26,11.9,0,0,0,,,0
+V120634,H00486,Premium,649,4,34,Jaipur,smart-tv,2026-11-01,23.8,1,1,0,,,0
+V120635,H00487,Premium,649,2,41,Dubai,phone,2025-03-13,21.0,6,1,0,,,0
+V120636,H00488,Mobile,179,1,34,Hyderabad,laptop,2026-08-07,21.8,3,0,0,,,0
+V120637,H00489,Basic,249,2,31,Singapore,tablet,2023-03-27,3.3,0,2,0,,,0
+V120638,H00490,Basic,249,1,48,Mumbai,phone,2026-08-20,13.4,4,2,0,,,0
+V120639,H00491,Mobile,179,1,31,Hyderabad,smart-tv,2023-04-26,14.6,9,0,1,,,0
+V120640,H00491,Basic,249,3,21,Hyderabad,phone,2024-01-12,8.7,5,0,0,,,0
+V120641,H00492,Basic,249,1,36,Delhi,phone,2024-04-10,25.3,6,0,0,,,0
+V120642,H00492,Premium,649,1,41,Delhi,smart-tv,2026-09-01,16.4,7,0,1,,nothing new to watch,1
+V120643,H00493,Basic,249,3,20,São Paulo,tablet,2026-10-07,6.1,37,1,0,,nothing new to watch,1
+V120644,H00494,Mobile,179,1,35,Nairobi,phone,2025-08-16,18.4,9,1,1,,,0
+V120645,H00495,Basic,249,1,24,Pune,laptop,2026-09-21,12.5,0,0,0,,,0
+V120646,H00496,Premium,649,3,,São Paulo,phone,2026-05-26,20.2,0,1,1,,too many apps,1
+V120647,H00496,Premium,649,2,33,São Paulo,phone,2024-12-08,44.5,1,2,1,,,0
+V120648,H00496,Mobile,179,2,45,São Paulo,phone,2025-04-25,5.4,15,1,0,,,0
+V120649,H00496,Mobile,179,2,24,São Paulo,phone,2024-02-13,13.8,2,0,0,,,0
+V120650,H00497,Premium,649,2,38,Bengaluru,smart-tv,2026-05-29,14.8,0,0,1,,,0
+V120651,H00498,Premium,649,4,33,Dubai,smart-tv,2024-09-02,25.4,15,1,0,,,0
+V120652,H00499,Premium Annual,6499,1,28,Mumbai,smart-tv,2026-09-22,52.9,2,3,0,,,0
+V120653,H00500,Mobile,179,1,23,Delhi,phone,2024-02-22,16.5,1,1,0,,,0
+V120654,H00501,Mobile,179,1,40,Mumbai,phone,2026-09-24,9.5,3,1,0,,,0
+V120655,H00502,Basic,249,2,24,Mumbai,phone,2026-05-29,28.0,0,0,0,,,0
+V120656,H00503,Mobile,179,1,43,Jaipur,laptop,2026-03-07,12.8,15,0,0,,,0
+V120657,H00504,Mobile,179,1,33,Hyderabad,phone,2026-11-26,10.0,5,0,0,,,0
+V120658,H00505,Mobile,179,1,30,Singapore,phone,2026-06-14,6.5,6,0,0,,,0
+V120659,H00506,Basic,249,1,25,Delhi,laptop,2024-11-09,13.7,8,0,0,,,0
+V120660,H00507,Basic,249,2,20,Delhi,smart-tv,2024-06-13,9.2,0,0,0,,,0
+V120661,H00507,Mobile,179,1,39,Delhi,phone,2026-05-07,7.1,0,0,0,,,0
+V120662,H00508,Mobile,179,1,41,Hyderabad,tablet,2026-10-08,11.1,6,1,0,,,0
+V120663,H00509,Basic,249,1,31,Dubai,laptop,2026-02-01,9.0,1,0,0,,,0
+V120664,H00510,Mobile,179,1,33,Bengaluru,phone,2021-01-10,22.0,0,0,0,,moving to another app,1
+V120665,H00511,Mobile,179,1,20,Jaipur,laptop,2024-11-03,14.5,13,0,0,FRIEND100,,0
+V120666,H00512,Basic,249,2,32,Hyderabad,phone,2023-10-26,14.1,13,0,0,,,0
+V120667,H00512,Mobile,179,1,52,Hyderabad,phone,2024-10-22,0.0,30,0,0,,,0
+V120668,H00512,Mobile,179,1,16,Hyderabad,smart-tv,2024-08-22,0.9,0,1,0,,,0
+V120669,H00513,Mobile,179,1,30,Delhi,phone,2021-01-10,5.0,15,0,0,,,0
+V120670,H00514,Mobile,179,1,38,Nairobi,phone,2025-12-24,9.6,6,0,1,,,0
+V120671,H00515,Mobile,179,2,23,Delhi,phone,2023-11-27,9.2,9,0,0,,,0
+V120672,H00515,Mobile,179,1,31,Delhi,phone,2025-08-16,6.8,7,2,0,,,0
+V120673,H00515,Mobile,179,1,31,Delhi,phone,2026-02-06,5.9,2,0,1,,,0
+V120674,H00515,Premium Annual,6499,3,29,Delhi,smart-tv,2025-03-27,35.4,5,0,0,,,0
+V120675,H00516,Basic,249,2,30,Jaipur,phone,2025-10-14,27.7,2,1,0,,,0
+V120676,H00516,Basic,249,1,40,Jaipur,phone,2026-05-07,20.0,2,0,0,,,0
+V120677,H00517,Premium,649,1,26,Chennai,phone,2024-10-27,10.5,11,1,0,,,0
+V120678,H00518,Basic,249,1,39,Hyderabad,smart-tv,2025-12-07,11.7,2,0,0,,,0
+V120679,H00518,Mobile,179,1,36,Hyderabad,smart-tv,2026-10-12,0.0,65,0,0,,,0
+V120680,H00519,Mobile,179,1,49,Bengaluru,phone,2026-11-27,6.7,2,0,0,,,0
+V120681,H00520,Premium,649,3,28,Hyderabad,smart-tv,2024-02-06,40.2,3,1,1,,,0
+V120682,H00520,Basic,249,1,35,Hyderabad,phone,2026-03-10,10.1,21,0,2,,exams,1
+V120683,H00520,Mobile,179,1,17,Hyderabad,smart-tv,2026-11-23,13.8,11,3,1,,,0
+V120684,H00521,Mobile,179,1,31,Bengaluru,phone,2025-12-26,8.2,6,1,0,,,0
+V120685,H00522,Basic,249,2,28,Chennai,phone,2024-08-27,10.9,11,1,0,,,0
+V120686,H00522,Mobile,179,1,16,Chennai,phone,2026-06-18,11.3,16,1,0,,,0
+V120687,H00522,Basic,249,1,31,Chennai,phone,2024-11-05,11.3,14,0,1,,too many apps,1
+V120688,H00523,Mobile,179,1,23,Nairobi,phone,2026-01-20,12.8,5,0,1,,price,1
+V120689,H00524,Mobile,179,1,27,Jaipur,smart-tv,2026-09-06,13.1,0,1,0,,,0
+V120690,H00525,Mobile,179,1,20,Delhi,phone,2026-09-05,2.5,6,1,0,,,0
+V120691,H00526,Premium,649,3,26,Chennai,smart-tv,2026-03-28,16.6,1,1,1,,payment problems,1
+V120692,H00527,Basic,249,1,39,São Paulo,phone,2025-11-19,14.0,2,0,0,,,0
+V120693,H00528,Mobile,179,1,18,Pune,phone,2026-08-10,,11,1,0,,nothing new to watch,1
+V120694,H00529,Mobile,179,1,22,Singapore,phone,2026-10-30,8.7,23,2,0,,payment problems,1
+V120695,H00530,Mobile,179,2,32,Lisbon,phone,2024-09-01,5.9,1,1,0,,,0
+V120696,H00531,Mobile,179,1,17,Jaipur,phone,2025-04-09,7.5,9,0,0,,,0
+V120697,H00531,Premium Annual,6499,2,16,Jaipur,phone,2025-12-25,17.2,4,0,1,,,0
+V120698,H00532,Basic,249,1,39,Kolkata,laptop,2025-11-29,6.1,0,0,0,,,0
+V120699,H00533,Mobile,179,1,21,Bengaluru,phone,2024-01-18,,8,0,1,,,0
+V120700,H00534,Basic,249,2,21,Mumbai,phone,2026-10-02,18.2,5,1,0,,,0
+V120701,H00535,Mobile,179,1,25,Mumbai,laptop,2023-09-20,19.6,11,0,0,,,0
+V120702,H00536,Mobile,179,1,25,São Paulo,phone,2026-11-27,4.5,2,0,0,DIWALI25,,0
+V120703,H00537,Mobile,179,1,39,Pune,phone,2024-12-18,15.0,1,0,0,,,0
+V120704,H00538,Basic,249,2,33,Bengaluru,tablet,2023-06-20,18.0,6,0,0,,,0
+V120705,H00539,Basic,249,2,39,Singapore,phone,2026-04-29,6.6,3,0,2,,,0
+V120706,H00539,Basic,249,3,17,Singapore,phone,2023-10-29,11.5,2,1,0,,,0
+V120707,H00540,Mobile,179,2,20,Singapore,phone,2025-10-24,5.0,11,0,0,,,0
+V120708,H00541,Mobile,179,2,42,Singapore,phone,2026-06-26,15.2,5,1,0,,,0
+V120709,H00542,Premium,649,2,45,Hyderabad,laptop,2026-01-29,29.3,5,0,0,,price,1
+V120710,H00543,Mobile,179,1,35,Jaipur,smart-tv,2025-05-10,8.2,11,0,0,,,0
+V120711,H00544,Mobile,179,1,17,London,phone,2025-10-26,7.5,7,1,0,,,0
+V120712,H00545,Basic,249,2,0,Bengaluru,tablet,2025-04-29,11.7,11,0,0,,,0
+V120713,H00546,Basic,249,2,54,Lisbon,phone,2026-01-07,15.1,9,0,0,,,0
+V120714,H00547,Mobile,179,1,30,Jaipur,phone,2026-01-08,7.4,0,1,0,,,0
+V120715,H00548,Premium,649,2,45,Bengaluru,car-screen,2025-05-31,26.9,2,0,1,,,0
+V120716,H00549,Mobile,179,1,16,London,smart-tv,2025-03-08,12.8,4,0,0,,,0
+V120717,H00550,Mobile,179,2,32,Chennai,laptop,2026-11-10,3.7,12,0,0,,,0
+V120718,H00550,Mobile,179,1,22,Chennai,laptop,2026-02-09,1.8,11,0,0,,,0
+V120719,H00551,Mobile,179,1,42,Kolkata,phone,2025-05-30,3.9,9,0,0,,,0
+V120720,H00552,Basic,249,3,45,Jaipur,laptop,2025-03-27,15.5,3,2,0,,,0
+V120721,H00552,Mobile,179,1,21,Jaipur,phone,2025-12-13,7.2,9,0,1,,,0
+V120722,H00552,Mobile,179,1,39,Jaipur,laptop,2025-04-15,3.5,5,1,0,,,0
+V120723,H00553,Mobile,179,1,22,Lisbon,tablet,2026-09-03,11.3,10,0,1,,,0
+V120724,H00554,Mobile,179,1,48,Delhi,phone,2026-04-12,4.5,6,1,0,,,0
+V120725,H00555,Basic,249,1,36,Dubai,phone,2024-10-13,12.5,0,1,0,,,0
+V120726,H00556,Basic,249,3,18,Kolkata,laptop,2026-11-06,12.7,11,0,0,,,0
+V120727,H00556,Mobile,179,1,19,Kolkata,laptop,2026-01-16,9.1,9,0,0,,,0
+V120728,H00556,Basic,249,1,48,Kolkata,laptop,2024-06-03,24.5,0,0,0,,,0
+V120729,H00557,Mobile,179,1,37,Hyderabad,tablet,2025-09-16,10.7,3,0,0,,,0
+V120730,H00558,Premium,649,4,30,Bengaluru,car-screen,2026-02-27,19.5,5,0,0,,,0
+V120731,H00559,Basic,249,3,39,Bengaluru,phone,2026-06-23,13.2,4,1,1,,,0
+V120732,H00560,Basic,249,2,16,Pune,phone,2026-08-20,7.4,2,0,0,,too many apps,1
+V120733,H00560,Basic,249,1,27,Pune,phone,2026-09-26,22.0,6,0,0,,,0
+V120734,H00561,Mobile,179,1,26,Lisbon,laptop,2026-04-22,6.4,28,3,0,,,0
+V120735,H00562,Mobile,179,1,44,Dubai,smart-tv,2026-09-03,5.4,15,2,1,,,0
+V120736,H00562,Basic,249,2,46,Dubai,smart-tv,2026-09-06,23.8,1,0,0,,,0
+V120737,H00563,Basic,249,2,30,Pune,phone,2026-02-04,13.9,1,0,0,,,0
+V120738,H00564,Mobile,179,1,25,Chennai,phone,2026-03-16,9.9,0,0,0,,,0
+V120739,H00565,Mobile,179,1,0,Mumbai,phone,2026-11-03,4.0,1,0,0,,,0
+V120740,H00566,Premium,649,3,29,Chennai,tablet,2025-01-13,25.4,0,2,0,,payment problems,1
+V120741,H00567,Mobile,179,1,17,Mumbai,smart-tv,2021-06-02,9.5,1,0,0,,,0
+V120742,H00568,Premium,649,2,27,Hyderabad,smart-tv,2025-06-10,26.9,6,0,0,,,0
+V120743,H00569,Mobile,179,1,16,Singapore,tablet,2026-10-11,12.4,6,0,0,,,0
+V120744,H00570,Mobile,179,2,22,Chennai,phone,2025-03-18,5.8,2,0,0,,,0
+V120745,H00570,Mobile,179,1,27,Chennai,laptop,2026-09-28,10.1,19,0,0,,,0
+V120746,H00571,Mobile,179,1,44,Pune,phone,2026-04-03,11.8,2,0,0,,,0
+V120747,H00571,Mobile,179,1,36,Pune,phone,2024-09-16,9.8,5,0,0,,,0
+V120748,H00572,Basic,249,3,0,Kolkata,phone,2026-04-03,21.4,4,0,0,,,0
+V120749,H00573,Mobile,179,1,19,Pune,phone,2026-11-23,10.3,3,0,0,WELCOME50,,0
+V120750,H00574,Basic,249,2,28,Jaipur,phone,2025-10-29,6.6,28,0,0,,,0
+V120751,H00574,Mobile,179,1,16,Jaipur,phone,2025-12-07,15.7,1,0,0,,,0
+V120752,H00574,Mobile,179,2,34,Jaipur,phone,2026-11-22,9.8,2,0,0,,,0
+V120753,H00575,Basic,249,1,31,Kolkata,smart-tv,2026-04-05,21.7,0,0,0,,,0
+V120754,H00576,Mobile,179,1,36,Pune,laptop,2026-08-09,5.6,44,1,0,,,0
+V120755,H00577,Mobile,179,2,23,Bengaluru,phone,2024-12-28,4.6,10,0,0,,,0
+V120756,H00578,Premium Annual,6499,3,34,Toronto,smart-tv,2025-11-16,25.9,1,1,0,,,0
+V120757,H00579,Premium,649,3,34,Mumbai,tablet,2026-02-08,25.9,5,0,1,DIWALI25,,0
+V120758,H00580,Mobile,179,2,47,Singapore,phone,2024-08-25,18.9,4,1,1,,,0
+V120759,H00581,Premium,649,3,16,Pune,phone,2025-10-10,32.0,11,0,0,,,0
+V120760,H00581,Basic,249,1,42,Pune,tablet,2026-10-25,23.8,4,0,0,,,0
+V120761,H00582,Mobile,179,1,21,Mumbai,laptop,2026-05-31,0.6,90,0,0,,exams,1
+V120762,H00582,Premium,649,4,19,Mumbai,phone,2026-07-04,24.7,4,0,0,,,0
+V120763,H00583,Basic,249,3,34,Kolkata,phone,2022-12-18,14.5,5,1,1,,,0
+V120764,H00584,Basic,249,2,47,Delhi,smart-tv,2024-08-24,5.9,26,0,1,,,0
+V120765,H00585,Basic,249,2,46,Bengaluru,phone,2025-12-21,23.9,2,0,1,,,0
+V120766,H00586,Premium,649,4,27,Dubai,smart-tv,2025-06-13,18.9,5,2,1,,nothing new to watch,1
+V120767,H00587,Mobile,179,1,,Pune,phone,2026-11-24,17.1,17,0,0,,,0
+V120768,H00588,Basic,249,2,23,Nairobi,phone,2025-11-01,12.2,28,1,0,,,0
+V120769,H00589,Mobile,179,1,28,Jaipur,smart-tv,2025-03-02,14.5,12,0,0,,,0
+V120770,H00590,Mobile,179,1,16,Hyderabad,phone,2024-04-17,10.0,3,0,0,,,0
+V120771,H00591,Mobile,179,2,21,Delhi,phone,2026-01-14,16.3,19,0,0,,,0
+V120772,H00591,Premium Annual,6499,2,22,Delhi,smart-tv,2026-01-25,21.7,19,1,0,,,0
+V120773,H00592,Premium,649,2,45,Delhi,smart-tv,2026-11-03,33.0,0,0,0,,,0
+V120774,H00593,Basic,249,1,38,Delhi,tablet,2025-04-18,18.8,4,1,0,,,0
+V120775,H00594,Mobile,179,1,24,Dubai,phone,2026-09-21,16.6,2,0,0,,,0
+V120776,H00595,Mobile,179,1,34,Mumbai,phone,2026-06-08,9.5,9,1,0,,,0
+V120777,H00596,Basic,249,2,28,Jaipur,phone,2026-03-24,16.3,10,0,0,,,0
+V120778,H00597,Basic,249,3,16,Mumbai,smart-tv,2024-12-07,16.9,3,1,1,,,0
+V120779,H00597,Premium,649,4,16,Mumbai,smart-tv,2025-05-25,,0,0,0,,,0
+V120780,H00598,Basic,249,2,35,Pune,tablet,2026-03-02,5.8,8,0,0,,,0
+V120781,H00599,Basic,249,2,19,Pune,phone,2025-10-07,20.8,4,0,0,,,0
+V120782,H00600,Mobile,179,2,28,Hyderabad,phone,2024-08-23,,6,0,0,,,0
+V120783,H00601,Basic,249,2,42,Delhi,tablet,2025-04-18,19.0,3,0,0,,,0
+V120784,H00602,Premium,649,4,44,Mumbai,phone,2023-08-15,36.0,5,1,1,,,0
+V120785,H00603,Basic,249,1,53,Singapore,phone,2024-07-24,24.5,1,0,0,,,0
+V120786,H00604,Mobile,179,1,34,Kolkata,phone,2024-07-05,16.0,0,1,1,,,0
+V120787,H00605,Premium,649,3,17,Mumbai,smart-tv,2026-01-19,38.4,0,0,0,,,0
+V120788,H00606,Mobile,179,1,,Bengaluru,laptop,2026-01-16,8.9,2,0,0,,nothing new to watch,1
+V120789,H00606,Mobile,179,1,46,Bengaluru,laptop,2024-12-22,16.1,3,1,0,,,0
+V120790,H00607,Mobile,179,2,24,Nairobi,phone,2024-01-31,13.8,0,2,0,,,0
+V120791,H00608,Premium,649,2,,Mumbai,phone,2026-05-11,32.4,7,1,0,,,0
+V120792,H00609,Mobile,179,1,31,Bengaluru,phone,2026-11-07,7.1,1,0,0,,,0
+V120793,H00610,Mobile,179,1,36,Bengaluru,phone,2023-08-27,9.5,28,0,0,,,0
+V120794,H00611,Premium,649,3,,Lisbon,smart-tv,2025-08-11,17.4,3,0,0,,,0
+V120795,H00611,Basic,249,2,46,Lisbon,smart-tv,2026-02-05,4.2,18,0,0,DIWALI25,,0
+V120796,H00612,Mobile,179,1,23,Nairobi,phone,2025-08-04,20.6,6,1,0,,,0
+V120797,H00613,Premium,649,2,28,Nairobi,laptop,2025-04-16,21.1,6,0,1,,,0
+V120798,H00613,Mobile,179,1,16,Nairobi,laptop,2025-10-20,1.1,9,0,1,,,0
+V120799,H00613,Mobile,179,1,42,Nairobi,smart-tv,2022-05-25,10.5,16,1,0,,,0
+V120800,H00614,Basic,249,1,31,Toronto,phone,2023-12-26,15.3,0,0,0,,,0
+V120801,H00615,Premium,649,3,24,Kolkata,smart-tv,2023-07-28,35.9,4,1,0,,,0
+V120802,H00616,Mobile,179,1,33,Bengaluru,laptop,2025-01-02,9.6,9,0,0,,,0
+V120803,H00617,Basic,249,2,33,Jaipur,phone,2026-08-14,23.6,15,0,0,,,0
+V120804,H00617,Premium,649,1,42,Jaipur,phone,2025-09-09,,8,0,0,,,0
+V120805,H00617,Premium,649,3,53,Jaipur,phone,2026-10-23,18.0,10,1,0,,,0
+V120806,H00618,Premium,649,1,46,Pune,tablet,2023-06-28,,1,0,0,,,0
+V120807,H00618,Mobile,179,1,24,Pune,phone,2023-03-29,,17,0,1,FRIEND100,,0
+V120808,H00618,Basic,249,2,37,Pune,tablet,2024-11-19,25.0,5,1,0,WELCOME50,,0
+V120809,H00618,Premium,649,3,0,Pune,tablet,2026-07-03,31.7,0,0,0,,,0
+V120810,H00619,Basic,249,2,40,São Paulo,phone,2025-07-29,20.7,1,0,0,,,0
+V120811,H00619,Basic,249,1,28,São Paulo,phone,2026-02-23,18.6,1,0,0,,,0
+V120812,H00619,Basic,249,1,53,São Paulo,phone,2026-02-15,20.9,0,0,0,,,0
+V120813,H00620,Mobile,179,1,45,Bengaluru,smart-tv,2026-06-17,0.1,28,2,0,,,0
+V120814,H00621,Mobile,179,1,28,Delhi,tablet,2025-12-16,7.9,32,0,0,,,0
+V120815,H00622,Mobile,179,2,41,Pune,smart-tv,2025-08-08,10.9,6,0,0,,,0
+V120816,H00623,Premium,649,3,16,Kolkata,smart-tv,2024-01-19,8.8,7,0,0,,,0
+V120817,H00623,Mobile,179,2,36,Kolkata,phone,2024-12-29,1.3,10,0,1,,,0
+V120818,H00624,Premium,649,3,34,Bengaluru,laptop,2024-12-18,36.2,2,0,0,,,0
+V120819,H00625,Mobile,179,1,23,Nairobi,phone,2026-01-05,10.1,0,0,1,,,0
+V120820,H00626,Premium,649,2,16,Chennai,tablet,2024-11-01,30.4,0,0,0,,,0
+V120821,H00626,Mobile,179,1,42,Chennai,tablet,2024-02-16,,2,0,0,,,0
+V120822,H00626,Premium,649,3,22,Chennai,tablet,2023-04-14,46.3,2,0,0,,,0
+V120823,H00626,Premium,649,2,45,Chennai,tablet,2026-06-29,15.1,2,0,0,,,0
+V120824,H00627,Mobile,179,1,41,Pune,phone,2025-07-26,7.9,8,0,0,,,0
+V120825,H00628,Mobile,179,1,31,Mumbai,laptop,2026-04-05,4.5,17,0,1,,,0
+V120826,H00628,Premium,649,1,26,Mumbai,laptop,2026-08-12,25.7,8,0,0,,,0
+V120827,H00629,Mobile,179,1,40,Delhi,tablet,2023-07-17,0.0,2,0,0,,,0
+V120828,H00630,Premium,649,1,17,Kolkata,phone,2026-07-05,20.3,0,0,0,,price,1
+V120829,H00631,Premium,649,4,46,Mumbai,smart-tv,2026-01-18,31.8,2,1,0,,,0
+V120830,H00632,Mobile,179,1,45,Chennai,phone,2026-07-29,6.8,3,0,0,,,0
+V120831,H00633,Basic,249,1,54,Pune,phone,2025-04-08,25.4,7,1,0,,,0
+V120832,H00634,Basic,249,1,27,Chennai,laptop,2025-01-10,16.9,2,1,0,,,0
+V120833,H00635,Premium,649,3,31,Pune,car-screen,2026-11-04,33.2,6,0,0,,,0
+V120834,H00636,Premium,649,2,16,Kolkata,laptop,2023-05-25,21.6,14,0,0,,moving to another app,1
+V120835,H00637,Mobile,179,1,25,Kolkata,phone,2022-02-03,0.0,18,0,0,,,0
+V120836,H00638,Premium,649,1,33,Kolkata,smart-tv,2026-11-25,16.8,2,0,0,,,0
+V120837,H00639,Premium,649,3,16,Pune,smart-tv,2025-06-03,28.0,3,0,0,,,0
+V120838,H00640,Mobile,179,1,31,Hyderabad,phone,2026-03-12,4.0,4,1,0,,,0
+V120839,H00641,Mobile,179,1,19,Pune,laptop,2024-05-25,10.7,11,0,1,,,0
+V120840,H00642,Mobile,179,1,42,Bengaluru,phone,2026-02-14,16.5,4,2,0,,,0
+V120841,H00643,Mobile,179,1,31,Mumbai,car-screen,2026-10-30,6.8,0,1,1,,,0
+V120842,H00644,Mobile,179,2,38,Toronto,phone,2023-05-17,16.7,4,0,0,WELCOME50,,0
+V120843,H00644,Mobile,179,1,27,Toronto,car-screen,2024-11-07,0.5,2,1,1,,,0
+V120844,H00645,Mobile,179,1,,Bengaluru,phone,2026-06-11,12.1,2,1,0,,,0
+V120845,H00646,Mobile,179,1,36,London,phone,2025-09-18,7.2,36,0,0,,,0
+V120846,H00647,Premium,649,4,28,Bengaluru,tablet,2025-08-12,31.8,9,0,0,,,0
+V120847,H00648,Mobile,179,1,39,Bengaluru,laptop,2025-06-14,13.2,1,0,0,,,0
+V120848,H00649,Mobile,179,1,28,Jaipur,phone,2026-02-13,8.2,5,0,0,DIWALI25,,0
+V120849,H00650,Basic,249,1,26,Mumbai,smart-tv,2026-06-16,7.1,10,0,0,,,0
+V120850,H00651,Mobile,179,2,26,Lisbon,smart-tv,2023-09-06,11.3,6,0,0,,,0
+V120851,H00652,Mobile,179,1,35,Delhi,phone,2026-07-05,3.8,6,0,0,,,0
+V120852,H00653,Premium,649,4,22,São Paulo,smart-tv,2026-10-29,27.4,2,0,0,,,0
+V120853,H00654,Premium Annual,6499,3,20,Chennai,phone,2025-09-15,35.8,10,1,0,,,0
+V120854,H00655,Basic,249,3,23,Bengaluru,smart-tv,2026-08-10,17.4,6,0,0,,,0
+V120855,H00656,Premium,649,1,35,Kolkata,phone,2024-12-02,33.1,8,0,0,,,0
+V120856,H00657,Basic,249,2,38,Nairobi,laptop,2026-11-09,12.7,3,1,1,,,0
+V120857,H00658,Mobile,179,1,31,Mumbai,phone,2025-05-12,2.9,18,0,0,,,0
+V120858,H00659,Premium,649,1,30,Singapore,laptop,2026-10-16,17.1,5,0,0,,nothing new to watch,1
+V120859,H00660,Basic,249,1,28,Bengaluru,phone,2024-07-31,22.0,0,0,0,,,0
+V120860,H00661,Basic,249,1,36,Bengaluru,laptop,2026-07-04,0.0,5,0,0,,,0
+V120861,H00662,Basic,249,3,51,Delhi,phone,2024-12-24,25.7,10,1,0,,,0
+V120862,H00662,Mobile,179,1,27,Delhi,phone,2026-07-23,8.8,2,0,0,FRIEND100,,0
+V120863,H00663,Basic,249,3,20,Dubai,phone,2026-06-06,12.3,10,0,0,WELCOME50,,0
+V120864,H00664,Premium,649,4,30,Mumbai,smart-tv,2026-10-28,33.4,9,0,0,,,0
+V120865,H00665,Premium,649,3,26,Chennai,smart-tv,2026-05-30,37.3,6,0,0,,,0
+V120866,H00666,Mobile,179,1,37,Pune,phone,2026-11-29,16.8,8,1,0,,,0
+V120867,H00667,Mobile,179,1,30,Nairobi,phone,2024-07-12,4.3,14,0,0,,,0
+V120868,H00667,Basic,249,2,30,Nairobi,phone,2026-08-31,16.1,1,0,0,,,0
+V120869,H00667,Premium,649,4,23,Nairobi,phone,2025-05-10,37.2,9,0,0,,,0
+V120870,H00668,Premium,649,3,39,Mumbai,laptop,2025-05-03,,3,0,0,,,0
+V120871,H00669,Mobile,179,2,22,Kolkata,phone,2025-11-22,8.0,21,4,0,,,0
+V120872,H00670,Mobile,179,1,23,Nairobi,phone,2025-12-27,6.1,5,0,0,,,0
+V120873,H00671,Premium,649,3,46,London,smart-tv,2025-08-11,17.7,1,1,0,,,0
+V120874,H00672,Mobile,179,1,29,Lisbon,phone,2024-07-21,5.0,7,0,1,,,0
+V120875,H00673,Mobile,179,1,23,Pune,laptop,2026-02-14,10.1,37,0,0,,,0
+V120876,H00674,Premium,649,2,20,London,smart-tv,2026-06-27,21.6,7,0,0,,,0
+V120877,H00675,Premium,649,1,30,Bengaluru,laptop,2026-11-20,32.7,1,1,0,,,0
+V120878,H00676,Mobile,179,1,34,London,laptop,2025-09-22,3.6,20,1,0,,nothing new to watch,1
+V120879,H00677,Premium,649,4,26,Bengaluru,smart-tv,2026-02-17,27.4,1,0,2,,,0
+V120880,H00678,Premium,649,1,22,Pune,smart-tv,2026-07-05,19.9,2,0,0,,,0
+V120881,H00679,Premium,649,3,17,Mumbai,laptop,2025-01-01,25.2,0,0,0,,too many apps,1
+V120882,H00680,Mobile,179,1,38,Pune,phone,2021-01-10,9.0,0,0,0,,,0
+V120883,H00681,Mobile,179,1,18,Bengaluru,smart-tv,2023-05-04,7.5,0,1,0,FRIEND100,,0
+V120884,H00682,Basic,249,2,42,Dubai,phone,2025-05-18,14.0,10,1,0,,,0
+V120885,H00683,Mobile,179,1,20,Chennai,tablet,2025-08-22,13.2,4,2,1,,,0
+V120886,H00684,Mobile,179,1,19,Mumbai,laptop,2026-03-16,,0,0,0,,,0
+V120887,H00684,Mobile,179,1,23,Mumbai,laptop,2026-09-05,9.9,29,1,0,,,0
+V120888,H00684,Basic,249,1,26,Mumbai,laptop,2025-09-09,17.9,2,0,0,,,0
+V120889,H00685,Mobile,179,1,37,Nairobi,phone,2023-09-08,19.0,10,0,0,,,0
+V120890,H00686,Basic,249,2,36,Hyderabad,phone,2025-06-26,27.1,4,1,1,,,0
+V120891,H00687,Mobile,179,2,33,Kolkata,laptop,2022-05-14,7.2,47,1,1,,exams,1
+V120892,H00688,Mobile,179,1,20,London,smart-tv,2025-10-29,11.2,21,0,0,,,0
+V120893,H00689,Basic,249,1,0,São Paulo,car-screen,2025-08-11,9.7,1,0,0,,,0
+V120894,H00690,Mobile,179,1,22,Mumbai,smart-tv,2026-07-09,6.7,8,0,1,,,0
+V120895,H00690,Mobile,179,1,34,Mumbai,smart-tv,2026-09-19,12.0,1,1,1,,,0
+V120896,H00691,Mobile,179,2,43,Chennai,tablet,2026-08-19,10.9,0,1,0,,,0
+V120897,H00692,Mobile,179,2,27,Kolkata,smart-tv,2026-09-05,12.1,1,0,0,,,0
+V120898,H00693,Premium,649,4,19,Pune,phone,2024-08-16,25.8,0,0,0,,,0
+V120899,H00694,Basic,249,1,17,Chennai,phone,2026-01-18,21.1,5,0,0,,,0
+V120900,H00695,Mobile,179,1,17,Mumbai,smart-tv,2021-01-10,12.1,22,0,0,,,0
+V120901,H00695,Mobile,179,1,35,Mumbai,smart-tv,2023-10-11,19.9,6,0,0,,,0
+V120902,H00696,Mobile,179,1,54,Chennai,phone,2025-08-22,9.3,5,0,0,,,0
+V120903,H00696,Mobile,179,1,35,Chennai,smart-tv,2026-04-22,8.3,0,0,0,,,0
+V120904,H00697,Premium,649,4,24,Toronto,smart-tv,2025-02-27,20.5,10,0,0,,,0
+V120905,H00698,Mobile,179,1,19,Mumbai,phone,2026-11-14,2.8,7,0,0,,,0
+V120906,H00699,Premium,649,2,49,Delhi,smart-tv,2026-10-19,39.8,2,0,0,,,0
+V120907,H00699,Mobile,179,1,43,Delhi,smart-tv,2026-10-23,17.2,3,0,0,,,0
+V120908,H00699,Mobile,179,1,31,Delhi,smart-tv,2025-02-23,1.8,20,0,0,,,0
+V120909,H00700,Premium,649,3,23,Bengaluru,laptop,2021-01-10,13.5,10,0,0,,price,1
+V120910,H00701,Mobile,179,1,32,Chennai,laptop,2026-03-28,,1,0,0,,,0
+V120911,H00701,Mobile,179,1,23,Chennai,laptop,2026-04-09,8.4,27,0,1,,,0
+V120912,H00701,Mobile,179,1,41,Chennai,laptop,2023-09-28,16.3,21,2,0,FRIEND100,,0
+V120913,H00702,Mobile,179,1,35,Chennai,smart-tv,2026-10-08,10.5,1,0,0,,,0
+V120914,H00703,Mobile,179,1,38,Singapore,phone,2026-05-26,9.7,6,1,0,,,0
+V120915,H00704,Mobile,179,1,41,London,phone,2026-11-14,6.1,20,0,1,,moving to another app,1
+V120916,H00704,Mobile,179,2,46,London,phone,2026-10-13,0.0,29,0,0,,,0
+V120917,H00705,Basic,249,2,33,Chennai,phone,2026-11-19,6.6,0,1,0,,,0
+V120918,H00706,Basic,249,2,38,Delhi,phone,2026-10-20,18.0,19,0,1,DIWALI25,,0
+V120919,H00707,Premium,649,3,16,London,smart-tv,2024-07-22,13.4,4,2,0,,too many apps,1
+V120920,H00708,Mobile,179,1,42,Bengaluru,phone,2023-01-29,7.1,9,1,0,,,0
+V120921,H00708,Premium,649,2,27,Bengaluru,phone,2026-05-19,33.7,2,1,0,,,0
+V120922,H00708,Mobile,179,1,26,Bengaluru,phone,2026-07-08,10.6,18,0,0,,,0
+V120923,H00709,Premium,649,4,34,Pune,tablet,2026-09-13,15.8,0,0,1,,price,1
+V120924,H00710,Basic,249,3,16,Nairobi,phone,2026-06-03,27.5,9,0,0,,,0
+V120925,H00711,Premium,649,3,26,Mumbai,smart-tv,2025-02-08,31.9,0,0,0,,,0
+V120926,H00712,Mobile,179,1,19,Mumbai,phone,2026-03-29,23.4,0,1,0,,,0
+V120927,H00713,Mobile,179,2,38,Singapore,tablet,2026-01-09,6.2,2,0,0,,,0
+V120928,H00714,Mobile,179,1,35,London,phone,2025-06-26,0.0,7,1,1,,,0
+V120929,H00714,Basic,249,1,35,London,phone,2025-10-28,0.0,9,0,0,,,0
+V120930,H00715,Mobile,179,1,33,Bengaluru,phone,2025-07-14,2.3,58,3,1,,price,1
+V120931,H00716,Basic,249,1,,Mumbai,phone,2024-12-29,6.4,4,0,0,,,0
+V120932,H00717,Mobile,179,1,34,Delhi,phone,2025-02-07,,18,0,0,,,0
+V120933,H00718,Premium,649,1,32,Delhi,tablet,2026-06-23,,23,0,0,,moving to another app,1
+V120934,H00718,Mobile,179,1,37,Delhi,phone,2026-03-23,10.2,9,0,0,,,0
+V120935,H00718,Mobile,179,1,28,Delhi,tablet,2026-08-28,4.9,32,0,0,,exams,1
+V120936,H00718,Premium,649,1,45,Delhi,tablet,2026-09-09,11.4,8,0,0,,too many apps,1
+V120937,H00719,Basic,249,1,36,Mumbai,phone,2026-04-11,19.0,1,1,0,,,0
+V120938,H00719,Premium,649,3,35,Mumbai,phone,2026-06-18,2.6,0,1,0,,exams,1
+V120939,H00719,Premium,649,3,42,Mumbai,phone,2026-10-10,25.2,2,1,0,,price,1
+V120940,H00719,Premium,649,1,50,Mumbai,phone,2026-10-31,17.4,5,2,0,,,0
+V120941,H00719,Basic,249,2,21,Mumbai,phone,2021-01-10,15.9,2,0,0,,,0
+V120942,H00720,Premium,649,2,16,London,laptop,2025-12-20,19.5,10,0,0,,payment problems,1
+V120943,H00721,Mobile,179,1,51,Chennai,phone,2022-07-06,5.6,9,0,0,,,0
+V120944,H00722,Mobile,179,2,45,Singapore,phone,2021-01-10,1.8,5,0,1,,,0
+V120945,H00723,Mobile,179,1,33,Mumbai,tablet,2026-08-06,26.1,1,0,0,,,0
+V120946,H00723,Mobile,179,1,25,Mumbai,tablet,2026-09-13,1.2,4,0,0,,,0
+V120947,H00723,Mobile,179,2,,Mumbai,tablet,2026-09-26,14.6,24,1,0,,,0
+V120948,H00724,Mobile,179,2,22,Kolkata,phone,2026-11-26,10.1,9,0,0,,,0
+V120949,H00725,Basic,249,2,48,Nairobi,phone,2026-09-18,32.1,8,1,0,,,0
+V120950,H00725,Basic,249,1,43,Nairobi,phone,2025-09-21,16.6,0,1,0,,,0
+V120951,H00726,Mobile,179,1,51,Jaipur,phone,2026-01-13,11.2,9,0,0,,,0
+V120952,H00727,Basic,249,1,33,Dubai,smart-tv,2026-06-15,6.5,12,0,0,,,0
+V120953,H00728,Mobile,179,1,46,Bengaluru,phone,2026-08-17,0.0,50,0,0,,,0
+V120954,H00729,Mobile,179,1,38,Pune,phone,2026-08-22,17.5,9,0,0,,,0
+V120955,H00729,Basic,249,1,19,Pune,laptop,2024-02-23,16.3,0,0,0,FRIEND100,,0
+V120956,H00730,Premium,649,1,18,Pune,phone,2026-11-01,19.0,2,0,0,,,0
+V120957,H00731,Basic,249,1,31,London,laptop,2026-08-02,7.5,45,1,0,STUDENT30,,0
+V120958,H00732,Basic,249,1,34,Chennai,laptop,2025-11-14,11.9,2,0,0,,,0
+V120959,H00733,Basic,249,3,28,Mumbai,phone,2026-11-21,7.3,0,1,0,,,0
+V120960,H00733,Basic,249,1,26,Mumbai,phone,2022-12-28,21.0,1,0,0,,,0
+V120961,H00734,Premium,649,1,32,Singapore,laptop,2025-11-18,29.7,0,0,0,,,0
+V120962,H00735,Premium,649,1,39,Mumbai,smart-tv,2025-02-18,33.3,0,0,0,,,0
+V120963,H00735,Basic,249,2,33,Mumbai,laptop,2026-02-17,20.2,2,0,0,,,0
+V120964,H00736,Basic,249,1,26,Chennai,phone,2024-12-17,8.4,22,2,0,,moving to another app,1
+V120965,H00737,Mobile,179,1,30,Mumbai,phone,2024-08-05,10.7,6,3,0,,,0
+V120966,H00738,Basic,249,2,46,Delhi,phone,2026-08-13,17.0,5,0,1,,,0
+V120967,H00738,Basic,249,2,36,Delhi,phone,2024-01-01,13.6,17,0,0,,,0
+V120968,H00738,Mobile,179,2,37,Delhi,phone,2026-10-31,10.4,3,0,0,,,0
+V120969,H00739,Basic,249,2,41,Mumbai,phone,2026-06-05,22.1,2,0,0,,,0
+V120970,H00740,Premium,649,3,30,Dubai,car-screen,2021-12-23,44.1,7,0,0,,,0
+V120971,H00741,Premium,649,2,,Toronto,tablet,2026-04-01,24.6,6,1,0,STUDENT30,,0
+V120972,H00742,Mobile,179,2,23,Pune,phone,2026-07-01,10.1,4,0,1,,,0
+V120973,H00743,Basic,249,2,20,Chennai,laptop,2026-01-27,,3,0,1,,,0
+V120974,H00744,Premium,649,1,29,Pune,smart-tv,2026-01-31,28.5,11,0,0,,,0
+V120975,H00744,Mobile,179,1,28,Pune,smart-tv,2025-04-28,13.5,8,1,1,,,0
+V120976,H00744,Premium,649,4,45,Pune,smart-tv,2025-10-26,27.2,6,0,0,,,0
+V120977,H00745,Premium,649,2,30,Delhi,smart-tv,2023-04-29,31.8,2,0,1,,,0
+V120978,H00746,Mobile,179,1,,Mumbai,phone,2026-07-14,2.4,24,0,1,,,0
+V120979,H00747,Basic,249,1,16,Nairobi,laptop,2026-10-05,13.8,3,0,0,,,0
+V120980,H00748,Premium Annual,6499,2,17,London,smart-tv,2026-10-15,39.3,8,0,0,,,0
+V120981,H00749,Mobile,179,2,27,Pune,phone,2026-07-10,0.0,1,0,0,,,0
+V120982,H00750,Basic,249,2,46,Dubai,phone,2025-11-21,9.8,7,0,0,,,0
+V120983,H00751,Premium,649,3,19,Delhi,smart-tv,2026-10-25,32.4,0,1,1,,nothing new to watch,1
+V120984,H00752,Premium,649,2,16,Bengaluru,phone,2026-03-14,25.0,3,1,1,,,0
+V120985,H00753,Premium,649,2,42,Chennai,smart-tv,2025-08-12,26.2,4,0,0,,,0
+V120986,H00754,Mobile,179,2,41,Pune,phone,2026-05-04,5.3,2,2,0,,,0
+V120987,H00755,Premium,649,2,21,Lisbon,phone,2026-05-11,19.0,4,1,0,,price,1
+V120988,H00756,Premium,649,1,,Bengaluru,phone,2025-10-23,15.7,3,0,0,,,0
+V120989,H00757,Mobile,179,1,16,Hyderabad,phone,2025-07-28,10.0,32,0,0,,,0
+V120990,H00757,Premium,649,3,23,Hyderabad,phone,2025-03-28,27.2,5,1,0,,,0
+V120991,H00757,Premium,649,4,36,Hyderabad,smart-tv,2023-09-12,27.2,12,1,1,,,0
+V120992,H00758,Premium,649,4,39,Delhi,smart-tv,2025-10-23,24.4,1,1,0,,,0
+V120993,H00759,Premium,649,1,24,London,laptop,2024-10-22,31.9,1,1,0,,,0
+V120994,H00760,Mobile,179,1,32,Jaipur,phone,2024-07-09,9.2,10,0,0,,,0
+V120995,H00761,Mobile,179,2,34,Chennai,phone,2024-07-04,,0,0,1,,,0
+V120996,H00762,Mobile,179,1,16,Dubai,phone,2026-02-27,6.7,3,0,0,,,0
+V120997,H00763,Basic,249,2,36,Toronto,phone,2025-08-13,8.0,3,0,0,,,0
+V120998,H00763,Basic,249,2,24,Toronto,phone,2023-08-29,21.5,0,0,1,,,0
+V120999,H00763,Mobile,179,1,21,Toronto,phone,2026-10-06,6.5,8,1,0,,,0
+V121000,H00763,Mobile,179,1,32,Toronto,phone,2026-10-07,5.3,0,1,0,,,0
+V121001,H00764,Mobile,179,1,30,Delhi,phone,2024-11-29,3.9,9,0,0,,,0
+V121002,H00765,Basic,249,1,0,Mumbai,phone,2026-02-21,12.8,6,1,0,,,0
+V121003,H00766,Mobile,179,2,51,Pune,phone,2026-10-13,13.2,19,0,0,,,0
+V121004,H00767,Basic,249,2,17,Mumbai,tablet,2026-11-06,23.6,12,0,0,,,0
+V121005,H00768,Basic,249,1,25,Dubai,phone,2026-01-29,10.0,3,0,0,,,0
+V121006,H00769,Mobile,179,1,27,Bengaluru,phone,2021-01-10,8.7,9,0,0,,,0
+V121007,H00770,Premium,649,2,,Kolkata,phone,2026-04-20,26.4,2,0,0,,,0
+V121008,H00771,Premium,649,4,40,São Paulo,smart-tv,2026-08-20,20.9,7,0,0,FRIEND100,moving to another app,1
+V121009,H00772,Premium,649,1,21,Pune,tablet,2026-04-15,35.6,4,0,0,,,0
+V121010,H00773,Mobile,179,1,33,Dubai,tablet,2025-09-26,11.7,2,0,0,WELCOME50,,0
+V121011,H00774,Mobile,179,1,41,Jaipur,phone,2026-08-17,5.3,3,0,0,,,0
+V121012,H00775,Mobile,179,2,40,Mumbai,smart-tv,2026-02-09,10.8,4,1,0,,,0
+V121013,H00776,Mobile,179,1,42,Hyderabad,phone,2026-09-21,10.1,10,0,0,,,0
+V121014,H00777,Mobile,179,1,40,Pune,phone,2025-11-08,3.0,8,0,0,,,0
+V121015,H00778,Basic,249,1,19,Mumbai,phone,2026-08-23,14.3,16,0,0,,,0
+V121016,H00779,Mobile,179,1,22,Dubai,phone,2025-02-07,,1,0,0,,,0
+V121017,H00779,Premium Annual,6499,3,39,Dubai,phone,2023-08-18,17.6,4,2,0,,,0
+V121018,H00779,Basic,249,1,20,Dubai,phone,2024-07-13,14.1,2,0,1,,,0
+V121019,H00779,Premium,649,2,47,Dubai,phone,2024-12-09,,9,0,0,STUDENT30,,0
+V121020,H00780,Basic,249,2,35,Delhi,phone,2024-07-25,5.3,6,1,0,,,0
+V121021,H00780,Premium,649,4,43,Delhi,smart-tv,2026-10-30,33.3,1,0,0,,,0
+V121022,H00781,Premium,649,4,16,Mumbai,smart-tv,2026-04-17,24.2,13,1,0,,,0
+V121023,H00781,Mobile,179,1,43,Mumbai,tablet,2021-01-10,6.0,9,1,1,,,0
+V121024,H00782,Mobile,179,2,21,Pune,phone,2026-09-25,11.2,2,2,0,,,0
+V121025,H00782,Mobile,179,2,22,Pune,phone,2024-12-17,4.8,4,0,0,,,0
+V121026,H00783,Mobile,179,1,16,Singapore,phone,2025-11-10,4.9,24,1,0,,,0
+V121027,H00784,Premium,649,1,31,Pune,phone,2025-04-25,24.0,11,1,0,,,0
+V121028,H00785,Basic,249,2,44,Kolkata,phone,2025-06-09,28.0,9,0,0,,,0
+V121029,H00786,Basic,249,2,35,Kolkata,phone,2026-02-26,15.9,3,1,1,,,0
+V121030,H00787,Mobile,179,2,34,Dubai,laptop,2024-12-25,15.1,5,0,0,FRIEND100,,0
+V121031,H00787,Mobile,179,1,33,Dubai,laptop,2026-03-30,10.5,7,2,0,,,0
+V121032,H00787,Mobile,179,1,28,Dubai,laptop,2026-02-18,4.8,2,0,0,,,0
+V121033,H00787,Mobile,179,1,28,Dubai,laptop,2026-10-02,10.2,5,1,1,,,0
+V121034,H00788,Premium,649,4,16,Dubai,smart-tv,2026-06-04,27.8,8,0,0,,,0
+V121035,H00789,Mobile,179,1,26,Bengaluru,phone,2025-06-22,5.6,24,1,0,,,0
+V121036,H00790,Premium,649,3,31,Singapore,car-screen,2025-05-31,38.9,1,1,0,,,0
+V121037,H00791,Mobile,179,1,48,Delhi,phone,2023-12-30,18.6,5,0,0,,,0
+V121038,H00791,Basic,249,1,38,Delhi,phone,2026-10-06,11.6,12,0,1,,,0
+V121039,H00792,Premium,649,3,30,Hyderabad,phone,2021-10-11,7.7,22,1,0,,nothing new to watch,1
+V121040,H00792,Mobile,179,2,24,Hyderabad,laptop,2026-06-11,7.5,23,0,2,,moving to another app,1
+V121041,H00793,Basic,249,3,37,Kolkata,smart-tv,2026-09-01,,9,1,0,,too many apps,1
+V121042,H00794,Premium,649,1,,Hyderabad,phone,2026-11-26,18.7,3,1,0,,price,1
+V121043,H00795,Mobile,179,1,25,Pune,phone,2026-03-15,7.3,9,0,0,,,0
+V121044,H00796,Premium,649,3,44,Dubai,tablet,2025-06-04,36.5,0,2,1,FRIEND100,,0
+V121045,H00797,Mobile,179,1,,São Paulo,phone,2025-03-14,6.4,0,0,0,,,0
+V121046,H00797,Mobile,179,2,16,São Paulo,phone,2023-06-26,7.0,11,1,0,,,0
+V121047,H00798,Mobile,179,1,32,Nairobi,phone,2023-11-21,1.3,85,1,1,,price,1
+V121048,H00799,Mobile,179,1,58,Jaipur,tablet,2024-06-13,4.3,2,0,0,,,0
+V121049,H00800,Mobile,179,1,,Pune,phone,2025-10-10,18.3,5,0,0,,,0
+V121050,H00801,Mobile,179,1,18,Chennai,phone,2025-12-29,15.9,4,1,0,,,0
+V121051,H00802,Mobile,179,2,33,Jaipur,phone,2026-05-27,5.4,9,1,1,,,0
+V121052,H00803,Mobile,179,1,36,Hyderabad,phone,2026-11-07,7.1,17,1,0,WELCOME50,,0
+V121053,H00804,Mobile,179,1,52,Delhi,laptop,2024-04-08,1.8,10,0,0,,,0
+V121054,H00805,Mobile,179,1,,Pune,phone,2025-10-03,5.9,32,0,0,,,0
+V121055,H00806,Basic,249,2,16,Bengaluru,phone,2026-08-14,12.9,8,1,0,,,0
+V121056,H00807,Mobile,179,1,39,Pune,phone,2025-12-17,1.8,40,1,0,,,0
+V121057,H00807,Premium,649,1,40,Pune,phone,2024-08-01,16.6,2,0,0,,,0
+V121058,H00807,Premium,649,3,41,Pune,phone,2025-03-04,22.1,10,0,0,,,0
+V121059,H00807,Mobile,179,1,,Pune,phone,2024-05-28,2.3,13,0,0,,,0
+V121060,H00807,Basic,249,1,44,Pune,phone,2026-08-24,11.4,0,0,0,,,0
+V121061,H00808,Premium,649,2,36,Kolkata,laptop,2025-09-25,18.8,4,0,0,,payment problems,1
+V121062,H00809,Premium,649,2,34,Delhi,smart-tv,2025-11-11,24.9,2,0,1,,,0
+V121063,H00810,Basic,249,3,0,Mumbai,laptop,2025-11-23,10.9,6,0,0,,,0
+V121064,H00811,Mobile,179,2,18,Nairobi,phone,2026-03-31,12.8,1,1,0,,,0
+V121065,H00812,Basic,249,3,16,Hyderabad,phone,2026-11-12,20.5,13,0,0,,,0
+V121066,H00813,Mobile,179,1,22,Mumbai,phone,2025-02-10,9.1,11,1,0,WELCOME50,,0
+V121067,H00814,Mobile,179,1,37,Dubai,phone,2026-11-18,3.5,4,0,1,,,0
+V121068,H00815,Premium,649,2,19,Toronto,smart-tv,2023-01-17,24.1,0,1,0,,,0
+V121069,H00816,Premium,649,1,22,Toronto,smart-tv,2025-10-28,22.1,1,1,0,,nothing new to watch,1
+V121070,H00816,Basic,249,1,44,Toronto,smart-tv,2026-08-05,13.9,9,0,0,,,0
+V121071,H00817,Basic,249,2,27,Kolkata,smart-tv,2025-08-31,7.6,17,1,0,,,0
+V121072,H00818,Mobile,179,1,28,Mumbai,phone,2026-07-15,17.0,3,0,0,STUDENT30,,0
+V121073,H00819,Mobile,179,1,34,Nairobi,phone,2026-03-31,5.7,4,1,0,,,0
+V121074,H00820,Mobile,179,1,16,Chennai,phone,2026-11-30,1.0,7,0,0,,,0
+V121075,H00820,Mobile,179,1,32,Chennai,phone,2025-09-20,9.3,3,0,0,,,0
+V121076,H00820,Premium,649,4,34,Chennai,phone,2026-02-02,28.3,8,1,0,DIWALI25,,0
+V121077,H00821,Mobile,179,1,26,São Paulo,tablet,2026-08-04,12.5,3,0,0,,,0
+V121078,H00822,Premium,649,2,16,Kolkata,smart-tv,2026-11-26,22.2,11,1,0,,nothing new to watch,1
+V121079,H00823,Mobile,179,1,32,Jaipur,phone,2026-11-16,10.1,7,0,0,,,0
+V121080,H00824,Mobile,179,1,50,São Paulo,phone,2025-10-04,3.0,35,0,0,,,0
+V121081,H00825,Mobile,179,1,30,Bengaluru,smart-tv,2026-06-02,16.1,1,2,0,,,0
+V121082,H00826,Mobile,179,1,28,Kolkata,phone,2026-01-25,18.3,4,0,0,,,0
+V121083,H00827,Basic,249,1,16,Hyderabad,phone,2025-10-01,20.5,4,1,0,,,0
+V121084,H00828,Basic,249,3,31,Chennai,phone,2025-10-25,15.1,0,0,0,,,0
+V121085,H00828,Basic,249,2,22,Chennai,phone,2024-10-06,21.1,12,0,1,,,0
+V121086,H00828,Mobile,179,1,28,Chennai,phone,2024-08-11,14.0,16,0,0,,,0
+V121087,H00829,Premium,649,3,17,Mumbai,phone,2026-09-17,35.8,3,1,0,,,0
+V121088,H00830,Mobile,179,1,16,Nairobi,phone,2025-07-05,4.4,34,0,0,,,0
+V121089,H00831,Premium,649,2,31,Bengaluru,phone,2025-09-30,27.4,16,1,0,,price,1
+V121090,H00832,Mobile,179,2,,Nairobi,phone,2024-07-25,1.3,24,0,1,,,0
+V121091,H00832,Premium,649,3,,Nairobi,phone,2024-10-22,38.0,6,0,0,,,0
+V121092,H00832,Basic,249,1,16,Nairobi,phone,2026-02-17,10.9,42,2,0,,,0
+V121093,H00833,Mobile,179,1,41,London,phone,2024-04-10,11.5,16,1,1,,,0
+V121094,H00833,Basic,249,1,46,London,phone,2026-02-18,5.5,4,1,0,,,0
+V121095,H00834,Premium,649,2,16,Nairobi,phone,2023-03-30,15.6,12,0,0,,,0
+V121096,H00835,Mobile,179,1,31,Delhi,phone,2026-09-04,12.7,4,0,0,,,0
+V121097,H00836,Mobile,179,1,37,Pune,phone,2023-03-22,9.2,0,0,0,,,0
+V121098,H00837,Mobile,179,1,29,Dubai,car-screen,2024-02-08,13.9,2,0,0,,,0
+V121099,H00838,Basic,249,3,36,Bengaluru,laptop,2026-05-24,26.8,1,1,0,,,0
+V121100,H00839,Mobile,179,1,23,Mumbai,phone,2026-07-02,4.6,1,2,1,,moving to another app,1
+V121101,H00840,Mobile,179,2,33,Kolkata,phone,2025-12-18,8.7,11,0,0,,,0
+V121102,H00841,Mobile,179,1,17,Kolkata,car-screen,2026-03-14,12.1,4,1,0,,,0
+V121103,H00842,Mobile,179,1,29,Chennai,phone,2021-12-17,10.2,10,1,0,,,0
+V121104,H00843,Premium,649,3,36,London,smart-tv,2026-10-19,21.1,13,0,0,,,0
+V121105,H00844,Premium,649,2,33,Pune,car-screen,2024-06-11,34.7,1,0,0,,,0
+V121106,H00845,Basic,249,3,0,London,laptop,2025-08-25,18.8,5,0,0,,,0
+V121107,H00846,Premium,649,1,39,Mumbai,smart-tv,2026-02-10,,1,0,0,,,0
+V121108,H00847,Mobile,179,1,51,Bengaluru,phone,2025-05-15,11.1,10,0,0,,,0
+V121109,H00848,Premium,649,2,25,Hyderabad,tablet,2023-03-06,20.1,4,0,0,,,0
+V121110,H00848,Premium,649,2,30,Hyderabad,tablet,2026-11-12,38.5,1,2,0,FRIEND100,,0
+V121111,H00848,Mobile,179,1,36,Hyderabad,tablet,2025-02-17,9.3,0,0,0,,,0
+V121112,H00848,Mobile,179,1,36,Hyderabad,tablet,2026-05-27,7.0,8,2,0,,,0
+V121113,H00848,Mobile,179,1,18,Hyderabad,tablet,2026-11-23,,0,0,0,,,0
+V121114,H00849,Premium,649,3,34,Bengaluru,smart-tv,2026-06-21,31.0,0,0,0,,,0
+V121115,H00850,Mobile,179,1,28,São Paulo,laptop,2023-03-27,6.7,18,0,0,,,0
+V121116,H00850,Mobile,179,2,39,São Paulo,laptop,2022-08-05,23.8,3,0,1,,,0
+V121117,H00850,Mobile,179,2,31,São Paulo,laptop,2026-09-30,14.3,5,0,1,,,0
+V121118,H00851,Mobile,179,1,27,Nairobi,phone,2025-08-10,16.8,1,1,1,,,0
+V121119,H00851,Mobile,179,1,36,Nairobi,phone,2026-06-20,8.5,1,1,0,,,0
+V121120,H00852,Mobile,179,1,16,Hyderabad,phone,2025-10-18,14.5,3,0,0,,,0
+V121121,H00853,Basic,249,1,34,Chennai,smart-tv,2026-05-02,12.0,0,0,0,,,0
+V121122,H00854,Mobile,179,1,21,Hyderabad,phone,2024-10-24,10.2,18,0,0,,,0
+V121123,H00855,Premium,649,4,,Bengaluru,phone,2025-08-28,35.8,0,0,2,,,0
+V121124,H00856,Premium,649,3,25,Dubai,smart-tv,2026-04-11,37.2,0,0,0,STUDENT30,,0
+V121125,H00856,Basic,249,1,20,Dubai,smart-tv,2026-05-14,24.7,9,0,0,,,0
+V121126,H00857,Mobile,179,1,20,Dubai,phone,2023-02-27,15.1,18,2,0,,,0
+V121127,H00857,Mobile,179,1,30,Dubai,phone,2026-05-05,17.3,3,0,0,,,0
+V121128,H00858,Mobile,179,1,42,Nairobi,phone,2026-05-27,8.4,10,0,0,,,0
+V121129,H00858,Premium,649,3,30,Nairobi,phone,2025-10-03,23.7,4,1,1,,,0
+V121130,H00859,Mobile,179,1,23,Bengaluru,phone,2025-08-04,16.6,1,0,0,,,0
+V121131,H00860,Basic,249,1,37,Mumbai,phone,2026-09-11,11.7,12,0,1,,,0
+V121132,H00861,Premium,649,4,30,Bengaluru,smart-tv,2025-08-31,43.9,9,0,0,,,0
+V121133,H00862,Basic,249,1,22,Kolkata,phone,2024-09-05,22.3,11,0,0,,,0
+V121134,H00862,Mobile,179,1,24,Kolkata,phone,2026-01-11,9.1,5,0,0,,,0
+V121135,H00862,Premium,649,3,29,Kolkata,phone,2022-04-24,31.7,2,1,0,,,0
+V121136,H00863,Mobile,179,1,25,Singapore,phone,2024-09-10,5.8,72,1,0,,nothing new to watch,1
+V121137,H00864,Mobile,179,1,35,Bengaluru,phone,2025-03-15,6.3,6,0,1,,,0
+V121138,H00865,Mobile,179,1,25,Bengaluru,laptop,2025-10-30,2.1,49,0,0,,,0
+V121139,H00866,Mobile,179,2,24,Mumbai,tablet,2025-09-22,13.1,6,1,1,,,0
+V121140,H00866,Mobile,179,2,38,Mumbai,tablet,2026-09-10,7.0,6,0,0,,,0
+V121141,H00866,Mobile,179,1,32,Mumbai,phone,2026-03-02,15.2,4,0,0,STUDENT30,,0
+V121142,H00867,Basic,249,1,16,Bengaluru,phone,2025-11-25,13.1,25,0,1,,,0
+V121143,H00868,Mobile,179,1,23,Bengaluru,phone,2026-09-25,14.9,7,0,0,,,0
+V121144,H00869,Premium,649,3,23,Bengaluru,smart-tv,2026-10-27,21.3,3,1,0,DIWALI25,,0
+V121145,H00870,Mobile,179,1,29,Nairobi,phone,2025-03-16,9.1,0,1,1,,,0
+V121146,H00871,Mobile,179,1,31,Dubai,phone,2026-07-29,5.5,0,0,1,,,0
+V121147,H00871,Mobile,179,2,16,Dubai,phone,2026-01-20,10.9,2,1,0,,,0
+V121148,H00871,Premium,649,3,34,Dubai,phone,2025-11-27,25.8,0,0,0,,,0
+V121149,H00871,Mobile,179,1,32,Dubai,phone,2026-08-23,4.4,5,2,0,,,0
+V121150,H00872,Basic,249,1,18,Singapore,car-screen,2023-12-17,13.4,13,0,0,,,0
+V121151,H00873,Premium,649,4,16,Dubai,phone,2025-10-20,22.5,0,0,0,,,0
+V121152,H00874,Basic,249,2,26,Chennai,phone,2026-10-16,23.0,8,0,0,,,0
+V121153,H00875,Basic,249,2,50,Jaipur,phone,2026-04-04,3.1,7,0,0,,,0
+V121154,H00876,Basic,249,1,32,Bengaluru,phone,2025-08-28,15.6,7,0,0,,,0
+V121155,H00877,Basic,249,2,16,Delhi,phone,2026-04-23,11.2,3,1,0,,,0
+V121156,H00877,Premium,649,1,36,Delhi,phone,2025-09-05,19.0,6,0,0,,,0
+V121157,H00878,Basic,249,2,41,Delhi,laptop,2026-02-14,,47,0,0,,,0
+V121158,H00878,Mobile,179,2,44,Delhi,laptop,2026-08-10,10.6,8,0,1,,,0
+V121159,H00879,Mobile,179,1,19,Bengaluru,phone,2026-04-21,13.3,6,0,0,,,0
+V121160,H00880,Basic,249,1,46,Nairobi,phone,2025-09-11,3.9,1,2,1,,,0
+V121161,H00880,Mobile,179,1,27,Nairobi,phone,2026-09-01,14.9,3,1,0,,,0
+V121162,H00881,Premium,649,1,25,Hyderabad,tablet,2026-02-27,,2,1,0,,,0
+V121163,H00882,Basic,249,2,32,Lisbon,phone,2026-01-26,5.0,30,0,0,,too many apps,1
+V121164,H00883,Mobile,179,1,21,Kolkata,phone,2025-10-01,6.1,0,1,2,,,0
+V121165,H00884,Mobile,179,1,19,Hyderabad,phone,2026-09-30,16.1,13,1,0,,,0
+V121166,H00885,Premium,649,4,38,Delhi,smart-tv,2026-01-27,18.1,6,1,0,FRIEND100,price,1
+V121167,H00886,Premium,649,2,27,Toronto,smart-tv,2025-04-18,33.7,11,0,1,,,0
+V121168,H00887,Premium,649,4,47,Kolkata,smart-tv,2026-01-07,22.4,3,0,0,,,0
+V121169,H00887,Premium,649,3,32,Kolkata,car-screen,2025-09-09,19.9,4,1,0,,,0
+V121170,H00888,Premium,649,2,43,Pune,smart-tv,2024-06-13,27.3,3,0,0,,,0
+V121171,H00889,Basic,249,2,36,Kolkata,car-screen,2025-09-28,13.3,6,0,0,,,0
+V121172,H00889,Mobile,179,1,0,Kolkata,car-screen,2025-01-01,16.8,16,0,0,,,0
+V121173,H00890,Mobile,179,1,25,Hyderabad,phone,2026-05-28,8.7,7,0,0,,,0
+V121174,H00890,Mobile,179,1,28,Hyderabad,phone,2025-07-10,3.2,22,2,0,FRIEND100,,0
+V121175,H00891,Mobile,179,1,16,London,phone,2026-06-06,3.0,6,0,0,,,0
+V121176,H00892,Basic,249,1,40,Hyderabad,phone,2024-08-18,15.6,8,0,0,,,0
+V121177,H00893,Mobile,179,1,32,Mumbai,laptop,2026-07-13,6.3,5,0,0,,,0
+V121178,H00893,Mobile,179,1,40,Mumbai,laptop,2026-01-28,2.8,8,0,0,,,0
+V121179,H00894,Basic,249,1,28,Mumbai,phone,2024-02-28,11.6,10,0,0,,,0
+V121180,H00895,Mobile,179,2,28,Delhi,phone,2026-06-05,16.8,5,0,0,,,0
+V121181,H00895,Premium,649,2,41,Delhi,phone,2025-02-27,16.9,2,1,0,,,0
+V121182,H00896,Mobile,179,2,42,Jaipur,phone,2024-12-06,15.5,2,0,1,,,0
+V121183,H00897,Basic,249,1,,Bengaluru,phone,2026-02-22,,11,0,0,,,0
+V121184,H00898,Mobile,179,2,,Delhi,phone,2026-10-02,14.9,4,0,0,,,0
+V121185,H00899,Premium,649,1,34,Nairobi,tablet,2025-01-14,35.1,5,0,3,,nothing new to watch,1
+V121186,H00900,Mobile,179,1,25,Delhi,phone,2026-09-18,12.0,4,0,0,,,0
+V121187,H00901,Basic,249,1,36,Dubai,phone,2026-11-28,20.9,10,0,0,,,0
+V121188,H00902,Mobile,179,1,34,Nairobi,smart-tv,2023-09-01,16.2,6,0,1,,,0
+V121189,H00903,Mobile,179,1,35,Lisbon,phone,2025-09-18,5.9,2,0,0,,,0
+V121190,H00904,Mobile,179,1,16,Pune,phone,2024-08-20,1.7,2,0,0,,,0
+V121191,H00905,Premium Annual,6499,4,37,Mumbai,smart-tv,2026-11-21,35.9,13,0,0,,,0
+V121192,H00906,Basic,249,2,16,Delhi,tablet,2025-08-27,11.9,6,1,0,,,0
+V121193,H00907,Premium,649,2,27,Nairobi,smart-tv,2026-10-28,30.4,8,1,1,,,0
+V121194,H00908,Premium,649,2,31,Delhi,car-screen,2023-03-12,22.4,3,0,0,,,0
+V121195,H00909,Mobile,179,1,20,Bengaluru,phone,2024-02-26,9.8,24,0,0,,,0
+V121196,H00909,Basic,249,2,25,Bengaluru,phone,2026-05-12,24.0,10,1,0,DIWALI25,,0
+V121197,H00910,Mobile,179,1,16,Delhi,phone,2026-04-16,9.5,12,0,0,,,0
+V121198,H00911,Basic,249,1,36,Bengaluru,laptop,2024-10-20,20.4,6,0,0,,,0
+V121199,H00911,Mobile,179,1,16,Bengaluru,laptop,2025-09-30,14.2,3,1,1,,,0
+V121200,H00911,Mobile,179,1,22,Bengaluru,phone,2025-01-17,7.1,2,1,0,,,0
+V121201,H00912,Mobile,179,2,49,Delhi,smart-tv,2025-03-22,,5,0,0,,,0
+V121202,H00913,Basic,249,1,39,Jaipur,phone,2026-09-07,22.9,0,0,0,,,0
+V121203,H00914,Mobile,179,1,38,Hyderabad,tablet,2024-05-12,18.1,3,0,0,,,0
+V121204,H00915,Premium,649,2,40,Chennai,smart-tv,2024-10-29,19.7,12,0,0,,moving to another app,1
+V121205,H00916,Mobile,179,1,31,Chennai,phone,2026-11-01,4.4,22,0,0,,,0
+V121206,H00917,Mobile,179,1,41,Chennai,phone,2026-09-27,1.8,30,0,1,,,0
+V121207,H00918,Mobile,179,1,38,Singapore,laptop,2026-09-22,17.6,2,1,0,,,0
+V121208,H00919,Premium,649,3,42,Dubai,smart-tv,2023-12-15,35.3,11,0,0,,,0
+V121209,H00920,Premium,649,1,19,Bengaluru,smart-tv,2025-08-11,27.5,4,1,0,,,0
+V121210,H00921,Premium,649,4,22,Hyderabad,phone,2026-03-17,35.3,13,0,0,,,0
+V121211,H00922,Mobile,179,1,28,Lisbon,phone,2023-05-26,14.5,0,1,0,,,0
+V121212,H00923,Mobile,179,1,20,Mumbai,phone,2024-07-25,8.9,10,1,0,,,0
+V121213,H00923,Mobile,179,1,38,Mumbai,phone,2026-09-07,0.1,20,0,0,,,0
+V121214,H00924,Mobile,179,1,47,São Paulo,phone,2026-06-11,11.5,9,0,0,,,0
+V121215,H00925,Mobile,179,1,35,Pune,phone,2026-03-18,9.2,1,0,0,,,0
+V121216,H00926,Premium,649,3,17,Toronto,phone,2026-02-16,27.5,4,0,0,,,0
+V121217,H00927,Basic,249,3,32,Nairobi,laptop,2026-06-11,18.9,7,0,1,,,0
+V121218,H00928,Mobile,179,2,18,Mumbai,smart-tv,2025-07-15,12.3,10,0,0,,,0
+V121219,H00929,Basic,249,1,19,Delhi,tablet,2022-12-01,16.2,7,0,0,,,0
+V121220,H00929,Mobile,179,1,28,Delhi,tablet,2025-09-05,17.5,8,0,1,,,0
+V121221,H00930,Basic,249,1,,Lisbon,phone,2026-02-09,24.8,10,0,0,,,0
+V121222,H00930,Mobile,179,1,29,Lisbon,phone,2025-01-15,7.2,14,0,0,STUDENT30,,0
+V121223,H00930,Premium,649,4,29,Lisbon,phone,2022-12-04,20.5,21,1,0,,,0
+V121224,H00930,Mobile,179,1,,Lisbon,phone,2024-09-18,16.5,8,1,0,,,0
+V121225,H00931,Mobile,179,1,21,Mumbai,smart-tv,2026-06-20,13.8,7,0,0,,,0
+V121226,H00932,Premium,649,2,33,Bengaluru,phone,2022-05-12,31.2,6,0,0,,,0
+V121227,H00932,Mobile,179,1,37,Bengaluru,phone,2025-06-27,6.4,8,1,2,,,0
+V121228,H00933,Mobile,179,1,31,Nairobi,phone,2026-09-26,17.7,18,0,1,,,0
+V121229,H00934,Mobile,179,1,16,Nairobi,smart-tv,2025-05-12,,3,1,0,,,0
+V121230,H00935,Basic,249,2,26,Kolkata,tablet,2025-10-10,25.6,0,0,0,STUDENT30,,0
+V121231,H00936,Basic,249,3,50,Lisbon,phone,2026-01-02,22.0,17,1,1,,,0
+V121232,H00937,Premium,649,2,27,Chennai,phone,2024-07-17,26.0,4,0,1,,too many apps,1
+V121233,H00937,Mobile,179,1,41,Chennai,laptop,2025-10-19,10.2,7,0,0,,,0
+V121234,H00937,Mobile,179,1,,Chennai,phone,2021-01-10,,10,0,0,,,0
+V121235,H00938,Basic,249,2,28,São Paulo,laptop,2026-02-21,14.9,14,1,0,,,0
+V121236,H00938,Mobile,179,1,18,São Paulo,laptop,2025-10-24,10.0,0,0,0,,,0
+V121237,H00938,Premium,649,2,19,São Paulo,smart-tv,2025-04-20,27.8,10,1,0,,,0
+V121238,H00939,Basic,249,2,24,Dubai,laptop,2026-03-07,8.7,10,0,0,,too many apps,1
+V121239,H00939,Basic,249,2,33,Dubai,laptop,2025-11-11,21.6,22,1,0,,,0
+V121240,H00939,Basic,249,1,34,Dubai,laptop,2023-03-05,,0,0,0,,,0
+V121241,H00940,Mobile,179,1,55,Chennai,phone,2025-12-09,12.6,4,0,0,,,0
+V121242,H00941,Mobile,179,1,25,Pune,laptop,2025-12-01,11.2,17,0,0,,,0
+V121243,H00942,Premium,649,3,24,Dubai,tablet,2026-01-10,43.2,6,0,0,,,0
+V121244,H00942,Mobile,179,1,24,Dubai,tablet,2024-09-30,,2,0,0,,,0
+V121245,H00943,Mobile,179,1,39,São Paulo,phone,2022-02-23,4.5,31,1,0,,,0
+V121246,H00944,Mobile,179,1,31,Chennai,smart-tv,2021-01-10,0.0,21,1,0,,,0
+V121247,H00945,Premium,649,3,30,Chennai,smart-tv,2023-03-05,17.0,5,0,1,,moving to another app,1
+V121248,H00946,Basic,249,1,42,London,phone,2026-07-13,35.8,1,1,0,,,0
+V121249,H00947,Premium,649,1,28,Mumbai,smart-tv,2026-10-29,25.8,3,0,0,STUDENT30,price,1
+V121250,H00947,Mobile,179,1,29,Mumbai,smart-tv,2026-08-19,3.2,12,0,1,,,0
+V121251,H00947,Mobile,179,2,,Mumbai,smart-tv,2026-06-01,12.9,0,2,2,DIWALI25,,0
+V121252,H00948,Basic,249,2,,Chennai,phone,2024-07-01,22.7,19,1,0,,,0
+V121253,H00949,Premium,649,4,36,Nairobi,phone,2026-03-31,25.1,4,0,0,,,0
+V121254,H00950,Mobile,179,1,40,Pune,phone,2025-03-06,9.7,0,0,0,,,0
+V121255,H00951,Premium Annual,6499,2,40,Toronto,phone,2026-03-04,59.5,1,1,0,,,0
+V121256,H00952,Basic,249,2,39,Mumbai,smart-tv,2026-03-29,33.8,5,0,0,,,0
+V121257,H00953,Mobile,179,1,42,Mumbai,laptop,2025-09-01,8.8,1,0,1,,,0
+V121258,H00954,Premium Annual,6499,1,44,Bengaluru,smart-tv,2026-07-14,24.8,12,0,0,,,0
+V121259,H00954,Mobile,179,1,37,Bengaluru,smart-tv,2025-10-21,6.9,5,2,0,,,0
+V121260,H00954,Mobile,179,1,21,Bengaluru,smart-tv,2026-03-25,6.5,19,1,0,,,0
+V121261,H00955,Basic,249,2,,Bengaluru,phone,2024-01-24,10.9,8,2,0,STUDENT30,,0
+V121262,H00956,Mobile,179,1,38,Delhi,phone,2025-04-25,8.5,6,0,0,,,0
+V121263,H00957,Premium,649,4,24,Lisbon,phone,2026-06-28,33.4,12,1,0,,,0
+V121264,H00958,Basic,249,1,37,Mumbai,phone,2026-08-17,,9,1,0,FRIEND100,,0
+V121265,H00958,Basic,249,1,23,Mumbai,phone,2024-07-30,11.8,0,0,0,,,0
+V121266,H00958,Mobile,179,1,25,Mumbai,car-screen,2026-03-20,25.3,2,2,0,,,0
+V121267,H00958,Basic,249,2,18,Mumbai,phone,2021-01-10,15.0,7,0,0,,,0
+V121268,H00959,Mobile,179,1,34,Bengaluru,phone,2026-06-10,15.1,4,0,0,,,0
+V121269,H00960,Basic,249,1,16,Mumbai,phone,2026-06-23,0.0,0,0,1,,,0
+V121270,H00960,Premium,649,3,32,Mumbai,phone,2023-02-23,24.3,27,0,1,,,0
+V121271,H00961,Premium,649,4,47,Mumbai,smart-tv,2026-10-25,19.0,6,0,0,DIWALI25,exams,1
+V121272,H00962,Mobile,179,1,33,São Paulo,smart-tv,2025-06-25,12.8,5,0,0,,,0
+V121273,H00963,Mobile,179,1,33,Hyderabad,phone,2026-11-18,12.0,4,1,0,,,0
+V121274,H00963,Mobile,179,2,16,Hyderabad,phone,2024-11-29,30.0,3,0,0,,,0
+V121275,H00963,Mobile,179,1,45,Hyderabad,phone,2025-07-25,19.0,4,0,0,,,0
+V121276,H00963,Mobile,179,1,48,Hyderabad,phone,2026-06-26,,12,0,0,,,0
+V121277,H00963,Basic,249,1,36,Hyderabad,laptop,2025-07-25,10.7,6,0,0,,,0
+V121278,H00964,Mobile,179,1,28,Singapore,phone,2023-01-28,10.4,1,0,0,,,0
+V121279,H00965,Basic,249,1,20,Pune,smart-tv,2024-02-08,16.7,6,0,0,,,0
+V121280,H00965,Basic,249,2,35,Pune,smart-tv,2025-07-07,13.8,40,1,0,,,0
+V121281,H00965,Mobile,179,2,36,Pune,smart-tv,2025-11-11,10.1,3,0,0,,,0
+V121282,H00966,Mobile,179,1,37,São Paulo,car-screen,2026-08-26,15.3,5,1,0,,,0
+V121283,H00967,Premium,649,1,34,Hyderabad,smart-tv,2026-03-06,33.3,2,0,0,FRIEND100,,0
+V121284,H00968,Basic,249,2,44,Delhi,phone,2026-06-14,7.5,10,0,0,,,0
+V121285,H00969,Premium,649,3,26,Bengaluru,smart-tv,2025-07-01,24.9,3,0,0,,,0
+V121286,H00970,Mobile,179,1,38,São Paulo,laptop,2025-03-23,4.6,5,0,0,,,0
+V121287,H00971,Premium Annual,6499,2,0,Mumbai,smart-tv,2025-06-07,38.8,2,1,1,,,0
+V121288,H00972,Mobile,179,1,35,Mumbai,laptop,2026-06-14,8.8,0,1,0,,,0
+V121289,H00973,Mobile,179,1,30,Bengaluru,tablet,2021-08-31,8.1,3,1,0,,,0
+V121290,H00973,Basic,249,2,37,Bengaluru,tablet,2024-07-05,13.2,4,0,0,,,0
+V121291,H00974,Basic,249,1,16,Mumbai,tablet,2026-08-22,10.5,5,1,0,,,0
+V121292,H00975,Premium,649,2,33,Hyderabad,tablet,2025-04-14,36.0,12,0,0,,,0
+V121293,H00976,Basic,249,1,16,Toronto,phone,2026-08-24,22.2,11,0,0,,,0
+V121294,H00977,Mobile,179,2,21,Toronto,phone,2026-09-26,16.7,1,2,1,,,0
+V121295,H00977,Mobile,179,1,35,Toronto,phone,2026-08-01,,19,0,0,,,0
+V121296,H00977,Mobile,179,1,40,Toronto,phone,2025-10-02,12.0,0,1,0,,,0
+V121297,H00977,Mobile,179,1,36,Toronto,phone,2026-09-10,0.0,11,1,0,,,0
+V121298,H00978,Mobile,179,1,41,São Paulo,phone,2024-01-11,4.6,3,0,0,,,0
+V121299,H00979,Premium,649,4,29,Hyderabad,phone,2026-10-07,11.0,12,0,0,,,0
+V121300,H00980,Premium,649,1,42,Chennai,laptop,2024-08-14,40.6,2,0,0,,,0
+V121301,H00981,Mobile,179,1,45,Hyderabad,tablet,2024-06-19,11.6,13,0,0,,,0
+V121302,H00982,Premium,649,2,16,Mumbai,smart-tv,2025-03-22,20.4,0,0,0,,,0
+V121303,H00983,Mobile,179,1,33,Singapore,smart-tv,2026-07-30,11.2,3,1,0,,,0
+V121304,H00984,Premium,649,1,42,Nairobi,smart-tv,2023-09-24,13.9,0,0,0,,moving to another app,1
+V121305,H00985,Mobile,179,1,36,Singapore,tablet,2023-02-16,11.0,5,0,0,,,0
+V121306,H00986,Premium,649,3,43,Hyderabad,smart-tv,2024-01-22,31.6,1,0,0,,,0
+V121307,H00986,Mobile,179,1,27,Hyderabad,phone,2021-01-10,7.2,14,1,0,,,0
+V121308,H00987,Mobile,179,1,44,Toronto,tablet,2023-07-29,9.1,12,1,0,,,0
+V121309,H00988,Premium,649,4,28,Delhi,smart-tv,2025-09-21,29.3,6,0,0,,,0
+V121310,H00989,Mobile,179,1,49,Bengaluru,phone,2026-07-04,10.1,0,1,0,,,0
+V121311,H00990,Mobile,179,1,48,Delhi,tablet,2023-06-21,14.0,17,0,0,,,0
+V121312,H00991,Basic,249,1,23,Delhi,phone,2026-03-03,29.7,1,0,0,WELCOME50,,0
+V121313,H00992,Basic,249,1,28,Delhi,smart-tv,2026-09-18,20.5,4,0,0,,,0
+V121314,H00993,Basic,249,2,49,Chennai,phone,2026-06-07,30.4,1,1,0,STUDENT30,,0
+V121315,H00993,Mobile,179,1,26,Chennai,phone,2024-02-05,5.5,3,1,0,,,0
+V121316,H00994,Premium,649,3,29,Dubai,laptop,2025-01-02,,6,0,0,,,0
+V121317,H00995,Mobile,179,1,34,Bengaluru,tablet,2023-09-12,12.8,4,0,0,,,0
+V121318,H00996,Mobile,179,1,40,Bengaluru,smart-tv,2025-03-20,2.9,4,0,0,,,0
+V121319,H00997,Mobile,179,1,17,Delhi,smart-tv,2025-06-12,14.1,1,1,0,,,0
+V121320,H00997,Premium,649,2,32,Delhi,smart-tv,2026-03-16,25.8,5,0,0,,,0
+V121321,H00998,Mobile,179,1,21,Delhi,phone,2025-01-02,6.6,12,2,0,,,0
+V121322,H00999,Premium,649,2,22,Dubai,tablet,2023-01-21,20.9,0,1,0,,,0
+V121323,H01000,Mobile,179,1,33,Dubai,laptop,2026-09-24,19.0,19,0,0,,,0
+V121324,H01001,Basic,249,2,26,Lisbon,phone,2025-08-17,10.8,19,0,0,,,0
+V121325,H01002,Basic,249,1,16,London,phone,2024-11-18,18.8,10,0,0,,,0
+V121326,H01003,Basic,249,1,16,Delhi,phone,2026-07-30,18.1,10,0,0,,,0
+V121327,H01004,Premium,649,3,,London,tablet,2025-09-03,35.2,6,0,0,,,0
+V121328,H01005,Premium,649,1,33,Delhi,smart-tv,2025-08-29,29.8,3,1,0,,,0
+V121329,H01005,Premium,649,1,36,Delhi,smart-tv,2024-03-08,37.4,4,0,0,,,0
+V121330,H01006,Premium,649,3,47,Kolkata,tablet,2026-03-02,23.1,18,0,0,STUDENT30,,0
+V121331,H01007,Mobile,179,1,29,Bengaluru,smart-tv,2026-11-18,5.0,11,1,1,,,0
+V121332,H01007,Premium,649,2,33,Bengaluru,smart-tv,2026-11-07,27.5,12,0,0,STUDENT30,,0
+V121333,H01007,Mobile,179,2,28,Bengaluru,smart-tv,2024-10-13,3.4,19,2,0,,,0
+V121334,H01007,Basic,249,1,20,Bengaluru,laptop,2025-01-22,12.7,0,0,0,,,0
+V121335,H01008,Mobile,179,1,30,Delhi,phone,2026-09-16,17.1,5,0,0,,,0
+V121336,H01009,Mobile,179,1,19,Mumbai,phone,2023-02-20,4.1,7,1,0,,,0
+V121337,H01009,Basic,249,1,39,Mumbai,phone,2025-09-30,16.3,11,0,0,,,0
+V121338,H01010,Mobile,179,1,48,Nairobi,phone,2026-09-11,17.7,12,0,1,,,0
+V121339,H01011,Basic,249,3,35,Pune,phone,2024-06-23,21.8,0,0,0,,,0
+V121340,H01011,Premium,649,1,34,Pune,phone,2024-11-01,26.0,0,0,0,,,0
+V121341,H01011,Basic,249,1,26,Pune,phone,2026-10-24,16.2,9,0,1,,,0
+V121342,H01012,Mobile,179,1,25,Bengaluru,phone,2023-07-21,0.0,3,0,0,,,0
+V121343,H01013,Premium,649,3,37,Mumbai,smart-tv,2025-12-06,37.3,1,0,0,,,0
+V121344,H01014,Premium,649,1,19,Pune,phone,2024-09-12,11.7,4,0,0,FRIEND100,price,1
+V121345,H01014,Mobile,179,1,18,Pune,laptop,2026-09-03,7.8,20,0,0,,,0
+V121346,H01015,Basic,249,1,29,Delhi,smart-tv,2025-12-07,36.0,3,0,0,,,0
+V121347,H01016,Basic,249,1,19,London,phone,2021-01-10,18.2,1,0,0,,,0
+V121348,H01017,Mobile,179,1,39,Pune,tablet,2022-08-24,7.6,7,0,0,,,0
+V121349,H01018,Premium,649,1,31,Chennai,car-screen,2022-10-11,26.5,2,0,1,,,0
+V121350,H01019,Premium,649,3,30,Bengaluru,smart-tv,2026-03-13,10.8,4,0,0,,payment problems,1
+V121351,H01020,Mobile,179,2,,Mumbai,laptop,2026-09-30,4.6,17,0,0,,,0
+V121352,H01021,Basic,249,1,48,Dubai,laptop,2026-11-14,21.2,5,0,0,,,0
+V121353,H01022,Mobile,179,2,0,Mumbai,phone,2025-08-26,12.4,0,0,0,STUDENT30,,0
+V121354,H01023,Mobile,179,1,54,Bengaluru,phone,2024-08-12,11.8,2,2,0,,,0
+V121355,H01024,Premium,649,4,28,Pune,smart-tv,2026-06-08,18.0,0,1,0,,,0
+V121356,H01025,Premium,649,1,19,Dubai,phone,2025-10-02,24.6,1,0,0,,,0
+V121357,H01026,Basic,249,3,48,Kolkata,phone,2024-02-02,11.8,18,0,1,,,0
+V121358,H01027,Mobile,179,1,46,Chennai,laptop,2026-11-26,6.6,33,0,0,,,0
+V121359,H01028,Mobile,179,1,32,Hyderabad,tablet,2025-04-19,3.0,6,0,0,,,0
+V121360,H01029,Premium,649,1,16,Jaipur,smart-tv,2026-11-25,17.4,7,1,1,DIWALI25,payment problems,1
+V121361,H01030,Mobile,179,1,42,Delhi,laptop,2024-07-16,10.7,6,0,0,,,0
+V121362,H01031,Basic,249,1,34,Toronto,phone,2026-06-17,13.2,12,0,0,WELCOME50,,0
+V121363,H01032,Premium,649,1,40,Dubai,smart-tv,2025-10-14,24.5,4,0,0,,,0
+V121364,H01033,Mobile,179,2,36,Hyderabad,phone,2026-08-04,23.1,3,1,0,,,0
+V121365,H01034,Mobile,179,2,36,Bengaluru,phone,2026-11-01,17.2,15,0,0,,,0
+V121366,H01035,Basic,249,1,31,Nairobi,phone,2025-08-22,10.5,6,1,0,,,0
+V121367,H01036,Mobile,179,2,29,Bengaluru,phone,2026-07-16,,17,0,0,,,0
+V121368,H01037,Premium,649,4,24,Dubai,phone,2026-07-08,23.5,6,1,0,,moving to another app,1
+V121369,H01038,Mobile,179,1,16,Delhi,phone,2023-02-19,9.7,17,1,0,,,0
+V121370,H01039,Premium,649,4,24,São Paulo,smart-tv,2026-11-19,8.4,6,0,1,,moving to another app,1
+V121371,H01040,Mobile,179,1,50,Delhi,car-screen,2025-04-23,4.5,15,0,0,,,0
+V121372,H01041,Mobile,179,1,34,Hyderabad,phone,2026-11-03,7.8,3,0,0,,,0
+V121373,H01041,Mobile,179,1,41,Hyderabad,phone,2025-06-04,7.1,28,1,0,,,0
+V121374,H01041,Premium,649,1,21,Hyderabad,phone,2025-12-12,23.6,10,0,0,,,0
+V121375,H01041,Mobile,179,1,22,Hyderabad,phone,2026-10-26,17.4,3,0,0,,,0
+V121376,H01041,Mobile,179,1,40,Hyderabad,phone,2025-09-23,3.0,12,1,0,FRIEND100,,0
+V121377,H01042,Premium,649,1,25,Delhi,smart-tv,2026-06-02,20.2,4,0,0,,,0
+V121378,H01043,Premium,649,1,22,Mumbai,car-screen,2025-03-30,31.2,3,0,1,,,0
+V121379,H01044,Premium,649,1,39,Pune,car-screen,2026-01-16,28.1,1,0,2,,,0
+V121380,H01044,Mobile,179,2,28,Pune,car-screen,2026-05-04,12.7,7,0,1,,,0
+V121381,H01045,Basic,249,1,49,Chennai,smart-tv,2025-08-05,21.7,3,0,1,,,0
+V121382,H01046,Mobile,179,1,28,Kolkata,car-screen,2024-07-22,4.2,7,2,0,,,0
+V121383,H01047,Mobile,179,1,16,Chennai,tablet,2026-08-10,11.3,9,0,0,,,0
+V121384,H01047,Basic,249,2,38,Chennai,phone,2023-10-09,16.4,6,0,0,,,0
+V121385,H01048,Premium,649,2,46,São Paulo,phone,2024-01-04,28.8,9,0,1,,,0
+V121386,H01049,Mobile,179,1,30,Pune,phone,2026-10-04,,7,0,0,,,0
+V121387,H01050,Mobile,179,1,,Delhi,phone,2026-05-27,14.8,0,0,0,,,0
+V121388,H01051,Mobile,179,1,29,Lisbon,tablet,2022-12-05,14.7,13,0,0,,,0
+V121389,H01052,Mobile,179,1,33,Chennai,phone,2026-07-18,7.5,17,0,0,,,0
+V121390,H01053,Mobile,179,2,46,Bengaluru,phone,2024-11-16,6.9,7,0,0,,,0
+V121391,H01054,Premium,649,1,43,Bengaluru,laptop,2026-04-18,34.5,7,0,0,,,0
+V121392,H01055,Mobile,179,1,26,Dubai,tablet,2025-05-16,7.8,0,0,1,,,0
+V121393,H01056,Basic,249,2,28,Bengaluru,phone,2024-05-25,17.4,1,0,2,,,0
+V121394,H01056,Mobile,179,1,29,Bengaluru,phone,2024-04-22,11.9,0,0,0,,,0
+V121395,H01057,Premium,649,2,19,Dubai,smart-tv,2026-02-22,12.2,17,0,1,,nothing new to watch,1
+V121396,H01058,Mobile,179,1,37,Bengaluru,laptop,2023-10-22,2.5,2,0,0,,,0
+V121397,H01059,Mobile,179,1,34,Toronto,laptop,2025-02-07,21.4,2,1,0,,,0
+V121398,H01060,Basic,249,1,20,Pune,phone,2026-10-10,17.1,5,2,1,,,0
+V121399,H01061,Mobile,179,1,52,Bengaluru,laptop,2026-10-12,13.8,28,0,0,,,0
+V121400,H01062,Premium,649,2,34,Bengaluru,laptop,2026-06-25,37.1,4,0,0,,,0
+V121401,H01063,Mobile,179,1,17,Mumbai,car-screen,2023-10-25,7.8,3,0,0,,,0
+V121402,H01064,Basic,249,3,29,Chennai,laptop,2026-08-01,15.7,9,0,0,,,0
+V121403,H01065,Mobile,179,1,20,Bengaluru,phone,2026-02-19,16.5,4,0,0,,,0
+V121404,H01066,Basic,249,2,28,Singapore,laptop,2024-06-23,26.0,13,1,1,,,0
+V121405,H01066,Basic,249,2,20,Singapore,phone,2026-04-23,17.3,3,0,0,,,0
+V121406,H01066,Mobile,179,1,34,Singapore,laptop,2024-02-03,18.0,2,0,0,,,0
+V121407,H01066,Premium,649,1,,Singapore,laptop,2026-03-24,17.2,3,0,0,,,0
+V121408,H01067,Basic,249,2,41,Pune,phone,2025-12-01,17.4,14,1,0,,,0
+V121409,H01067,Mobile,179,1,37,Pune,phone,2024-09-21,,4,0,0,,,0
+V121410,H01068,Basic,249,1,19,Mumbai,phone,2025-05-31,24.6,3,0,0,,,0
+V121411,H01069,Basic,249,2,22,Kolkata,smart-tv,2026-02-08,9.9,25,1,0,,,0
+V121412,H01070,Premium,649,4,23,Bengaluru,smart-tv,2021-01-10,,4,1,0,,,0
+V121413,H01071,Premium,649,3,25,Chennai,laptop,2026-09-13,30.6,10,0,0,,,0
+V121414,H01072,Mobile,179,1,30,Lisbon,phone,2023-12-22,4.1,13,0,1,,,0
+V121415,H01073,Mobile,179,1,16,Kolkata,phone,2025-12-03,6.4,11,1,0,,,0
+V121416,H01074,Premium,649,1,39,Bengaluru,laptop,2026-11-11,19.0,6,0,0,,nothing new to watch,1
+V121417,H01075,Basic,249,1,22,Lisbon,phone,2026-03-10,18.7,6,0,0,,,0
+V121418,H01076,Basic,249,1,26,Delhi,tablet,2026-11-12,20.0,19,0,0,,,0
+V121419,H01076,Mobile,179,1,23,Delhi,tablet,2024-05-28,,2,0,0,,,0
+V121420,H01077,Mobile,179,1,18,Jaipur,phone,2025-08-12,8.2,9,2,0,,,0
+V121421,H01078,Mobile,179,1,23,Chennai,phone,2024-08-12,3.1,17,0,1,,,0
+V121422,H01079,Basic,249,1,29,Toronto,smart-tv,2026-06-26,20.1,0,0,0,,,0
+V121423,H01080,Mobile,179,1,32,São Paulo,car-screen,2026-07-18,2.6,2,1,1,,,0
+V121424,H01081,Mobile,179,1,36,Pune,laptop,2026-10-02,13.2,3,0,0,,,0
+V121425,H01082,Mobile,179,1,22,Chennai,phone,2026-07-08,0.0,13,0,0,,,0
+V121426,H01083,Premium,649,3,29,Pune,phone,2026-06-09,16.0,17,0,0,,,0
+V121427,H01084,Mobile,179,1,17,Bengaluru,phone,2024-12-14,14.4,5,1,0,WELCOME50,,0
+V121428,H01085,Mobile,179,1,35,Chennai,tablet,2024-09-03,17.1,4,0,0,,,0
+V121429,H01086,Premium,649,1,32,Pune,phone,2023-11-09,37.1,2,0,0,,,0
+V121430,H01087,Basic,249,1,16,Bengaluru,phone,2026-05-16,13.2,27,0,0,,,0
+V121431,H01088,Premium,649,2,36,Toronto,smart-tv,2026-01-07,18.1,0,0,0,,,0
+V121432,H01089,Mobile,179,1,34,Bengaluru,phone,2023-03-14,2.2,11,1,0,,,0
+V121433,H01089,Basic,249,2,33,Bengaluru,phone,2024-09-27,,44,0,0,,nothing new to watch,1
+V121434,H01090,Basic,249,1,31,Pune,phone,2025-08-08,,6,1,0,,,0
+V121435,H01091,Basic,249,3,22,Pune,laptop,2025-07-02,5.6,33,1,0,,price,1
+V121436,H01092,Basic,249,1,29,Chennai,phone,2026-11-26,18.1,2,0,0,,,0
+V121437,H01093,Mobile,179,1,34,Hyderabad,phone,2025-03-02,,4,0,0,,,0
+V121438,H01094,Mobile,179,1,50,Pune,phone,2021-05-28,9.1,11,0,0,,,0
+V121439,H01095,Mobile,179,1,24,Mumbai,phone,2025-01-13,,4,0,0,,,0
+V121440,H01096,Mobile,179,1,37,Delhi,laptop,2026-06-18,0.0,14,1,0,,,0
+V121441,H01097,Mobile,179,1,19,Mumbai,phone,2026-03-02,8.9,15,1,0,,,0
+V121442,H01098,Basic,249,1,35,Kolkata,phone,2022-06-06,19.3,3,0,0,,nothing new to watch,1
+V121443,H01098,Premium,649,3,36,Kolkata,phone,2024-01-17,25.7,1,0,0,,,0
+V121444,H01099,Basic,249,2,32,Pune,tablet,2026-03-21,17.9,10,0,0,,,0
+V121445,H01100,Mobile,179,2,32,Bengaluru,phone,2021-08-31,2.2,20,0,0,,,0
+V121446,H01100,Basic,249,1,34,Bengaluru,phone,2026-01-03,0.7,12,0,0,,,0
+V121447,H01101,Basic,249,3,25,Bengaluru,tablet,2026-05-14,20.5,3,0,1,,price,1
+V121448,H01101,Mobile,179,1,31,Bengaluru,tablet,2026-09-10,9.9,20,1,0,,,0
+V121449,H01101,Mobile,179,1,19,Bengaluru,car-screen,2023-06-10,14.1,2,1,1,,,0
+V121450,H01101,Mobile,179,2,45,Bengaluru,tablet,2023-12-03,8.6,5,0,0,,,0
+V121451,H01102,Mobile,179,1,25,Nairobi,tablet,2021-01-10,5.0,2,1,0,,,0
+V121452,H01103,Premium,649,1,26,Bengaluru,laptop,2026-08-03,41.4,19,0,0,,,0
+V121453,H01103,Premium,649,2,39,Bengaluru,phone,2024-11-27,30.9,4,0,0,FRIEND100,,0
+V121454,H01104,Mobile,179,1,31,Bengaluru,smart-tv,2025-09-28,4.6,3,1,0,,,0
+V121455,H01105,Basic,249,2,32,Delhi,phone,2026-03-07,14.5,15,0,0,,,0
+V121456,H01106,Premium,649,4,37,Chennai,phone,2023-09-09,,1,1,0,,,0
+V121457,H01106,Premium,649,1,20,Chennai,phone,2026-01-12,36.3,10,0,1,,,0
+V121458,H01106,Mobile,179,2,34,Chennai,phone,2026-08-03,7.4,3,0,0,,,0
+V121459,H01106,Mobile,179,2,25,Chennai,phone,2026-11-28,17.6,0,0,0,,,0
+V121460,H01107,Premium,649,3,25,São Paulo,laptop,2025-04-24,13.2,2,1,0,,,0
+V121461,H01108,Basic,249,1,17,Delhi,phone,2026-08-05,17.9,7,2,1,,,0
+V121462,H01109,Basic,249,1,32,Nairobi,car-screen,2025-11-09,10.4,6,1,1,STUDENT30,price,1
+V121463,H01110,Mobile,179,1,27,Chennai,car-screen,2025-02-25,6.9,3,2,0,,,0
+V121464,H01110,Mobile,179,2,35,Chennai,car-screen,2024-07-24,15.9,4,0,0,,,0
+V121465,H01111,Basic,249,2,16,Nairobi,laptop,2026-01-11,24.0,0,0,0,,,0
+V121466,H01111,Mobile,179,1,53,Nairobi,tablet,2024-05-23,,3,0,2,,,0
+V121467,H01112,Mobile,179,1,38,Nairobi,tablet,2026-08-03,8.5,14,0,0,,,0
+V121468,H01113,Mobile,179,1,40,Nairobi,phone,2026-10-20,11.0,11,0,0,,,0
+V121469,H01113,Premium,649,4,28,Nairobi,phone,2025-11-01,27.9,16,0,0,,,0
+V121470,H01114,Mobile,179,1,38,Singapore,phone,2026-10-13,13.2,2,0,0,,,0
+V121471,H01115,Mobile,179,1,,Lisbon,phone,2026-10-03,10.7,3,0,0,,,0
+V121472,H01116,Basic,249,1,36,Toronto,phone,2026-04-27,29.7,2,1,0,,,0
+V121473,H01117,Premium,649,3,16,Bengaluru,smart-tv,2025-10-12,23.4,6,1,0,,,0
+V121474,H01118,Premium,649,4,37,Chennai,phone,2026-09-26,30.3,1,0,0,,,0
+V121475,H01119,Basic,249,3,30,Singapore,phone,2025-04-04,17.3,1,0,0,,,0
+V121476,H01120,Mobile,179,1,27,Delhi,phone,2022-07-07,7.8,0,0,0,,,0
+V121477,H01121,Mobile,179,1,33,Nairobi,tablet,2025-04-13,,2,0,0,,,0
+V121478,H01122,Mobile,179,2,27,Toronto,tablet,2026-11-21,11.1,0,0,0,,,0
+V121479,H01123,Basic,249,1,29,Chennai,smart-tv,2026-01-20,22.5,0,0,1,,,0
+V121480,H01124,Mobile,179,1,45,Bengaluru,smart-tv,2023-10-08,7.2,50,1,0,,,0
+V121481,H01125,Basic,249,3,32,Bengaluru,phone,2026-10-19,7.2,11,1,1,,,0
+V121482,H01126,Mobile,179,1,16,São Paulo,phone,2025-04-15,7.4,5,0,0,,,0
+V121483,H01127,Mobile,179,1,43,Hyderabad,phone,2025-06-21,12.2,5,0,0,,,0
+V121484,H01128,Mobile,179,1,26,Lisbon,smart-tv,2026-08-10,2.8,6,0,0,,,0
+V121485,H01129,Mobile,179,1,46,Bengaluru,phone,2026-10-31,10.7,3,0,0,,,0
+V121486,H01130,Premium,649,2,42,Mumbai,smart-tv,2025-09-27,24.6,3,1,0,,,0
+V121487,H01131,Basic,249,3,40,Nairobi,phone,2025-03-21,,4,0,0,,,0
+V121488,H01131,Mobile,179,1,16,Nairobi,phone,2026-09-26,13.9,8,1,0,,,0
+V121489,H01132,Mobile,179,1,41,Mumbai,phone,2026-10-18,,5,0,1,,,0
+V121490,H01132,Basic,249,2,34,Mumbai,phone,2026-07-17,28.1,0,0,0,,,0
+V121491,H01132,Premium,649,3,37,Mumbai,phone,2025-09-09,22.1,15,0,1,,,0
+V121492,H01133,Basic,249,1,28,Mumbai,tablet,2026-11-13,18.9,12,0,0,,,0
+V121493,H01134,Mobile,179,1,53,Pune,tablet,2026-09-20,6.7,20,0,0,,,0
+V121494,H01135,Mobile,179,1,31,Hyderabad,phone,2026-11-06,8.3,10,1,0,,,0
+V121495,H01136,Premium,649,1,16,Kolkata,phone,2021-01-10,36.6,0,0,0,,,0
+V121496,H01137,Basic,249,2,46,São Paulo,phone,2026-09-23,9.8,2,0,0,,,0
+V121497,H01138,Premium,649,2,16,Pune,smart-tv,2025-05-20,27.4,0,0,0,,,0
+V121498,H01139,Basic,249,1,39,Jaipur,phone,2024-10-04,11.8,5,0,0,,,0
+V121499,H01140,Basic,249,2,25,Chennai,phone,2025-06-09,16.6,12,0,0,,,0
+V121500,H01140,Mobile,179,1,30,Chennai,laptop,2026-04-03,0.0,78,0,2,,payment problems,1
+V121501,H01141,Mobile,179,2,37,Nairobi,phone,2026-10-08,6.1,15,0,0,,,0
+V121502,H01142,Basic,249,1,18,Pune,phone,2026-07-30,15.2,1,0,0,,,0
+V121503,H01142,Mobile,179,1,20,Pune,phone,2026-07-16,12.3,1,0,1,,,0
+V121504,H01142,Premium,649,1,34,Pune,smart-tv,2023-08-23,22.3,1,0,1,,,0
+V121505,H01143,Mobile,179,1,48,Bengaluru,phone,2023-07-13,9.4,1,0,1,,,0
+V121506,H01144,Basic,249,1,20,Nairobi,tablet,2024-10-19,11.7,23,0,0,,,0
+V121507,H01145,Basic,249,1,20,Bengaluru,phone,2026-09-10,28.0,4,1,0,,,0
+V121508,H01145,Mobile,179,1,38,Bengaluru,phone,2026-06-29,18.2,9,1,2,,,0
+V121509,H01145,Basic,249,1,28,Bengaluru,phone,2026-06-23,4.7,2,0,0,WELCOME50,nothing new to watch,1
+V121510,H01145,Mobile,179,1,34,Bengaluru,smart-tv,2025-07-05,6.3,8,0,0,,,0
+V121511,H01145,Basic,249,2,24,Bengaluru,car-screen,2025-07-27,13.8,3,2,0,,,0
+V121512,H01146,Basic,249,2,50,Mumbai,phone,2026-11-18,25.9,23,0,1,,,0
+V121513,H01146,Basic,249,2,22,Mumbai,phone,2024-01-08,18.2,1,2,0,,,0
+V121514,H01146,Mobile,179,1,28,Mumbai,phone,2026-10-01,15.4,1,0,0,,,0
+V121515,H01147,Mobile,179,1,29,Bengaluru,smart-tv,2026-02-25,5.4,12,1,0,,,0
+V121516,H01148,Premium,649,1,31,Delhi,smart-tv,2026-06-10,11.4,44,0,0,,payment problems,1
+V121517,H01149,Mobile,179,1,33,São Paulo,tablet,2026-08-31,14.0,7,0,0,,,0
+V121518,H01150,Mobile,179,1,55,Chennai,phone,2023-01-19,,2,0,0,,,0
+V121519,H01151,Mobile,179,1,36,Dubai,smart-tv,2021-09-26,8.8,7,1,0,,exams,1
+V121520,H01152,Premium,649,2,27,London,phone,2026-04-03,29.4,0,0,0,,,0
+V121521,H01152,Mobile,179,1,39,London,phone,2025-11-09,0.8,58,0,0,,nothing new to watch,1
+V121522,H01152,Basic,249,2,25,London,phone,2025-08-08,20.2,10,0,1,,,0
+V121523,H01153,Mobile,179,1,31,Kolkata,tablet,2025-11-15,4.5,0,2,0,,,0
+V121524,H01154,Premium,649,3,16,Singapore,laptop,2025-02-18,20.1,3,0,0,,,0
+V121525,H01155,Mobile,179,2,40,Mumbai,phone,2026-11-28,16.0,2,0,0,,,0
+V121526,H01156,Mobile,179,1,,Mumbai,laptop,2024-12-25,0.7,22,0,0,,,0
+V121527,H01157,Premium,649,2,27,Lisbon,smart-tv,2023-02-28,25.9,0,1,0,,,0
+V121528,H01157,Mobile,179,1,28,Lisbon,smart-tv,2025-11-23,6.9,5,0,0,STUDENT30,,0
+V121529,H01158,Basic,249,3,35,Chennai,phone,2021-08-03,4.8,10,2,0,,moving to another app,1
+V121530,H01159,Premium,649,3,50,Delhi,laptop,2023-05-25,32.6,9,0,0,,,0
+V121531,H01160,Premium,649,1,18,Pune,car-screen,2026-09-25,23.4,8,0,0,,,0
+V121532,H01161,Premium Annual,6499,2,33,Kolkata,laptop,2025-03-15,33.9,6,0,0,,,0
+V121533,H01162,Mobile,179,1,45,London,tablet,2026-06-12,12.1,0,0,1,,,0
+V121534,H01163,Basic,249,1,21,Lisbon,smart-tv,2022-01-27,23.7,12,1,0,,,0
+V121535,H01164,Mobile,179,1,35,Dubai,phone,2024-01-30,20.0,13,1,0,,,0
+V121536,H01165,Mobile,179,1,39,Pune,car-screen,2025-06-20,22.4,2,1,0,,,0
+V121537,H01166,Basic,249,2,24,Chennai,smart-tv,2026-07-29,14.8,5,1,0,,,0
+V121538,H01167,Premium,649,4,17,Mumbai,tablet,2021-01-10,15.1,11,0,0,,price,1
+V121539,H01167,Basic,249,1,27,Mumbai,phone,2024-11-12,10.5,35,1,0,,nothing new to watch,1
+V121540,H01168,Mobile,179,1,30,Delhi,phone,2024-08-11,7.3,1,0,0,,,0
+V121541,H01169,Premium Annual,6499,1,30,Lisbon,smart-tv,2025-09-04,32.5,7,0,2,,,0
+V121542,H01169,Mobile,179,2,0,Lisbon,smart-tv,2024-12-13,3.0,3,0,0,,,0
+V121543,H01169,Premium,649,2,,Lisbon,smart-tv,2026-11-28,37.6,3,0,0,STUDENT30,,0
+V121544,H01170,Mobile,179,1,21,Pune,smart-tv,2023-04-18,8.4,4,0,1,,,0
+V121545,H01171,Basic,249,1,35,Nairobi,phone,2026-11-15,8.2,42,0,0,,nothing new to watch,1
+V121546,H01171,Mobile,179,1,42,Nairobi,phone,2025-12-18,11.4,5,0,0,,,0
+V121547,H01172,Basic,249,1,24,Mumbai,phone,2026-07-10,9.4,7,0,0,,,0
+V121548,H01173,Mobile,179,1,46,London,phone,2026-11-27,11.5,11,0,0,,,0
+V121549,H01174,Mobile,179,1,25,Hyderabad,car-screen,2026-09-06,16.5,5,1,0,,,0
+V121550,H01174,Mobile,179,2,23,Hyderabad,car-screen,2024-03-31,10.3,3,0,0,FRIEND100,,0
+V121551,H01174,Premium,649,1,23,Hyderabad,phone,2025-07-08,,3,0,0,,,0
+V121552,H01174,Mobile,179,1,20,Hyderabad,car-screen,2024-11-05,1.0,42,2,0,,,0
+V121553,H01175,Mobile,179,2,27,Toronto,laptop,2025-06-25,6.8,11,0,1,,,0
+V121554,H01176,Mobile,179,1,38,Mumbai,phone,2026-10-16,14.0,12,0,0,,,0
+V121555,H01177,Basic,249,2,41,Bengaluru,phone,2026-05-30,8.1,0,0,0,,,0
+V121556,H01178,Basic,249,1,16,Mumbai,phone,2026-05-20,25.8,8,0,0,,,0
+V121557,H01179,Mobile,179,2,42,Pune,laptop,2025-06-29,4.2,3,0,0,,,0
+V121558,H01180,Mobile,179,1,41,Chennai,smart-tv,2025-04-21,9.6,7,1,0,,,0
+V121559,H01180,Basic,249,1,16,Chennai,tablet,2026-05-30,12.5,1,0,0,,,0
+V121560,H01181,Mobile,179,1,35,Nairobi,phone,2026-08-16,9.6,3,0,0,,,0
+V121561,H01181,Basic,249,1,25,Nairobi,phone,2026-08-14,17.8,1,0,0,,,0
+V121562,H01181,Mobile,179,2,43,Nairobi,phone,2026-08-13,6.2,37,0,0,,,0
+V121563,H01182,Basic,249,2,21,Mumbai,laptop,2025-07-27,23.8,3,0,0,,,0
+V121564,H01183,Mobile,179,1,32,Jaipur,smart-tv,2025-04-09,8.6,3,1,0,,,0
+V121565,H01183,Premium,649,4,41,Jaipur,smart-tv,2026-10-31,29.4,8,0,0,,,0
+V121566,H01184,Premium,649,2,37,Lisbon,phone,2026-03-29,20.7,4,0,0,,,0
+V121567,H01185,Basic,249,2,37,Pune,laptop,2026-03-21,21.0,1,0,0,,,0
+V121568,H01186,Mobile,179,1,29,Pune,laptop,2026-11-03,12.8,1,0,0,,,0
+V121569,H01187,Basic,249,1,46,London,smart-tv,2025-05-21,11.5,2,1,1,,,0
+V121570,H01188,Mobile,179,1,26,Toronto,laptop,2026-08-28,4.1,14,1,0,,,0
+V121571,H01188,Mobile,179,2,32,Toronto,laptop,2026-09-07,6.0,11,1,0,,,0
+V121572,H01188,Mobile,179,2,32,Toronto,laptop,2025-07-11,7.0,15,0,2,,payment problems,1
+V121573,H01188,Premium,649,3,27,Toronto,laptop,2025-12-15,18.2,4,0,0,,,0
+V121574,H01189,Premium,649,4,26,Mumbai,phone,2025-09-02,22.4,3,2,0,,,0
+V121575,H01190,Basic,249,1,0,London,phone,2026-09-16,11.8,16,0,0,,,0
+V121576,H01190,Basic,249,1,32,London,phone,2026-04-10,12.8,21,0,0,,,0
+V121577,H01190,Mobile,179,1,35,London,phone,2026-05-28,2.2,3,0,1,,,0
+V121578,H01190,Mobile,179,1,26,London,phone,2025-01-20,11.1,3,1,0,,,0
+V121579,H01191,Mobile,179,1,40,São Paulo,laptop,2025-12-05,2.9,49,0,0,,,0
+V121580,H01192,Mobile,179,1,27,Dubai,phone,2025-05-25,13.2,0,1,0,,,0
+V121581,H01193,Basic,249,1,25,Chennai,phone,2026-11-24,20.4,9,0,0,,,0
+V121582,H01194,Mobile,179,1,27,Hyderabad,phone,2026-08-21,14.8,15,0,0,STUDENT30,,0
+V121583,H01194,Mobile,179,1,38,Hyderabad,phone,2026-03-07,8.3,0,0,0,,,0
+V121584,H01195,Mobile,179,1,38,Nairobi,phone,2026-10-27,6.2,0,0,0,,,0
+V121585,H01196,Mobile,179,1,25,Pune,car-screen,2026-02-05,8.7,9,2,0,,,0
+V121586,H01197,Mobile,179,2,19,Singapore,car-screen,2025-04-10,6.0,5,0,0,,,0
+V121587,H01198,Basic,249,3,36,Singapore,smart-tv,2026-08-11,27.5,3,1,0,,,0
+V121588,H01198,Mobile,179,2,21,Singapore,phone,2026-02-13,10.6,9,3,0,,,0
+V121589,H01199,Mobile,179,1,37,Hyderabad,tablet,2026-01-02,10.7,4,0,0,,,0
+V121590,H01200,Mobile,179,2,37,Chennai,tablet,2026-08-18,12.7,18,0,1,,,0
+V121591,H01200,Mobile,179,1,19,Chennai,laptop,2026-01-25,12.7,1,0,0,,,0
+V121592,H01201,Mobile,179,1,16,Hyderabad,phone,2024-01-20,,1,1,0,,,0
+V121593,H01202,Premium,649,1,29,Kolkata,smart-tv,2023-06-30,24.3,23,1,1,,price,1
+V121594,H01202,Basic,249,3,22,Kolkata,smart-tv,2026-11-08,29.2,5,0,0,,,0
+V121595,H01202,Premium,649,2,35,Kolkata,tablet,2026-10-14,28.7,3,0,0,,exams,1
+V121596,H01202,Mobile,179,2,24,Kolkata,phone,2026-03-23,7.6,17,1,0,,,0
+V121597,H01203,Mobile,179,1,18,Singapore,phone,2026-05-28,10.6,17,0,1,,payment problems,1
+V121598,H01204,Mobile,179,1,30,Hyderabad,phone,2026-05-12,15.2,3,1,0,,,0
+V121599,H01205,Mobile,179,1,26,Mumbai,phone,2025-11-22,12.8,1,0,0,,,0
+V121600,H01206,Premium,649,1,28,Pune,smart-tv,2025-10-19,29.7,12,0,0,,,0
+V121601,H01206,Mobile,179,1,22,Pune,smart-tv,2026-05-06,0.0,10,0,0,,,0
+V121602,H01206,Mobile,179,1,40,Pune,smart-tv,2026-10-31,13.8,3,1,0,WELCOME50,,0
+V121603,H01207,Mobile,179,1,32,Kolkata,phone,2021-01-10,5.1,35,0,1,,nothing new to watch,1
+V121604,H01208,Mobile,179,1,26,Toronto,phone,2026-10-19,10.7,18,0,0,,,0
+V121605,H01209,Mobile,179,1,28,Nairobi,smart-tv,2025-01-25,10.4,1,0,0,,,0
+V121606,H01210,Mobile,179,1,26,Dubai,car-screen,2026-06-03,3.6,0,0,0,,,0
+V121607,H01211,Premium,649,4,29,Pune,smart-tv,2026-11-26,21.9,6,0,0,,,0
+V121608,H01212,Basic,249,2,22,Delhi,phone,2025-08-05,13.8,5,0,1,,,0
+V121609,H01213,Mobile,179,1,16,London,phone,2026-09-23,5.0,41,2,0,,moving to another app,1
+V121610,H01214,Premium,649,1,44,Kolkata,tablet,2025-11-28,25.8,2,0,0,,,0
+V121611,H01215,Mobile,179,1,58,Delhi,phone,2026-11-27,2.4,15,0,0,,,0
+V121612,H01216,Mobile,179,1,25,Mumbai,car-screen,2026-05-14,4.4,9,1,1,,,0
+V121613,H01217,Basic,249,2,20,Kolkata,phone,2026-05-29,18.6,5,0,0,,,0
+V121614,H01218,Premium,649,4,35,Pune,smart-tv,2026-08-27,14.4,4,0,0,,,0
+V121615,H01219,Mobile,179,1,28,London,phone,2024-07-20,9.1,6,0,0,,,0
+V121616,H01220,Mobile,179,1,49,Nairobi,smart-tv,2022-03-11,0.0,39,0,0,,,0
+V121617,H01221,Basic,249,2,47,Bengaluru,laptop,2026-05-11,11.5,7,0,0,,,0
+V121618,H01222,Basic,249,2,37,Lisbon,smart-tv,2026-02-25,16.7,2,2,0,,,0
+V121619,H01223,Premium,649,3,34,London,smart-tv,2026-02-08,12.4,17,1,0,,exams,1
+V121620,H01224,Basic,249,2,54,Hyderabad,smart-tv,2025-04-12,23.1,2,0,0,,,0
+V121621,H01225,Mobile,179,1,41,São Paulo,laptop,2026-07-12,20.8,13,0,0,,,0
+V121622,H01226,Mobile,179,1,30,London,phone,2024-07-30,0.0,90,0,0,,payment problems,1
+V121623,H01227,Basic,249,1,28,Bengaluru,tablet,2025-02-22,17.3,14,0,0,,,0
+V121624,H01228,Basic,249,1,40,Lisbon,laptop,2024-07-24,8.1,1,0,0,,,0
+V121625,H01229,Mobile,179,1,25,Hyderabad,phone,2025-06-24,4.0,49,0,0,,,0
+V121626,H01229,Premium,649,3,16,Hyderabad,phone,2022-02-21,18.0,2,0,1,,payment problems,1
+V121627,H01230,Premium,649,3,16,Mumbai,smart-tv,2025-03-24,24.0,12,1,0,,,0
+V121628,H01231,Mobile,179,1,45,Hyderabad,tablet,2026-09-05,13.7,5,1,0,,,0
+V121629,H01232,Mobile,179,1,22,Mumbai,tablet,2026-06-24,4.7,0,0,0,,,0
+V121630,H01232,Premium,649,4,16,Mumbai,tablet,2024-10-12,40.1,2,0,0,,,0
+V121631,H01232,Mobile,179,1,17,Mumbai,tablet,2025-06-14,4.6,16,0,0,,moving to another app,1
+V121632,H01233,Premium,649,2,25,Nairobi,phone,2024-03-16,28.1,0,0,1,,,0
+V121633,H01234,Mobile,179,1,42,Jaipur,phone,2026-07-26,12.9,10,0,0,,,0
+V121634,H01235,Mobile,179,1,22,Singapore,phone,2024-04-17,15.4,38,0,0,,,0
+V121635,H01236,Mobile,179,1,41,Pune,phone,2026-02-22,5.2,20,0,1,,,0
+V121636,H01237,Mobile,179,1,28,Kolkata,car-screen,2026-01-13,8.7,6,0,0,,,0
+V121637,H01238,Premium,649,2,20,Bengaluru,smart-tv,2024-09-07,47.0,6,0,0,,,0
+V121638,H01239,Premium Annual,6499,2,42,London,smart-tv,2026-07-07,18.9,8,1,0,,,0
+V121639,H01240,Mobile,179,1,30,Nairobi,phone,2024-06-19,12.6,10,0,0,,,0
+V121640,H01241,Basic,249,1,32,Pune,smart-tv,2026-08-28,11.3,29,0,0,,,0
+V121641,H01242,Premium,649,2,41,Hyderabad,tablet,2021-01-10,29.2,3,0,0,,,0
+V121642,H01243,Basic,249,2,34,Pune,smart-tv,2026-07-07,7.8,5,1,0,,,0
+V121643,H01244,Basic,249,2,40,Pune,phone,2026-05-22,20.6,4,0,0,,,0
+V121644,H01245,Premium,649,3,20,Chennai,smart-tv,2025-10-28,21.7,0,0,0,,,0
+V121645,H01246,Mobile,179,2,24,London,phone,2025-11-07,7.2,2,0,0,,,0
+V121646,H01247,Mobile,179,1,44,Pune,phone,2025-08-02,15.9,3,1,0,,,0
+V121647,H01248,Basic,249,2,16,Hyderabad,phone,2026-07-07,11.8,2,0,2,,,0
+V121648,H01249,Mobile,179,1,21,Toronto,smart-tv,2026-10-24,2.6,42,0,0,,,0
+V121649,H01250,Mobile,179,1,44,Hyderabad,phone,2026-05-14,16.0,4,0,0,,,0
+V121650,H01251,Premium,649,3,44,Toronto,phone,2026-10-18,22.9,6,0,1,,payment problems,1
+V121651,H01252,Mobile,179,2,41,Delhi,car-screen,2025-01-31,15.7,8,2,0,FRIEND100,,0
+V121652,H01253,Basic,249,2,24,Hyderabad,phone,2024-02-05,19.7,0,0,0,,,0
+V121653,H01254,Premium,649,3,26,Mumbai,phone,2024-09-03,19.8,5,1,0,,,0
+V121654,H01255,Mobile,179,1,30,Hyderabad,laptop,2026-01-24,0.0,33,0,0,,,0
+V121655,H01255,Basic,249,2,42,Hyderabad,smart-tv,2026-11-11,11.0,11,0,0,,,0
+V121656,H01256,Mobile,179,1,16,Hyderabad,car-screen,2025-01-04,3.0,5,0,0,,,0
+V121657,H01257,Premium,649,2,28,Jaipur,car-screen,2026-05-18,10.9,8,1,0,,,0
+V121658,H01258,Mobile,179,1,30,Delhi,phone,2026-09-23,5.4,0,0,0,,,0
+V121659,H01259,Premium,649,3,44,Bengaluru,smart-tv,2024-11-19,29.1,1,0,0,,,0
+V121660,H01260,Mobile,179,2,16,London,phone,2025-11-05,0.0,0,0,0,,,0
+V121661,H01261,Basic,249,1,35,Jaipur,phone,2026-07-14,36.5,0,1,0,,,0
+V121662,H01262,Mobile,179,1,38,Delhi,phone,2026-11-16,24.4,0,0,0,,,0
+V121663,H01263,Premium,649,3,40,Mumbai,smart-tv,2026-11-29,28.4,1,3,0,,moving to another app,1
+V121664,H01264,Premium,649,3,19,Jaipur,phone,2021-12-12,21.3,0,0,0,,price,1
+V121665,H01265,Mobile,179,1,23,Hyderabad,smart-tv,2026-10-04,13.4,9,1,0,,,0
+V121666,H01265,Mobile,179,1,50,Hyderabad,phone,2023-12-18,,2,0,0,,,0
+V121667,H01266,Basic,249,2,33,Bengaluru,smart-tv,2025-05-21,16.2,3,0,0,,,0
+V121668,H01266,Basic,249,1,28,Bengaluru,smart-tv,2026-07-01,20.5,12,0,1,,,0
+V121669,H01266,Basic,249,2,35,Bengaluru,smart-tv,2025-10-02,10.8,3,0,0,,,0
+V121670,H01267,Premium,649,4,55,Kolkata,laptop,2025-11-18,30.0,3,1,0,FRIEND100,,0
+V121671,H01268,Basic,249,1,20,London,phone,2026-03-31,18.8,1,1,0,,,0
+V121672,H01269,Mobile,179,1,23,Bengaluru,laptop,2023-04-02,3.5,2,0,0,,,0
+V121673,H01270,Premium,649,2,19,Hyderabad,smart-tv,2026-06-20,27.3,8,2,0,,,0
+V121674,H01271,Premium,649,1,19,London,phone,2023-03-10,20.6,1,0,0,,,0
+V121675,H01272,Mobile,179,1,17,Pune,phone,2026-03-16,9.5,3,1,1,,,0
+V121676,H01273,Mobile,179,2,22,Delhi,laptop,2026-11-30,20.8,17,0,0,DIWALI25,,0
+V121677,H01274,Basic,249,2,47,Nairobi,phone,2026-10-09,20.6,2,0,0,,,0
+V121678,H01275,Premium,649,2,,Bengaluru,smart-tv,2026-11-10,25.3,3,0,0,,too many apps,1
+V121679,H01276,Premium,649,4,25,São Paulo,smart-tv,2026-02-28,35.5,20,0,0,,,0
+V121680,H01277,Mobile,179,1,32,Nairobi,smart-tv,2023-06-04,3.5,2,2,1,,,0
+V121681,H01278,Premium,649,2,34,São Paulo,smart-tv,2026-10-04,6.9,9,0,0,,nothing new to watch,1
+V121682,H01279,Premium,649,3,33,Dubai,smart-tv,2025-12-16,14.7,14,2,0,,,0
+V121683,H01280,Basic,249,1,29,Chennai,tablet,2024-10-02,11.6,33,1,0,,,0
+V121684,H01281,Basic,249,1,26,Pune,phone,2026-11-24,29.6,0,0,0,FRIEND100,,0
+V121685,H01282,Mobile,179,1,52,São Paulo,phone,2023-03-17,11.3,0,0,0,,,0
+V121686,H01283,Mobile,179,1,32,Bengaluru,smart-tv,2024-09-08,10.1,14,0,1,,,0
+V121687,H01284,Mobile,179,2,32,Singapore,phone,2026-04-29,9.6,11,0,0,,,0
+V121688,H01284,Basic,249,3,31,Singapore,phone,2023-09-27,5.8,5,0,0,,,0
+V121689,H01285,Basic,249,2,38,Chennai,phone,2025-12-26,31.7,19,0,0,,,0
+V121690,H01285,Basic,249,2,44,Chennai,phone,2026-11-29,17.5,0,0,0,,,0
+V121691,H01285,Basic,249,3,16,Chennai,phone,2026-10-19,20.4,14,1,0,,,0
+V121692,H01286,Basic,249,1,47,Nairobi,smart-tv,2025-12-23,10.5,1,1,0,,,0
+V121693,H01287,Mobile,179,1,32,Mumbai,phone,2026-07-09,17.4,23,0,1,,,0
+V121694,H01288,Basic,249,1,37,Bengaluru,smart-tv,2026-04-26,14.6,7,0,0,,,0
+V121695,H01288,Mobile,179,1,37,Bengaluru,smart-tv,2025-05-08,4.2,2,1,0,,,0
+V121696,H01288,Mobile,179,1,16,Bengaluru,smart-tv,2022-07-03,10.0,2,0,0,,,0
+V121697,H01289,Basic,249,2,,Lisbon,phone,2022-03-08,12.7,7,1,0,,,0
+V121698,H01290,Mobile,179,2,29,Bengaluru,laptop,2026-06-17,1.7,4,0,0,,,0
+V121699,H01291,Basic,249,2,34,Delhi,phone,2025-03-06,12.4,9,0,0,,,0
+V121700,H01292,Premium,649,2,23,Pune,smart-tv,2025-02-21,16.1,13,0,0,,moving to another app,1
+V121701,H01293,Premium,649,2,31,Mumbai,smart-tv,2026-08-02,18.6,9,0,0,,,0
+V121702,H01294,Basic,249,2,37,Nairobi,smart-tv,2025-11-16,0.7,4,0,0,,,0
+V121703,H01295,Mobile,179,1,26,Singapore,phone,2025-11-10,20.4,2,1,0,,,0
+V121704,H01296,Basic,249,1,40,London,laptop,2025-02-13,21.4,0,0,0,,,0
+V121705,H01297,Mobile,179,2,24,Mumbai,phone,2024-10-02,8.2,1,0,0,,,0
+V121706,H01298,Premium,649,4,24,Mumbai,smart-tv,2026-10-25,36.5,1,0,0,,,0
+V121707,H01299,Premium,649,3,19,Nairobi,phone,2026-08-27,41.4,1,0,0,,,0
+V121708,H01300,Basic,249,2,38,Hyderabad,phone,2023-09-07,7.4,1,0,1,,,0
+V121709,H01301,Mobile,179,1,31,Mumbai,phone,2026-10-31,8.5,0,0,0,,,0
+V121710,H01302,Basic,249,2,29,Kolkata,phone,2026-08-17,12.8,4,0,0,,,0
+V121711,H01303,Premium Annual,6499,2,44,London,smart-tv,2026-07-31,29.9,3,0,0,,,0
+V121712,H01304,Mobile,179,1,29,Toronto,laptop,2026-09-07,14.0,1,0,0,,,0
+V121713,H01305,Mobile,179,1,16,Nairobi,phone,2026-02-28,3.0,21,2,1,,,0
+V121714,H01306,Basic,249,1,0,Pune,smart-tv,2026-07-18,9.7,10,1,0,,,0
+V121715,H01307,Mobile,179,1,43,Hyderabad,phone,2025-11-27,6.8,1,0,0,,,0
+V121716,H01308,Mobile,179,1,29,Singapore,phone,2026-11-06,12.2,4,0,0,,,0
+V121717,H01309,Premium,649,3,26,Mumbai,smart-tv,2025-11-18,31.1,18,0,0,,,0
+V121718,H01310,Mobile,179,1,,Mumbai,phone,2024-11-20,6.4,51,0,0,,moving to another app,1
+V121719,H01311,Mobile,179,1,16,Toronto,smart-tv,2026-04-30,12.6,0,0,1,,,0
+V121720,H01312,Mobile,179,1,27,Mumbai,smart-tv,2026-03-15,6.5,5,1,1,,,0
+V121721,H01313,Mobile,179,1,26,Bengaluru,smart-tv,2025-09-07,8.0,6,0,0,,,0
+V121722,H01314,Mobile,179,1,22,Singapore,laptop,2026-08-09,7.8,5,0,0,,,0
+V121723,H01315,Mobile,179,1,49,Hyderabad,smart-tv,2026-08-12,15.9,14,1,0,,,0
+V121724,H01315,Mobile,179,1,24,Hyderabad,smart-tv,2026-04-28,12.2,4,0,0,,,0
+V121725,H01316,Mobile,179,1,33,Kolkata,laptop,2026-08-21,10.7,6,0,0,DIWALI25,,0
+V121726,H01317,Mobile,179,1,29,Lisbon,smart-tv,2024-05-30,0.0,6,1,0,,,0
+V121727,H01318,Basic,249,1,16,Bengaluru,laptop,2026-08-13,12.0,15,1,1,,,0
+V121728,H01319,Basic,249,1,39,London,phone,2026-04-24,25.7,10,1,0,,,0
+V121729,H01320,Mobile,179,1,24,Chennai,phone,2025-05-31,7.9,3,0,0,,,0
+V121730,H01320,Basic,249,1,50,Chennai,phone,2025-06-19,16.8,6,0,0,,,0
+V121731,H01321,Basic,249,1,42,Mumbai,tablet,2025-05-18,27.3,3,1,0,,,0
+V121732,H01322,Basic,249,2,24,Hyderabad,phone,2022-04-17,15.4,6,1,0,,,0
+V121733,H01323,Basic,249,3,0,Pune,phone,2026-10-25,24.6,19,0,0,,,0
+V121734,H01324,Mobile,179,1,29,Lisbon,phone,2026-09-12,13.2,5,1,0,,,0
+V121735,H01325,Basic,249,2,45,Delhi,phone,2023-12-27,17.0,1,1,0,,,0
+V121736,H01326,Premium,649,1,17,Pune,smart-tv,2026-09-01,30.9,0,0,0,DIWALI25,,0
+V121737,H01327,Mobile,179,2,37,Lisbon,phone,2026-09-22,4.7,4,0,0,,,0
+V121738,H01328,Premium,649,2,39,London,phone,2026-03-29,33.6,1,0,1,,,0
+V121739,H01328,Mobile,179,1,,London,phone,2026-04-03,15.2,0,0,1,,,0
+V121740,H01328,Mobile,179,1,30,London,phone,2025-11-07,17.6,0,0,0,,,0
+V121741,H01329,Premium,649,4,25,Jaipur,phone,2025-07-16,15.0,6,0,0,,price,1
+V121742,H01330,Mobile,179,1,31,Chennai,phone,2026-03-24,10.2,1,2,0,,,0
+V121743,H01331,Mobile,179,1,24,London,phone,2023-11-18,13.1,28,2,1,,,0
+V121744,H01332,Mobile,179,1,16,Mumbai,phone,2025-08-16,17.4,2,0,0,,,0
+V121745,H01333,Basic,249,1,32,London,tablet,2024-03-21,9.3,0,0,0,,,0
+V121746,H01334,Mobile,179,1,22,Pune,phone,2025-06-18,,14,0,0,,,0
+V121747,H01335,Premium,649,4,24,Dubai,tablet,2026-07-10,26.4,1,0,0,,,0
+V121748,H01336,Mobile,179,1,35,Mumbai,car-screen,2025-05-20,7.8,1,1,0,,,0
+V121749,H01336,Mobile,179,1,16,Mumbai,car-screen,2026-11-15,7.7,16,0,0,STUDENT30,,0
+V121750,H01337,Mobile,179,1,43,Chennai,phone,2025-02-26,0.9,24,0,1,,,0
+V121751,H01338,Mobile,179,1,16,Kolkata,phone,2026-02-02,14.7,0,1,0,,,0
+V121752,H01339,Mobile,179,1,21,Kolkata,smart-tv,2025-09-25,0.0,23,0,1,,,0
+V121753,H01340,Basic,249,1,26,Mumbai,phone,2025-12-29,26.2,4,0,0,,,0
+V121754,H01341,Mobile,179,1,,Mumbai,phone,2026-04-25,6.9,1,0,0,,,0
+V121755,H01342,Basic,249,1,23,Mumbai,phone,2026-11-28,9.1,7,0,0,,,0
+V121756,H01342,Premium,649,4,42,Mumbai,phone,2026-08-11,24.3,22,1,0,,price,1
+V121757,H01343,Mobile,179,2,25,Kolkata,smart-tv,2026-09-25,14.4,1,1,0,,,0
+V121758,H01344,Mobile,179,1,43,Pune,phone,2026-04-18,16.7,1,3,0,,,0
+V121759,H01345,Basic,249,1,45,Delhi,phone,2021-01-10,15.7,5,0,0,,,0
+V121760,H01346,Premium,649,2,26,Nairobi,laptop,2026-03-22,29.3,10,0,0,WELCOME50,,0
+V121761,H01347,Mobile,179,2,16,Kolkata,tablet,2026-10-07,5.7,34,0,0,,,0
+V121762,H01348,Basic,249,1,44,Chennai,phone,2026-10-24,20.8,2,1,0,,,0
+V121763,H01349,Mobile,179,2,22,Mumbai,smart-tv,2026-01-26,0.7,20,1,0,FRIEND100,,0
+V121764,H01350,Premium,649,2,32,Mumbai,smart-tv,2025-07-28,22.8,2,0,0,,,0
+V121765,H01351,Basic,249,3,43,Delhi,phone,2025-03-08,12.6,8,0,0,,,0
+V121766,H01352,Mobile,179,1,22,Mumbai,phone,2025-01-21,10.1,3,0,0,,,0
+V121767,H01352,Premium,649,3,36,Mumbai,phone,2026-10-10,21.4,3,0,0,,,0
+V121768,H01352,Mobile,179,1,32,Mumbai,phone,2023-12-22,1.2,34,0,0,,,0
+V121769,H01353,Premium,649,3,16,Pune,smart-tv,2026-08-27,31.1,0,2,0,,,0
+V121770,H01354,Premium,649,3,22,Dubai,car-screen,2024-12-23,22.3,17,1,0,,,0
+V121771,H01355,Premium,649,1,37,Jaipur,tablet,2026-01-24,30.8,11,0,0,,,0
+V121772,H01356,Mobile,179,1,54,Chennai,phone,2025-07-06,6.7,31,1,0,,,0
+V121773,H01356,Basic,249,2,30,Chennai,phone,2026-09-01,24.3,0,0,0,,,0
+V121774,H01356,Basic,249,3,30,Chennai,phone,2026-10-26,20.6,12,0,0,,,0
+V121775,H01357,Premium,649,4,25,Mumbai,phone,2024-02-06,26.5,32,1,0,,too many apps,1
+V121776,H01358,Basic,249,2,38,Bengaluru,phone,2025-09-21,9.3,8,0,0,,,0
+V121777,H01359,Basic,249,1,25,Delhi,phone,2026-02-27,21.3,1,0,0,,,0
+V121778,H01359,Basic,249,2,16,Delhi,laptop,2026-02-25,21.1,18,1,0,,,0
+V121779,H01360,Mobile,179,2,37,Hyderabad,phone,2022-07-19,6.9,33,0,0,,,0
+V121780,H01361,Premium,649,4,16,Mumbai,smart-tv,2026-11-20,31.0,5,0,0,,,0
+V121781,H01362,Basic,249,2,38,Chennai,laptop,2026-02-07,38.9,3,0,0,,,0
+V121782,H01363,Mobile,179,1,32,Kolkata,car-screen,2026-06-03,3.3,10,0,0,,,0
+V121783,H01364,Mobile,179,1,27,Kolkata,laptop,2026-03-07,15.8,3,3,0,WELCOME50,,0
+V121784,H01365,Mobile,179,1,20,Kolkata,phone,2026-05-27,4.7,0,1,0,,,0
+V121785,H01366,Mobile,179,1,46,Mumbai,tablet,2024-08-12,7.0,9,0,0,,,0
+V121786,H01367,Basic,249,2,35,Nairobi,tablet,2026-11-05,23.0,3,1,1,,,0
+V121787,H01367,Mobile,179,1,25,Nairobi,tablet,2024-05-30,0.0,38,0,0,,,0
+V121788,H01367,Premium,649,2,31,Nairobi,tablet,2026-03-02,20.8,13,0,0,,price,1
+V121789,H01368,Mobile,179,1,42,Jaipur,laptop,2026-11-28,14.6,28,1,0,,,0
+V121790,H01369,Basic,249,1,,Mumbai,smart-tv,2025-11-01,22.3,3,0,0,,,0
+V121791,H01370,Mobile,179,1,34,Bengaluru,phone,2026-09-17,6.8,15,1,0,,,0
+V121792,H01370,Mobile,179,2,16,Bengaluru,phone,2025-08-22,4.5,9,1,0,,,0
+V121793,H01371,Mobile,179,1,41,Kolkata,smart-tv,2023-09-01,3.0,42,1,0,,,0
+V121794,H01372,Mobile,179,1,39,Lisbon,smart-tv,2026-01-23,0.0,17,1,0,,,0
+V121795,H01373,Basic,249,2,18,Chennai,phone,2026-03-27,11.8,1,0,0,,,0
+V121796,H01374,Basic,249,1,20,Delhi,phone,2025-05-04,9.7,3,0,0,,,0
+V121797,H01375,Premium,649,4,16,Pune,smart-tv,2025-10-28,22.7,9,2,1,,,0
+V121798,H01376,Basic,249,1,25,Hyderabad,phone,2025-10-13,,8,2,0,,,0
+V121799,H01377,Premium,649,2,36,Nairobi,tablet,2026-07-29,30.9,10,1,1,,payment problems,1
+V121800,H01378,Basic,249,2,26,Bengaluru,tablet,2026-08-04,8.5,16,0,0,,,0
+V121801,H01379,Mobile,179,1,23,Mumbai,smart-tv,2026-03-29,13.0,0,0,1,,,0
+V121802,H01380,Mobile,179,1,,Delhi,phone,2025-12-27,6.9,3,0,0,,,0
+V121803,H01381,Mobile,179,1,18,Hyderabad,smart-tv,2025-02-13,24.4,0,0,0,,,0
+V121804,H01382,Basic,249,1,29,Pune,laptop,2025-09-30,18.4,1,1,1,,,0
+V121805,H01382,Basic,249,1,23,Pune,laptop,2026-05-16,19.0,1,0,0,WELCOME50,,0
+V121806,H01383,Premium,649,1,31,Pune,phone,2026-07-14,17.2,5,0,0,,,0
+V121807,H01384,Premium,649,2,30,Mumbai,smart-tv,2026-10-22,22.4,8,0,0,,,0
+V121808,H01385,Mobile,179,1,39,Kolkata,phone,2026-08-28,6.1,15,1,0,,,0
+V121809,H01386,Basic,249,3,21,Toronto,smart-tv,2025-06-18,17.1,4,1,0,,,0
+V121810,H01387,Premium,649,3,16,Jaipur,smart-tv,2026-02-09,19.1,9,1,0,,,0
+V121811,H01387,Basic,249,1,19,Jaipur,phone,2025-07-01,11.9,7,1,0,,,0
+V121812,H01387,Premium,649,2,16,Jaipur,smart-tv,2026-09-08,21.3,6,1,0,,,0
+V121813,H01387,Basic,249,3,51,Jaipur,phone,2025-10-16,19.1,13,0,0,,,0
+V121814,H01388,Basic,249,2,41,Bengaluru,tablet,2026-11-13,18.9,3,0,0,,,0
+V121815,H01389,Mobile,179,2,16,Bengaluru,phone,2021-01-10,8.8,2,0,1,,,0
+V121816,H01390,Premium,649,2,37,Mumbai,laptop,2024-04-17,29.1,10,0,0,,,0
+V121817,H01391,Mobile,179,1,16,Delhi,tablet,2025-03-10,1.1,3,1,0,FRIEND100,,0
+V121818,H01392,Basic,249,3,17,Mumbai,phone,2026-11-13,15.4,0,0,0,,,0
+V121819,H01393,Premium,649,4,21,Bengaluru,phone,2026-11-17,35.8,14,1,0,,,0
+V121820,H01394,Premium,649,1,53,Dubai,smart-tv,2025-11-03,,1,0,1,,,0
+V121821,H01395,Mobile,179,1,25,Dubai,tablet,2023-05-05,14.6,15,0,0,,,0
+V121822,H01396,Mobile,179,1,21,Delhi,car-screen,2024-03-02,15.4,14,1,0,,,0
+V121823,H01397,Mobile,179,1,32,Chennai,phone,2026-06-20,20.5,1,0,1,,,0
+V121824,H01398,Mobile,179,1,33,Dubai,phone,2025-12-17,13.7,13,0,0,,,0
+V121825,H01398,Premium,649,2,,Dubai,phone,2021-01-10,25.2,0,2,0,,,0
+V121826,H01398,Premium,649,3,47,Dubai,phone,2023-01-02,28.1,0,0,0,,,0
+V121827,H01399,Basic,249,2,33,Hyderabad,phone,2024-01-03,31.4,2,0,0,,,0
+V121828,H01400,Mobile,179,1,21,Hyderabad,smart-tv,2025-05-20,5.7,7,0,0,,,0
+V121829,H01401,Premium,649,3,37,Bengaluru,smart-tv,2025-07-11,22.3,0,0,0,,,0
+V121830,H01401,Basic,249,3,36,Bengaluru,smart-tv,2023-04-09,7.8,13,0,0,,,0
+V121831,H01401,Premium,649,1,27,Bengaluru,smart-tv,2026-02-28,17.5,4,0,0,,,0
+V121832,H01402,Basic,249,2,36,Bengaluru,smart-tv,2025-09-06,7.9,1,0,0,,,0
+V121833,H01402,Mobile,179,1,38,Bengaluru,tablet,2023-09-28,7.8,2,0,0,,,0
+V121834,H01403,Premium,649,1,16,Delhi,tablet,2024-09-01,32.6,13,0,0,,,0
+V121835,H01403,Mobile,179,1,42,Delhi,phone,2025-05-05,2.3,13,0,0,,,0
+V121836,H01404,Basic,249,1,18,Nairobi,tablet,2025-11-26,0.0,23,0,1,,payment problems,1
+V121837,H01405,Basic,249,2,36,Lisbon,phone,2025-05-21,17.1,0,1,0,,,0
+V121838,H01406,Mobile,179,1,26,Chennai,phone,2025-12-11,4.1,4,0,0,,,0
+V121839,H01407,Mobile,179,1,18,Singapore,car-screen,2026-02-12,3.3,1,0,0,,,0
+V121840,H01407,Mobile,179,2,49,Singapore,phone,2024-01-28,,10,0,0,,,0
+V121841,H01407,Basic,249,2,50,Singapore,car-screen,2026-09-22,18.8,0,1,0,,,0
+V121842,H01408,Premium,649,1,40,Dubai,laptop,2025-07-21,,16,1,1,,,0
+V121843,H01409,Basic,249,1,40,London,phone,2026-11-20,12.2,2,0,1,,,0
+V121844,H01410,Mobile,179,1,22,Lisbon,phone,2023-10-22,6.9,0,0,0,,,0
+V121845,H01411,Mobile,179,1,35,Nairobi,phone,2026-06-21,9.5,2,0,1,,,0
+V121846,H01412,Mobile,179,1,39,Kolkata,laptop,2026-09-06,3.3,1,2,0,,,0
+V121847,H01413,Mobile,179,1,35,Mumbai,phone,2026-04-12,,32,0,0,,,0
+V121848,H01414,Mobile,179,1,34,London,laptop,2026-10-15,11.4,14,0,0,,,0
+V121849,H01414,Basic,249,2,,London,laptop,2025-12-08,26.5,12,0,0,,,0
+V121850,H01415,Mobile,179,1,42,Bengaluru,phone,2021-05-23,4.7,8,1,0,,moving to another app,1
+V121851,H01416,Mobile,179,1,21,Chennai,phone,2026-08-27,20.4,30,0,0,,,0
+V121852,H01417,Mobile,179,1,50,Pune,phone,2026-04-09,4.8,3,0,0,,,0
+V121853,H01418,Premium,649,3,28,Bengaluru,laptop,2024-02-11,28.3,4,0,0,,,0
+V121854,H01418,Mobile,179,1,23,Bengaluru,laptop,2026-04-12,12.7,0,0,1,,,0
+V121855,H01418,Premium,649,1,30,Bengaluru,laptop,2025-10-08,23.7,0,0,1,,,0
+V121856,H01419,Mobile,179,1,38,London,phone,2024-01-03,,5,0,0,,,0
+V121857,H01420,Basic,249,3,24,Hyderabad,phone,2025-11-14,18.0,5,0,0,,,0
+V121858,H01421,Mobile,179,2,42,Mumbai,laptop,2026-03-22,15.9,12,0,0,,,0
+V121859,H01422,Mobile,179,1,43,Bengaluru,phone,2024-08-21,7.3,5,0,0,,,0
+V121860,H01423,Mobile,179,1,41,Kolkata,phone,2026-11-26,6.6,0,1,0,,,0
+V121861,H01424,Mobile,179,2,30,Delhi,smart-tv,2026-06-25,4.9,5,0,0,,,0
+V121862,H01424,Premium,649,4,53,Delhi,smart-tv,2024-06-07,34.5,23,0,1,,,0
+V121863,H01425,Mobile,179,1,16,Hyderabad,phone,2026-03-27,0.4,3,0,0,,,0
+V121864,H01426,Mobile,179,1,34,Singapore,phone,2026-04-27,13.1,6,1,1,,,0
+V121865,H01427,Basic,249,1,42,Lisbon,phone,2026-10-16,26.5,0,0,0,,,0
+V121866,H01428,Basic,249,1,53,London,phone,2026-06-10,12.5,37,0,0,,,0
+V121867,H01429,Mobile,179,1,32,Hyderabad,phone,2025-06-01,,24,0,0,,,0
+V121868,H01430,Premium Annual,6499,2,40,Mumbai,laptop,2022-11-22,,3,0,0,,,0
+V121869,H01431,Basic,249,2,40,Delhi,phone,2026-05-02,11.4,20,0,0,,,0
+V121870,H01432,Basic,249,2,45,Chennai,smart-tv,2026-05-03,22.5,2,0,0,FRIEND100,,0
+V121871,H01432,Premium,649,2,,Chennai,smart-tv,2026-03-10,21.0,2,0,1,,,0
+V121872,H01433,Basic,249,2,38,Hyderabad,phone,2025-05-09,3.4,4,1,0,,,0
+V121873,H01434,Mobile,179,1,31,Nairobi,tablet,2021-01-10,22.1,2,0,1,,,0
+V121874,H01434,Premium,649,2,53,Nairobi,tablet,2025-02-26,23.3,0,0,0,,,0
+V121875,H01435,Basic,249,2,16,London,phone,2025-09-07,11.7,4,1,1,,,0
+V121876,H01436,Mobile,179,1,25,Lisbon,phone,2026-09-28,0.0,53,1,0,,too many apps,1
+V121877,H01437,Basic,249,3,23,Pune,phone,2025-03-17,23.9,1,0,0,,,0
+V121878,H01437,Premium,649,2,21,Pune,phone,2026-01-18,18.1,1,0,0,,,0
+V121879,H01438,Premium,649,3,46,Chennai,smart-tv,2025-06-20,25.5,3,1,0,,,0
+V121880,H01439,Mobile,179,1,38,Delhi,smart-tv,2026-05-18,8.0,18,0,0,,,0
+V121881,H01440,Premium,649,4,32,Singapore,laptop,2026-11-02,32.9,3,0,1,,,0
+V121882,H01441,Mobile,179,1,35,Mumbai,phone,2025-06-05,5.0,10,1,0,,,0
+V121883,H01442,Mobile,179,1,41,Hyderabad,car-screen,2024-09-16,12.5,1,0,0,,,0
+V121884,H01442,Basic,249,1,52,Hyderabad,car-screen,2026-11-01,11.6,6,0,0,,,0
+V121885,H01443,Mobile,179,2,39,Mumbai,tablet,2025-11-30,0.9,2,1,0,,,0
+V121886,H01444,Mobile,179,1,21,São Paulo,phone,2025-09-23,,18,1,0,,,0
+V121887,H01445,Mobile,179,1,22,Delhi,laptop,2026-05-18,,3,0,0,,,0
+V121888,H01446,Basic,249,3,43,Hyderabad,phone,2026-04-10,15.3,0,0,0,,,0
+V121889,H01447,Mobile,179,1,46,Delhi,smart-tv,2023-08-10,21.1,0,0,0,,,0
+V121890,H01448,Basic,249,2,32,London,smart-tv,2026-05-20,18.8,6,0,0,,,0
+V121891,H01449,Basic,249,1,32,Chennai,phone,2025-09-26,19.7,0,0,0,,,0
+V121892,H01450,Mobile,179,1,19,Chennai,phone,2025-10-23,0.0,21,0,0,,,0
+V121893,H01450,Mobile,179,2,16,Chennai,phone,2026-04-28,8.0,24,1,0,,,0
+V121894,H01451,Mobile,179,1,32,Singapore,phone,2024-12-03,9.2,13,0,0,FRIEND100,,0
+V121895,H01452,Mobile,179,2,34,Chennai,phone,2025-12-01,0.9,3,1,0,,,0
+V121896,H01453,Basic,249,1,31,Delhi,phone,2025-02-24,30.9,21,0,1,,,0
+V121897,H01454,Premium,649,3,28,Mumbai,smart-tv,2025-08-02,,9,0,0,,payment problems,1
+V121898,H01455,Mobile,179,1,36,Lisbon,phone,2026-01-20,11.2,11,0,0,,,0
+V121899,H01456,Premium Annual,6499,1,21,Mumbai,smart-tv,2025-04-04,30.0,5,0,0,,,0
+V121900,H01457,Basic,249,2,27,Chennai,phone,2024-12-19,22.9,2,0,0,,,0
+V121901,H01458,Premium,649,1,18,Delhi,smart-tv,2025-03-03,20.4,22,0,0,,payment problems,1
+V121902,H01459,Mobile,179,1,18,Singapore,phone,2024-04-09,7.2,5,0,0,,,0
+V121903,H01459,Basic,249,1,38,Singapore,phone,2026-07-31,23.7,2,1,0,,,0
+V121904,H01459,Basic,249,1,16,Singapore,phone,2025-10-28,13.0,0,1,1,,,0
+V121905,H01460,Basic,249,2,18,Mumbai,phone,2025-12-10,12.2,5,0,0,,,0
+V121906,H01460,Mobile,179,1,36,Mumbai,phone,2026-09-18,10.3,1,1,0,,,0
+V121907,H01461,Mobile,179,1,20,Singapore,tablet,2022-12-25,12.0,16,1,1,,payment problems,1
+V121908,H01462,Basic,249,2,27,Bengaluru,phone,2026-06-27,11.9,3,1,0,,,0
+V121909,H01463,Mobile,179,1,31,Nairobi,phone,2026-06-15,7.7,9,0,1,,,0
+V121910,H01464,Mobile,179,1,21,Hyderabad,phone,2026-09-22,1.5,23,1,0,,,0
+V121911,H01465,Mobile,179,1,19,Delhi,phone,2026-08-11,8.9,21,1,1,,,0
+V121912,H01466,Premium,649,1,42,Mumbai,laptop,2023-02-14,28.9,9,0,0,,,0
+V121913,H01467,Mobile,179,1,30,London,tablet,2026-03-23,18.3,2,0,0,,,0
+V121914,H01468,Basic,249,3,35,Jaipur,tablet,2026-08-09,3.7,5,1,1,,,0
+V121915,H01469,Basic,249,3,24,Hyderabad,phone,2026-09-13,14.7,4,0,0,,nothing new to watch,1
+V121916,H01470,Premium,649,1,57,Mumbai,smart-tv,2026-09-12,35.3,5,0,0,,,0
+V121917,H01471,Basic,249,1,32,Hyderabad,laptop,2026-01-17,13.7,11,0,0,,,0
+V121918,H01472,Basic,249,3,,Pune,phone,2025-11-06,13.6,0,0,0,,,0
+V121919,H01473,Mobile,179,1,38,Dubai,phone,2025-09-16,1.7,4,0,1,,,0
+V121920,H01474,Basic,249,2,26,Bengaluru,phone,2026-02-05,10.4,23,0,0,,,0
+V121921,H01475,Premium,649,2,29,Jaipur,smart-tv,2026-06-09,30.4,1,0,0,,,0
+V121922,H01476,Premium Annual,6499,2,43,Chennai,laptop,2024-06-20,32.4,4,0,0,,,0
+V121923,H01477,Basic,249,1,17,Bengaluru,phone,2026-01-15,11.2,18,1,0,,,0
+V121924,H01478,Basic,249,1,16,Dubai,tablet,2024-09-29,28.5,6,1,1,,,0
+V121925,H01479,Basic,249,1,16,Dubai,laptop,2026-10-25,14.9,9,0,0,,,0
+V121926,H01480,Mobile,179,1,16,Bengaluru,laptop,2025-08-08,3.5,18,0,0,,,0
+V121927,H01481,Mobile,179,1,27,Pune,smart-tv,2025-10-14,10.0,15,1,0,,,0
+V121928,H01481,Mobile,179,1,34,Pune,smart-tv,2024-12-06,4.1,1,0,0,,,0
+V121929,H01482,Premium,649,3,24,Mumbai,smart-tv,2022-12-17,36.5,4,0,0,,,0
+V121930,H01483,Premium,649,4,34,Mumbai,smart-tv,2026-05-25,16.3,7,1,0,,,0
+V121931,H01484,Basic,249,1,24,Kolkata,phone,2026-07-14,26.3,6,0,1,,,0
+V121932,H01484,Mobile,179,1,25,Kolkata,phone,2026-08-03,10.9,8,0,1,,,0
+V121933,H01485,Mobile,179,2,35,Toronto,phone,2025-11-01,0.0,33,0,0,,,0
+V121934,H01486,Mobile,179,1,27,Mumbai,phone,2026-05-28,0.0,17,1,0,,,0
+V121935,H01487,Premium,649,1,27,Delhi,laptop,2026-07-27,34.9,0,1,1,,,0
+V121936,H01488,Mobile,179,1,30,Jaipur,car-screen,2026-11-09,20.3,7,0,1,,,0
+V121937,H01489,Mobile,179,1,39,Bengaluru,phone,2023-12-30,16.3,9,0,0,,,0
+V121938,H01490,Premium,649,4,37,Nairobi,smart-tv,2026-03-02,30.2,15,0,1,,nothing new to watch,1
+V121939,H01491,Mobile,179,1,26,London,laptop,2025-11-03,6.7,9,0,0,,,0
+V121940,H01492,Mobile,179,2,31,Mumbai,car-screen,2026-11-29,4.8,4,0,0,,,0
+V121941,H01492,Basic,249,2,22,Mumbai,car-screen,2024-04-07,11.7,9,0,0,,,0
+V121942,H01493,Basic,249,1,30,Bengaluru,phone,2026-10-21,21.0,3,0,0,,,0
+V121943,H01494,Mobile,179,1,19,Kolkata,laptop,2026-05-12,,1,0,0,,,0
+V121944,H01495,Mobile,179,1,,Bengaluru,laptop,2024-06-03,12.0,20,1,1,,,0
+V121945,H01496,Basic,249,2,20,Toronto,phone,2026-06-09,11.6,5,0,0,,,0
+V121946,H01497,Premium,649,3,40,Jaipur,smart-tv,2026-08-16,18.8,7,1,0,,,0
+V121947,H01498,Mobile,179,1,23,Mumbai,phone,2026-08-14,21.8,1,0,0,,,0
+V121948,H01499,Basic,249,2,39,São Paulo,laptop,2025-04-24,22.0,18,1,0,,,0
+V121949,H01500,Basic,249,1,16,Bengaluru,car-screen,2025-06-19,10.1,9,0,0,,,0
+V121950,H01501,Mobile,179,1,28,Singapore,laptop,2026-05-13,3.2,20,1,0,,,0
+V121951,H01502,Basic,249,1,23,Pune,phone,2025-08-06,23.8,7,0,1,,,0
+V121952,H01503,Premium,649,1,22,Kolkata,smart-tv,2025-04-01,,7,0,0,,,0
+V121953,H01504,Basic,249,1,41,Chennai,phone,2026-11-28,6.0,16,1,1,,nothing new to watch,1
+V121954,H01505,Mobile,179,1,36,Hyderabad,tablet,2026-02-09,11.0,3,1,0,,,0
+V121955,H01505,Premium,649,3,39,Hyderabad,tablet,2025-07-23,40.8,2,1,1,,,0
+V121956,H01506,Mobile,179,1,23,Nairobi,phone,2026-06-13,4.0,26,1,0,,,0
+V121957,H01507,Premium,649,2,29,Bengaluru,smart-tv,2024-07-20,23.3,10,0,1,,,0
+V121958,H01508,Premium,649,1,29,Delhi,smart-tv,2024-01-25,27.5,1,2,0,,,0
+V121959,H01509,Mobile,179,1,43,Pune,laptop,2025-06-03,7.3,4,0,0,,,0
+V121960,H01509,Basic,249,3,29,Pune,laptop,2025-10-01,11.0,14,0,1,WELCOME50,,0
+V121961,H01510,Mobile,179,1,,Nairobi,tablet,2026-01-17,0.0,90,0,0,,payment problems,1
+V121962,H01511,Premium Annual,6499,1,27,Nairobi,phone,2026-05-27,31.4,28,1,0,,,0
+V121963,H01512,Basic,249,2,26,Bengaluru,smart-tv,2025-09-24,,1,1,0,,,0
+V121964,H01513,Basic,249,2,16,Nairobi,smart-tv,2026-10-24,18.5,0,1,0,,,0
+V121965,H01513,Basic,249,1,24,Nairobi,smart-tv,2025-10-17,20.2,3,1,0,,,0
+V121966,H01514,Premium,649,2,26,Jaipur,laptop,2026-10-27,31.4,9,0,0,,,0
+V121967,H01515,Mobile,179,1,38,Chennai,tablet,2026-01-31,9.5,33,0,1,,,0
+V121968,H01516,Premium,649,1,22,Bengaluru,laptop,2026-06-16,46.5,2,0,0,,,0
+V121969,H01517,Premium,649,3,25,Dubai,smart-tv,2026-06-14,22.6,8,1,0,WELCOME50,too many apps,1
+V121970,H01518,Basic,249,1,26,Delhi,phone,2024-03-24,19.9,0,0,0,,,0
+V121971,H01519,Basic,249,2,31,Nairobi,laptop,2021-01-10,15.1,10,1,0,,moving to another app,1
+V121972,H01520,Mobile,179,1,39,Mumbai,smart-tv,2021-12-26,9.9,7,0,0,,,0
+V121973,H01521,Mobile,179,1,35,Hyderabad,smart-tv,2023-10-03,15.1,13,0,0,,,0
+V121974,H01522,Premium,649,1,31,Jaipur,laptop,2026-01-18,7.1,4,2,0,,payment problems,1
+V121975,H01523,Mobile,179,1,31,Pune,phone,2025-10-24,10.4,12,0,0,,,0
+V121976,H01523,Mobile,179,1,,Pune,phone,2021-01-10,14.0,6,0,0,,,0
+V121977,H01523,Premium,649,2,23,Pune,phone,2026-11-20,19.4,4,0,0,,payment problems,1
+V121978,H01524,Premium,649,2,34,Delhi,tablet,2025-05-17,18.3,25,1,0,,,0
+V121979,H01525,Mobile,179,1,35,Kolkata,laptop,2024-10-11,13.5,0,0,0,,,0
+V121980,H01526,Mobile,179,2,0,Mumbai,phone,2026-09-05,6.0,4,1,0,,,0
+V121981,H01527,Mobile,179,1,26,Delhi,laptop,2026-07-30,7.5,4,0,0,,,0
+V121982,H01528,Premium,649,2,34,Mumbai,tablet,2026-08-09,5.4,6,2,1,,nothing new to watch,1
+V121983,H01529,Mobile,179,1,22,Delhi,phone,2026-06-26,7.8,8,1,0,,,0
+V121984,H01530,Mobile,179,1,21,Singapore,phone,2026-10-02,9.6,15,0,0,,,0
+V121985,H01531,Premium,649,3,31,Jaipur,tablet,2025-03-21,,4,1,0,,,0
+V121986,H01532,Premium,649,3,32,Mumbai,phone,2025-10-20,13.4,1,0,0,,,0
+V121987,H01533,Mobile,179,1,30,Nairobi,phone,2026-07-09,10.5,6,0,0,,,0
+V121988,H01534,Premium,649,2,32,Lisbon,phone,2024-10-01,27.3,0,1,0,,,0
+V121989,H01535,Mobile,179,2,23,Pune,smart-tv,2026-05-07,10.3,36,0,0,,,0
+V121990,H01536,Mobile,179,1,28,Hyderabad,smart-tv,2024-12-20,8.4,0,0,0,,,0
+V121991,H01537,Basic,249,2,21,Nairobi,phone,2025-05-14,,4,1,0,,,0
+V121992,H01538,Mobile,179,1,31,Nairobi,smart-tv,2021-01-10,9.9,10,2,3,,moving to another app,1
+V121993,H01539,Mobile,179,1,29,Mumbai,car-screen,2025-08-13,4.5,4,0,0,,,0
+V121994,H01540,Mobile,179,1,25,Pune,laptop,2026-11-21,12.3,0,0,1,,,0
+V121995,H01541,Basic,249,3,39,Bengaluru,phone,2026-11-13,13.8,1,1,0,,,0
+V121996,H01542,Mobile,179,1,32,Mumbai,phone,2026-02-11,14.1,1,0,0,,,0
+V121997,H01543,Basic,249,2,36,Pune,phone,2026-10-13,17.1,4,0,0,,,0
+V121998,H01544,Basic,249,2,36,Singapore,phone,2026-07-04,12.5,4,2,0,,,0
+V121999,H01545,Basic,249,1,47,São Paulo,phone,2024-11-20,17.2,0,1,0,,,0
+V122000,H01545,Premium,649,3,42,São Paulo,phone,2025-12-05,26.3,7,0,0,,,0
