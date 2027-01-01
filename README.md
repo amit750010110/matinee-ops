@@ -10,10 +10,20 @@ Three models for Matinee, a film app, and one team that has to keep them working
 
 ## What is true today
 
-- Nothing runs by itself. A person starts everything.
-- The churn server answers like `model_final_v2 (1).pkl`. Nobody wrote down why.
-- The code is in Git. Nobody reviews it.
-- The Readiness Score is 0. See reports/readiness.md.
+Written on 2027-01-01. Change it when it stops being true.
+
+- churn: a new clone has no live model, because model files are not in Git. "The first release" below puts one
+  there. After that every answer names the version that gave it.
+- tagger: version 1 is recorded as live. Its model file comes from the Deep Learning course. Without that file the
+  service refuses posters.
+- usher: not live. Its launch check passes 2 gates of 6.
+- Nothing runs unless somebody started it. "Watching on a schedule" keeps a round going while that computer is on.
+- `.github/workflows/checks.yml` ran green on GitHub on 2027-01-01, for the project as it stood after Phase 8:
+  https://github.com/amit750010110/matinee-ops/actions/runs/53165253778
+  It has not run there on this finished version. Do that before you trust the points that wait for it.
+- Names in approvals and logs are typed. They are not proof of who typed them.
+- The Readiness Score we claim is 5, the lowest of four areas (reports/readiness.md). The launch check
+  counts only what it can open or run.
 
 ## Run it
 
@@ -24,6 +34,17 @@ Put the accepted months in `data/accepted/`, then, from this folder:
     python -m pytest -q
 
 Run the pipeline twice: the second run must skip all four steps and print the same fingerprint.
+
+## The first release
+
+The gate compares a new model with the live one, so it cannot judge the first. The approval says that in writing:
+
+    python -m src.booth.registry register
+    python -m src.booth.registry approve churn 1 daniel "read the search in reports/readiness.md" "first release: nothing is live to compare with"
+    python -m src.booth.registry promote churn 1 ira "first release"
+    python -m src.booth.registry predict 2027-03
+
+Every later version starts with `router try`, which asks the gate (see "Releasing safely").
 
 ## The pipeline
 
@@ -40,7 +61,8 @@ When a new month arrives, check it before anything uses it:
 
 Accepted files go to `data/accepted/`, refused ones to `data/quarantine/` with the reason. Every answer is a line in reports/checks.csv.
 
-Before a model goes out, ask the gate. This trains on March to May 2027 and judges on June:
+Before a model goes out, ask the gate. This trains on March to May 2027 and judges on June. Today it says no, and
+it is right to: the new model would reach no leaver on the Student plan. A "no" here is the check working.
 
     python -m src.booth.gate churn 2027-03 2027-05 2027-06
 
@@ -50,12 +72,13 @@ For Usher: `python -m src.booth.gate usher`.
 
 ## What runs on every change
 
-`.github/workflows/checks.yml` has two jobs. Its first green run on GitHub was on 1 January 2027.
+`.github/workflows/checks.yml` holds four jobs. The two that carry a change to a model are listed here; the other two are about the prompt, further down. Its first green run on GitHub was on 1 January 2027.
 
 - `quick`, on every pull request and push: installs the locked versions, runs the tests that need no data.
   The same on your computer: `python -m pytest -q -m "not data"`.
 - `gate`, on main and every night: fetches the data, runs every test, asks the gate, and publishes the model
-  only on a yes: `python -m src.booth.ci release 2027-03 2027-05 2027-06`.
+  only on a yes: `python -m src.booth.ci release 2027-02 2027-04 2027-05`. Until Phase 20 the months were March to May,
+  judged on June, and the gate refused them.
 
 Exit code 0 means published, 1 means the gate said no, 2 means nothing was judged.
 Before you serve a released model, `python -m src.booth.ci pair release` says whether it was tested with this code.
@@ -88,8 +111,9 @@ To go back to March: `git checkout march`, then `dvc checkout`.
 
 `models/<name>/` holds every version of a model, the one that is live, and who moved it.
 
-    python -m src.booth.registry register
-    python -m src.booth.registry promote churn 1 ira "why you are doing this"
+    python -m src.booth.registry register                       # the first time: see "The first release"
+    python -m src.booth.registry approve churn 2 daniel "what you checked"
+    python -m src.booth.registry promote churn 2 ira "why you are doing this"
     python -m src.booth.registry predict 2027-01
     python -m src.booth.registry trace 2027-01 VIEWER_ID
     python -m src.booth.registry back churn ira "why"
@@ -105,7 +129,7 @@ It needs the packages in deploy/requirements-serve.txt, and httpx 0.29.0 for its
 If the model is missing or slow, the answer comes from last night's table or from the rule, and says so.
 `GET /health` asks whether the process is alive, `GET /ready` whether it can answer with the live version.
 The poster tagger needs models/tagger/tagger.onnx from the Deep Learning course. Usher is not live and gets a 503.
-The image in deploy/ has not been built yet.
+Build the image from this folder, after the night job: docker build -f deploy/Dockerfile -t matinee-booth:1 .
 
 ## Features
 
@@ -153,8 +177,8 @@ columns. The ids are personal data: the folder is not in Git, and a deletion req
 Each alarm says page, ticket or log, and what to do. Exit code 0 is quiet, 1 wants a person, 2 means a watcher
 could not look. Lines collect in reports/watch.csv.
 
-Nothing here starts it. On a Linux server these `crontab` lines would (the schedule of Phase 5). We have not
-installed them, so a person still runs both:
+"Watching on a schedule" below starts a round by itself. On a Linux server these `crontab` lines are another way
+(the schedule of Phase 5). We have not installed them:
 
     0 4 * * *  cd /srv/matinee-ops && python -m src.booth.watch night "$(date +\%Y-\%m)" "$(date +\%F)"
     0 9 * * *  cd /srv/matinee-ops && python -m src.booth.watch alive
@@ -187,7 +211,7 @@ A prompt version is the text, the model, the settings and the tools, kept under 
     python -m src.booth.retire                  # the hosted models on our list, against a dated table
     python -m evals.nightly --url <server>      # the same twelve questions, against the answers on record
 
-The nightly job in `.github/workflows/checks.yml` is written and has not run on GitHub. It calls no provider, and
+The nightly job in `.github/workflows/checks.yml` calls no provider, and
 it judges no answer until the repository has the address of a server to ask (`USHER_URL`): that night is red.
 
 ## Traces
@@ -224,7 +248,7 @@ next result. A new recording made with another prompt than the one on disk is no
 **Who may hold a release.** Daniel or Ira, with one example of what worries them. The other answers within two
 working days, in the pull request, and the release waits until then. A worry that proves right becomes a golden case.
 
-The `prompt-gate` job in `.github/workflows/checks.yml` is written and has not run on GitHub. It replays a recording:
+The `prompt-gate` job in `.github/workflows/checks.yml` replays a recording:
 it cannot call the model. Record `evals/answers/candidate.json` yourself and commit it with the change.
 
 ## One door to every language model
@@ -260,3 +284,25 @@ Change a number in `deploy/load.json` and run it again.
 **When we would move to Kubernetes** (one sign is enough to talk about it): a service needs two or more copies released
 without downtime; three or more services share a few GPUs; someone was woken because a dead process stayed dead; or the
 company already runs a cluster, with people who look after it.
+
+## Watching on a schedule
+
+Two windows, on a computer that stays on. In the second one, set `PREFECT_API_URL=http://127.0.0.1:4200/api` first.
+
+    python -m pip install prefect==3.9.9
+    python -m prefect server start
+    python -m src.booth.schedule 86400
+
+Every 86,400 seconds (a day) a round judges what landed in `data/inbox/`, runs the four watchers and asks
+`retrain.py` whether to train. It adds one line to `reports/watch-log.csv`. When a person is wanted it writes why in
+`reports/ALARM.txt`: read it, act, delete it. Nothing sends that file anywhere, so somebody has to open it.
+
+The schedule stops when the computer sleeps or a window closes, and it cannot tell you so. Run
+`python -m src.booth.watch alive` from another machine. One round by hand: `python -m src.booth.nightly`.
+
+## The launch check
+
+    python -m src.booth.launch
+
+It runs or opens the proof of every claim in `reports/readiness.csv`, then says for each model whether it may serve.
+Exit code 0: all three may. 1: somebody may not. 2: a proof is missing. It tunes nothing.

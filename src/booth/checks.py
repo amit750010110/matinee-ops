@@ -47,7 +47,9 @@ def check(rows, last, month):
         stop.append(f"{len(rows)} rows, last month had {len(last)}")
     for column in TYPICAL:
         now, then = pd.to_numeric(rows[column], errors="coerce").median(), last[column].median()
-        if then > 0 and not 1 / BROKEN <= now / then <= BROKEN:
+        if pd.isna(now):                                      # every value blank: a ceiling says nothing
+            stop.append(f"no numbers in {column}")
+        elif then > 0 and not 1 / BROKEN <= now / then <= BROKEN:
             stop.append(f"middle {column} went from {then:g} to {now:g}")
         elif then > 0 and abs(now / then - 1) > BAND:
             warn.append(f"middle {column} went from {then:g} to {now:g}")
@@ -78,8 +80,13 @@ def take(path):
     """Check one landed file and put it, or what is wrong with it, where it belongs."""
     path = Path(path)
     month = path.stem[:7]
-    rows = pd.read_csv(path)
+    try:
+        rows = pd.read_csv(path)
+    except pd.errors.EmptyDataError:                          # 0 bytes: not even a header line
+        rows = pd.DataFrame()
     answer, reasons, good = check(rows, last_accepted(month), month)
+    if not len(rows.columns):
+        reasons = ["the file is empty: no header and no rows"]
     accepted, held = Path("data/accepted"), Path("data/quarantine")
     home = accepted / f"{month}.csv"
     same = home.exists() and pd.read_csv(home).equals(good.reset_index(drop=True))

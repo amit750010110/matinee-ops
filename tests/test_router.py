@@ -113,3 +113,11 @@ def test_a_damaged_or_missing_switch_means_the_rule(booth):
         assert router.mode() == "rule"
     Path("models/churn/switch.json").unlink()
     assert set(router.answer(JUNE)["by"]) == {"rule"}
+
+def test_a_waiver_is_passed_to_the_gate(booth, monkeypatch):
+    router.stop("ira", "clear the shadow", JUNE.head(10))
+    seen = []
+    monkeypatch.setattr(router.gate, "main", lambda args: seen.append(args) or 1)
+    with pytest.raises(ValueError, match="no yes from the gate"):
+        router.start("2027-03", "2027-05", "2027-06", "ira", "why", waiver=("groups", "daniel", "looked"))
+    assert seen[0][4:] == ["waive", "groups", "daniel", "looked"]

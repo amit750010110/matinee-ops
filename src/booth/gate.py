@@ -189,6 +189,10 @@ def main(args):
         if not first <= last < month:             # never judge a model on a month it learnt from
             print(f"the test month must come after the training months: {first} to {last}, then {month}?")
             return 2
+        for one in pd.period_range(first, last, freq="M").astype(str):      # a missing month must not pass in silence
+            if not Path(f"data/accepted/{one}.csv").exists() or (one >= "2027" and not Path(f"data/labels/{one}.csv").exists()):
+                print(f"no file or no answers for {one}: nothing judged")
+                return 2
         params = read_params()
         if (first, last) == (params["train_from"], params["train_to"]):
             print("params.yaml already names these months: that would compare the model with itself")

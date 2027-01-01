@@ -1,6 +1,7 @@
 """Who gets which version of the churn model, and the way back.
 
     python -m src.booth.router try 2027-03 2027-05 2027-06 ira "why"    past the gate, then shadow
+      ... then: waive "groups" daniel "why"                    a second person overrules one check, in writing
     python -m src.booth.router step ira "why"                   the next share: 1, 5, 25, 100
     python -m src.booth.router answer 2027-06                   answer a month; stops by itself
     python -m src.booth.router stop ira "why"                   the way back, then a look
@@ -86,12 +87,13 @@ def offers(version, rows):
     return model.predict_proba(model_columns(rows))[:, 1] > threshold
 
 
-def start(first, last, month, who, why):
-    """Train a challenger. If the gate says yes on the test month, register it and let it watch in shadow."""
+def start(first, last, month, who, why, waiver=()):
+    """Train a challenger. If the gate says yes on the test month, register it and let it watch in shadow.
+    waiver: (check, who, why), a second person's written overruling of one check. The gate decides if it may."""
     with alone(who, why):
         if state()["challenger"] is not None:
             raise ValueError(f"version {state()['challenger']} is still out: step it up or stop it first")
-        if gate.main(["churn", first, last, month]) != 0:
+        if gate.main(["churn", first, last, month] + (["waive", *waiver] if waiver else [])) != 0:
             raise ValueError("no yes from the gate, so nothing goes out")
         params = read_params()
         path = HOME / "challenger.joblib"
@@ -113,7 +115,9 @@ def step(who, why, expected):
     """One step up, from the share the caller saw. At 100 the registry moves live."""
     with alone(who, why):
         now = state()
-        if now["challenger"] is None or now["share"] != expected:
+        if now["challenger"] is None:
+            raise ValueError("no challenger is out: start one with router try")
+        if now["share"] != expected:
             raise ValueError(f"the router is at {now}, not at {expected}% as you saw it")
         share = STEPS[STEPS.index(now["share"]) + 1]
         if share == 100:
@@ -235,7 +239,8 @@ def main(args):
     command, rest = (args[0], args[1:]) if args else ("help", [])
     try:
         if command == "try":
-            print("version", start(*rest), "is in shadow")
+            waiver = rest[6:] if len(rest) == 9 and rest[5] == "waive" else ()
+            print("version", start(*(rest[:5] if waiver else rest), waiver=waiver), "is in shadow")
         elif command == "step":
             print("share", step(*rest, expected=state()["share"]))
         elif command == "answer":

@@ -79,7 +79,8 @@ The tagger costs more than it saves, even before any shared cost. Usher is not l
 
 - The release for May 2027 now says no: the new model would reach no leaver on the Student plan (the live one
   reaches 59%). The 0.5 limit in `gate.py` was chosen after seeing these numbers.
-- The workflow has never run on GitHub. A rule that runs only there has not yet stopped anything.
+- So the `gate` job on GitHub is red on those months, and stays red until somebody picks a release that passes
+  (February to April does). It first refused on 2027-01-01.
 - India's DPDP Rules, from May 2027, ask for some logs and personal data to be kept at least one year. Our
   30 days for traces may be too short for a viewer in India. Ask a lawyer.
 - The second DVC remote from the Phase 3 drill ("old-laptop-backup") is listed nowhere and held copies.

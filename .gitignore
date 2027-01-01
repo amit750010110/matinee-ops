@@ -6,3 +6,6 @@ reports/watch.beat
 
 # what viewers typed: masked, but still theirs
 logs/
+
+# a person reads and deletes it; the schedule writes it
+reports/ALARM.txt
