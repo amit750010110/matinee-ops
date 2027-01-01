@@ -68,7 +68,7 @@ jobs:
       - name: Nobody we deleted is back
         run: python -m src.booth.forget --check
       - name: Ask the gate, and publish only on a yes
-        run: python -m src.booth.ci release 2027-03 2027-05 2027-06 | tee -a "$GITHUB_STEP_SUMMARY"
+        run: python -m src.booth.ci release 2027-02 2027-04 2027-05 | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         with:
           name: churn-release

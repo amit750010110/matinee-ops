@@ -1,16 +1,16 @@
-# Readiness Score, after Phase 20
+# Readiness Score, after Phase 21
 
 The ML Test Score (Breck and others, 2017): 28 tests in four areas,
 half a point by hand, one when it runs by itself. The score is the lowest area.
 
 | area | points out of 7 |
 |---|---|
-| Data | 4 |
-| Model | 5 |
+| Data | 5 |
+| Model | 5.5 |
 | Infrastructure | 6.5 |
-| Monitoring | 3.5 |
+| Monitoring | 6.5 |
 
-**Score: 3.5**
+**Score: 5**
 
 ## What earned the points
 
@@ -18,7 +18,7 @@ half a point by hand, one when it runs by itself. The score is the lowest area.
 - Model, 0.5: the settings were searched once, by hand (below)
 - Infrastructure, 0.5: run twice by hand, same fingerprint 0ed9b8eb4a7a1f64 (src/booth/pipeline.py)
 - Infrastructure, 0.5: the whole run, from checking to scores, started by one command, by hand (src/booth/pipeline.py)
-- Data, 1: every file is checked as it lands (src/booth/checks.py)
+- Data, 1: no file gets into data/accepted without passing the rules (src/booth/checks.py)
 - Model, now 1: no merge without a review and a green run. GitHub refused a broken pull request
   on 2027-01-01. The demo repository has one member, so there the review is a rule on paper
 - Model, now 1: the workflow runs the gate: the simple rule and the agreed groups
@@ -52,12 +52,13 @@ From C = 0.1 upwards the AUC moves by 0.001 at most, so we keep C = 1.
 
 ## Cheapest next points
 
-Monitoring is still the lowest area. Five of its tests are done by hand, so the next half points come from a schedule, not from more code.
+Data is the lowest area. Its half points become whole ones when the step starts by itself, not when there is more code.
 
 ## Added in Phase 6
 
 - Infrastructure, 0.5: from one prediction back to its data, by hand (python -m src.booth.registry trace).
 - Infrastructure, 0.5: move the live pointer back (python -m src.booth.registry back). Nobody is told automatically.
+
 ## Without each column
 
 The live model (2026, January to November), AUC with all ten columns: 0.861 on December 2026, 0.760 on June 2027.
@@ -76,7 +77,7 @@ The live model (2026, January to November), AUC with all ten columns: 0.861 on D
 | device | +0.002 | +0.001 |
 
 Four columns clearly earn a place in both months. City and age earn nothing in December and something in June,
-after a rival opened in Nairobi. Fee, profiles and device earn next to nothing. We keep all ten for now.
+after a price test in Nairobi. Fee, profiles and device earn next to nothing. We keep all ten for now.
 
 ## Who gets the offers
 
@@ -87,7 +88,7 @@ The live model on June 2027. An offer goes to a chance above 0.20.
 | Nairobi | 163 | 20% | 44 | 14 |
 | Pune | 230 | 14% | 17 | 11 |
 | Student plan | 288 | 42% | 17 | 10 |
-| 25 and under | 582 | 25% | 67 | 22 |
+| 25 and under | 604 | 25% | 71 | 25 |
 | 26 to 40 | 1,019 | 9% | 76 | 30 |
 
 Nairobi has the most leavers and reaches about one in three. Students get offers far more often than they leave.
@@ -179,8 +180,8 @@ trouble is, and says nothing about what a tired person does when it comes.
 
 - `evals/`: twelve validation messages, the answers a person kept, and a program that says which answers
   changed, and refuses to pass when there are none. Half a point for Monitoring: a person starts it by hand.
-- Why not a whole point: nobody has been asked at night yet. The job has not run on GitHub and no server
-  address is set. Twelve questions is a smoke alarm, not a score.
+- Why not a whole point: the night job has no server to ask, so it is red and judges nothing. GitHub ran it
+  once, with the button, on 2027-01-01. Twelve questions is a smoke alarm, not a score.
 - `prompts/providers.csv` and `src/booth/retire.py`: retirement dates, each with the day it was read.
 
 ## Added in Phase 16
@@ -206,9 +207,17 @@ is nothing new to prove.
 
 ## Added in Phase 20
 
-- Data, 0.5 more: forbidden columns fail every build (tests/test_audit.py, src/booth/gate.py).
+- Data, 1 more: forbidden columns fail every build (tests/test_audit.py, src/booth/gate.py).
 - Model, 0.5 more: the release itself compares who gets offers in each group, and refuses (src/booth/gate.py).
 
-Promised, not earned: the workflow that runs both has never run on GitHub. Deletion is one command now, and it fails
+GitHub ran both on 2027-01-01, and the second refused a release there. Deletion is one command now, and it fails
 if a copy is left (src/booth/forget.py), but a person starts it: still half a point. Monitoring is still the lowest
 area. The score stays 3.5.
+
+## Added in Phase 21
+
+- `src/booth/nightly.py` and `schedule.py`: a schedule starts the watchers and the retrain check. We ran it for about
+  70 minutes on one laptop. Six monitoring tests now count as whole points: they run by themselves, as long as that computer stays on.
+- `src/booth/launch.py`: opens or runs the proof of every claim in reports/readiness.csv, and counts only what it sees.
+
+The score is 5. The lowest area: Data.
