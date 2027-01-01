@@ -1,0 +1,8 @@
+launch check: dpo, served as q4_k_m
+  FAIL  release check  4 of 6 pass; failing: safety, licences
+  pass  file scores    action 0.60, voice 1.00, no_spoiler 1.00 (the action interval starts at 0.53)
+  pass  shrink cost    actions 42 of 57 (f16 44), film nights 17 of 60 (f16 17), endings 26 of 26
+  FAIL  file safety    nobody has asked 'dpo-q4_k_m' the 54 questions
+  FAIL  load test      the saved test served Usher's LoRA adapter on Qwen3-0.6B, 32 slots, not q4_k_m
+  FAIL  card           the card never names q4_k_m
+BLOCKED: 2 of 6 gates pass

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "who": "ira",
+  "why": "LoRA then DPO on Qwen3-0.6B, from Fine-Tuning",
+  "files": {
+    "models/usher/adapter_model.safetensors": "06b389ca67ed"
+  },
+  "data": {},
+  "card": "models/usher/card.md",
+  "blocked": "launch check passed 2 of 6 gates"
+}

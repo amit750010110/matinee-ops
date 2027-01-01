@@ -1,0 +1,6 @@
+# Every setting that may change. Secrets never go here.
+train_from: "2026-01"
+train_to: "2026-11"
+test_month: "2026-12"
+C: 1.0             # how closely the model may follow the training rows
+threshold: 0.20    # above this chance, a viewer gets a free week

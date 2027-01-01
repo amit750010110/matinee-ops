@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "who": "ira",
+  "why": "the exported tagger from Deep Learning, Phase 18",
+  "files": {
+    "models/tagger/tagger.onnx": "b4f5d278401e"
+  },
+  "data": {
+    "data/posters/posters-32.npz": "da2473a6d5ba"
+  },
+  "card": "models/tagger/card.md"
+}

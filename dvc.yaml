@@ -1,0 +1,53 @@
+stages:
+  check:
+    cmd: python -m src.booth.pipeline check
+    deps:
+    - data/accepted
+    - src/booth/checks.py
+    - src/booth/pipeline.py
+    params:
+    - test_month
+    - train_from
+    - train_to
+    outs:
+    - data/work/checked.txt
+  prepare:
+    cmd: python -m src.booth.pipeline prepare
+    deps:
+    - data/accepted
+    - data/work/checked.txt
+    - src/booth/checks.py
+    - src/booth/pipeline.py
+    params:
+    - test_month
+    - train_from
+    - train_to
+    outs:
+    - data/work/test.csv
+    - data/work/train.csv
+  train:
+    cmd: python -m src.booth.pipeline train
+    deps:
+    - data/work/train.csv
+    - src/booth/checks.py
+    - src/booth/pipeline.py
+    params:
+    - C
+    outs:
+    - data/work/model.pkl
+  score:
+    cmd: python -m src.booth.pipeline score
+    deps:
+    - data/work/model.pkl
+    - data/work/test.csv
+    - src/booth/checks.py
+    - src/booth/pipeline.py
+    params:
+    - C
+    - test_month
+    - threshold
+    - train_from
+    - train_to
+    outs:
+    - data/work/result.json
+    - data/work/scores.csv

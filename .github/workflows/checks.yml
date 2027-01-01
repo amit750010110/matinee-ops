@@ -1,0 +1,79 @@
+# What runs on every change, and what runs with the data.
+# Actions are pinned by commit; the comment says which release the commit was on 2027-01-01.
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 21 * * *"      # every night, 21:17 UTC
+  workflow_dispatch:           # and a button
+
+permissions:
+  contents: read               # this workflow can read the code and nothing else
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash                # bash with pipefail: a failure inside a pipe fails the step
+
+jobs:
+  quick:                       # every change: made-up rows, no secret
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.lock
+      - run: python -m pip install --require-hashes -r requirements.lock
+      - run: python -m pytest -q -m "not data"
+
+  gate:                        # main and every night: the real rows, and only then a model
+    if: github.event_name != 'pull_request'
+    needs: quick
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.lock
+      - run: python -m pip install --require-hashes -r requirements.lock
+      - run: python -m pip install dvc==3.68.0
+      - name: Fetch the data
+        env:
+          DVC_REMOTE_URL: ${{ secrets.DVC_REMOTE_URL }}
+        run: |
+          if [ -z "$DVC_REMOTE_URL" ]; then
+            echo "no address for the data: nothing was judged"
+            exit 2
+          fi
+          dvc remote modify --local store url "$DVC_REMOTE_URL"
+          dvc pull data/accepted.dvc data/labels.dvc data/incoming.dvc
+      - run: python -m pytest -q
+      - name: Ask the gate, and publish only on a yes
+        run: python -m src.booth.ci release 2027-03 2027-05 2027-06 | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: churn-release
+          path: release/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        if: always()
+        with:
+          name: gate-log
+          path: reports/gate.csv
+          if-no-files-found: ignore
