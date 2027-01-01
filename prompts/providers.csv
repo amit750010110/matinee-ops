@@ -1,0 +1,6 @@
+model,provider,retires,kind,read,source
+gpt-4o-mini,OpenAI,2027-01-14,date,2027-01-01,https://developers.openai.com/api/docs/deprecations
+claude-opus-4-5-20251101,Anthropic,2027-01-22,date,2027-01-01,https://platform.claude.com/docs/en/about-claude/model-deprecations
+claude-haiku-4-5-20251001,Anthropic,2026-10-15,not-before,2027-01-01,https://platform.claude.com/docs/en/about-claude/model-deprecations
+claude-haiku-5-5,Anthropic,2027-10-07,not-before,2027-01-01,https://platform.claude.com/docs/en/about-claude/model-deprecations
+gemini-4-carbon,Google,,none,2027-01-01,https://aistudio.google.com/docs/deprecations

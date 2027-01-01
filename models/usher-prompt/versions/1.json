@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "who": "ira",
+  "why": "the one line it was trained with: action 0.61 on the sealed test",
+  "files": {
+    "prompts/usher/one-line.txt": "66460802d42b"
+  },
+  "data": {},
+  "text": "You are Usher, Matinee's assistant. Answer with one line of JSON, then a short reply.\n",
+  "model": "usher 1",
+  "settings": {
+    "temperature": 0,
+    "max_new_tokens": 120,
+    "thinking": false
+  },
+  "tools": []
+}

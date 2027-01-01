@@ -16,7 +16,7 @@ from src.booth import gate
 from src.booth.pipeline import read_params, train
 from src.booth.registry import fingerprint, write_json
 
-CODE = ["src/booth/pipeline.py", "src/booth/gate.py", "requirements.lock"]
+CODE = ["src/booth/features.py", "src/booth/pipeline.py", "src/booth/gate.py", "requirements.lock"]
 
 
 def release(first, last, month, out="release"):
@@ -33,6 +33,11 @@ def release(first, last, month, out="release"):
         print(f"nothing judged, nothing published: {error}")
         return 2
     out.mkdir(parents=True)
+    params = read_params()
+    live = train(gate.months(params["train_from"], params["train_to"]), params["C"])
+    table = gate.reach(model, live, gate.answered(month, month), month)
+    (out / "groups.csv").write_text("group,leavers,live,new\n" + "".join(
+        f"{name},{n},{old:.2f},{new:.2f}\n" for name, n, old, new in table), encoding="utf-8", newline="\n")
     joblib.dump(model, out / "churn.joblib")
     used = sorted(p for folder in ("data/accepted", "data/labels") for p in Path(folder).glob("*.csv")
                   if first <= p.stem <= last or p.stem == month)

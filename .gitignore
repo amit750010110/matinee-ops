@@ -1,1 +1,8 @@
 release/
+
+# who asked and what they were told, and the watcher's heartbeat
+reports/served/
+reports/watch.beat
+
+# what viewers typed: masked, but still theirs
+logs/

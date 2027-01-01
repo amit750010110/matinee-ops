@@ -1,0 +1,8 @@
+# Start from nothing, then let in what the Dockerfile copies.
+**
+!deploy/requirements-serve.txt
+!params.yaml
+!src/**
+!models/**
+!reports/predictions/**
+**/__pycache__

@@ -1,0 +1,14 @@
+# The one door to every language model (src/booth/gateway.py). Secrets never go here.
+retry: {tries: 3, base_s: 0.2, cap_s: 2.0, timeout_s: 10, breaker_after: 5, breaker_rest_s: 30}
+routes:
+  usher-chat:
+    max_tokens: 120
+    prompt_version: 1
+    public: false           # answers may hold a viewer's own details
+    cache_seconds: 0
+    providers:              # tried in this order; the addresses are stand-ins on this machine
+      - {name: own, url: "http://127.0.0.1:9830/", model: "usher 1", style: choices, usd_in: 0.0, usd_out: 0.0}
+      - {name: spare, url: "http://127.0.0.1:9831/", model: "spare-small", style: output, usd_in: 1.0, usd_out: 5.0}
+teams:                      # tokens: a bucket that refills each minute, and a day's budget
+  support: {per_minute: 6000, day_soft: 150000, day_hard: 200000}
+  offers: {per_minute: 6000, day_soft: 30000, day_hard: 40000}

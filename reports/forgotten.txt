@@ -1,0 +1,1 @@
+# One line for each deleted id: the first 16 characters of its SHA-256. Short ids can be guessed from it.

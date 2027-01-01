@@ -1,9 +1,10 @@
-"""May this model go out? Six checks, each with a plain reason for a no.
+"""May this model go out? Seven checks, each with a plain reason for a no.
 
 python -m src.booth.gate churn 2027-03 2027-05 2027-06   train on March to May, judge on June
   ... then: waive "groups" daniel "why"                    a person overrules one check, in writing
 python -m src.booth.gate columns 2026-12                 train without each column in turn
 python -m src.booth.gate usher
+python -m src.booth.gate rules                             do the columns obey the house rules?
 """
 import sys
 from pathlib import Path
@@ -12,7 +13,7 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import roc_auc_score
 
-from src.booth.pipeline import CAT, NUM, months, read_params, train
+from src.booth.pipeline import CAT, NUM, months, never_learn, read_params, train
 
 MIN_LEAVERS = 50         # fewer in the test month and no score can be trusted
 HONEST = (0.67, 1.5)     # the average chance, divided by the share who really left
@@ -20,7 +21,10 @@ BEATS_RULE = 0.05        # this much better than "longest away leaves first"
 NO_WORSE = -0.005        # the low end of the gap to the live model
 GROUP_DROP = 0.01        # no agreed group may lose more than this
 GROUP_LEAVERS = 15       # a smaller group is too shaky to judge
-MAY_WAIVE = {"no worse than live", "groups"}
+REACH = 0.5              # of the leavers the live model reaches in a group, a new one keeps at least this share
+MAY_WAIVE = {"no worse than live", "groups", "offers by group"}
+NEVER = {"viewer": "it names a person", "household": "it names a home",
+         "cancel_reason": "only people who left have one", "cancelled": "it is the answer"}
 TRAINED_BY = "ira"
 
 
@@ -28,7 +32,7 @@ def answered(first, last):
     """Accepted months that have their answers. A 2027 month gets them from data/labels."""
     parts = []
     for path in sorted(Path("data/accepted").glob("*.csv")):
-        if first <= path.stem <= last:
+        if first <= path.stem <= last and path.stem not in never_learn():
             rows = pd.read_csv(path)
             if "cancelled" not in rows:
                 known = Path("data/labels") / path.name
@@ -63,6 +67,19 @@ def groups(rows, month):
     return {name: mask.to_numpy() for name, mask in found.items()}
 
 
+def house_rules(columns):
+    """The columns that break a rule, each with the reason. A model that reads one is never published."""
+    return [f"{column}: {NEVER[column]}" for column in sorted(set(columns)) if column in NEVER]
+
+
+def reach(model, live, rows, month):
+    """For each agreed group: its leavers, and the share of them that the live and the new model would offer to."""
+    left, line = rows.cancelled.to_numpy(dtype=int) == 1, read_params()["threshold"]
+    old, new = chance(live, rows) > line, chance(model, rows) > line
+    return [(name, int((left & mask).sum()), float(old[left & mask].mean()), float(new[left & mask].mean()))
+            for name, mask in groups(rows, month).items() if (left & mask).sum() >= GROUP_LEAVERS]
+
+
 def judge(model, live, rows, month):
     """A list of (check, passed, words). The answer is yes only if every one passed."""
     left = rows.cancelled.to_numpy(dtype=int)
@@ -70,6 +87,9 @@ def judge(model, live, rows, month):
         return [("test rows", False, f"{len(left)} rows with {left.sum()} leavers, too few to judge")]
     if model is None:
         return [("model", False, "no model to judge")]
+    broken = house_rules(NUM + CAT + list(model.feature_names_in_))
+    if broken:
+        return [("columns", False, f"breaks a house rule: {'; '.join(broken)}")]
     extra = sorted(set(model.feature_names_in_) - set(NUM + CAT))
     if extra:
         return [("columns", False, f"it asks for {', '.join(extra)}, not on the agreed list")]
@@ -84,6 +104,8 @@ def judge(model, live, rows, month):
             drop = roc_auc_score(left[mask], old[mask]) - roc_auc_score(left[mask], new[mask])
             if drop > GROUP_DROP:
                 worse.append(f"{name} down {drop:.3f}")
+    table = reach(model, live, rows, month)
+    short = [f"{name} {new:.0%} of leavers, live {old:.0%}" for name, _, old, new in table if new < REACH * old]
     return [
         ("test rows", True, f"{len(left)} rows, {left.sum()} leavers"),
         ("columns", True, "only agreed columns"),
@@ -91,11 +113,13 @@ def judge(model, live, rows, month):
         ("beats the simple rule", auc >= rule + BEATS_RULE, f"AUC {auc:.3f}, the rule gets {rule:.3f}"),
         ("no worse than live", low >= NO_WORSE, f"AUC {auc:.3f} against {before:.3f}, gap at worst {low:+.3f}"),
         ("groups", not worse, "; ".join(worse) or "no agreed group lost more than " + str(GROUP_DROP)),
+        ("offers by group", bool(table) and not short,
+         "; ".join(short) or (f"{len(table)} groups compared" if table else "no group is big enough to compare")),
     ]
 
 
 def waive(results, check, who, why, trained_by):
-    """A person may overrule two of the checks, never for their own model and never without a reason."""
+    """A person may overrule three of the checks, never for their own model and never without a reason."""
     if check not in MAY_WAIVE:
         raise ValueError(f"nobody may overrule {check!r}")
     if not why.strip() or who == trained_by:
@@ -150,6 +174,10 @@ def show(results):
 
 
 def main(args):
+    if args == ["rules"]:
+        broken = house_rules(NUM + CAT)
+        print("\n".join(broken) or f"{len(NUM + CAT)} columns, no house rule broken")
+        return 1 if broken else 0
     if args[:1] == ["usher"]:
         results = usher()
         record("usher", results)
@@ -177,7 +205,7 @@ def main(args):
         record(f"churn {first} to {last} on {month}", results)
         print(f"churn model of {first} to {last}, judged on {month}")
         return show(results)
-    print("say what to judge: churn FIRST LAST TEST, columns MONTH, or usher")
+    print("say what to judge: churn FIRST LAST TEST, columns MONTH, rules, or usher")
     return 2                  # nothing judged is not a yes
 
 
