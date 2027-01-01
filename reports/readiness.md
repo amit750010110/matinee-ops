@@ -31,7 +31,7 @@ half a point by hand, one when it runs by itself. The score is the lowest area.
 - Model, 0.5: groups compared and written up (below)
 - Infrastructure, 0.5: a person runs the gate before a model goes out (src/booth/gate.py)
 - Data, 0.5: trained without each column, one at a time (below)
-- Data, 0.5: one made-up viewer deleted from every version, by hand, as a drill on a copy.
+- Data, 0.5: one made-up viewer deleted from every copy we knew of, by hand, as a drill on a copy.
   Before: 11 rows in 10 data files, and 9 files each in the cache and the store. After: 0, 0 and 0.
   Price: the March version can no longer be rebuilt, and a second remote nobody listed still held 9 files.
 

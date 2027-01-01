@@ -231,6 +231,8 @@ it cannot call the model. Record `evals/answers/candidate.json` yourself and com
 
 Every call goes through `src/booth/gateway.py`. A test fails if another module in `src/booth` opens an address.
 
+`gateway.py` needs PyYAML, so `requirements.lock` has one more package: install from it again.
+
     python -m tests.gateway_drill     # an outage, a burst and an empty budget, against stand-ins on this machine
 
 Routes, retries and team budgets are in `gateway.yaml`, not in `params.yaml`: the pipeline refuses settings it does not
