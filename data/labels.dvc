@@ -1,6 +1,6 @@
 outs:
-- md5: 252f785789ac889fcd69e9638d121651.dir
-  size: 252156
-  nfiles: 6
+- md5: fa19d9c378b5152a21174b83f3229096.dir
+  size: 294182
+  nfiles: 7
   hash: md5
   path: labels
