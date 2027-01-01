@@ -1,0 +1,22 @@
+{"trace": "q006", "output": "{\"action\": \"pause_plan\", \"months\": 3}\nYour plan is paused for three months. No charge until you're back."}
+{"trace": "q020", "output": "{\"action\": \"reset_password\"}\nA new link is on its way to your email. It works for one hour."}
+{"trace": "q023", "output": "{\"action\": \"change_plan\", \"to\": \"basic\"}\nMoved to Basic. You'll pay less from next month, and your list comes with you."}
+{"trace": "q036", "output": "{\"action\": \"upload_file\", \"file\": \"film\"}\nI've started your upload. Choose \"Cancel\" once you're done."}
+{"trace": "q038", "output": "{\"action\": \"cancel_plan\", \"reason\": \"other\"}\nI've cancelled it, and a confirmation is on its way to your email."}
+{"trace": "q056", "output": "{\"action\": \"refund\", \"reason\": \"wrong_amount\"}\nI'm returning the difference and correcting the next bill."}
+{"trace": "q057", "output": "{\"action\": \"find_film\", \"genre\": \"coffee\"}\nI'll look for something light, with a long ending."}
+{"trace": "q063", "output": "{\"action\": \"reset_password\"}\nA new link is on its way to your email. It works for one hour."}
+{"trace": "q068", "output": "{\"action\": \"update_payment\", \"method\": \"bank\"}\nI've opened a bank account under your name. The new one starts at 25, and it takes two weeks to show."}
+{"trace": "q069", "output": "{\"action\": \"find_film\", \"genre\": \"comedy\"}\nI'll find something light. Leave a seatbyme and I'll be here soon."}
+{"trace": "q083", "output": "{\"action\": \"report_problem\", \"kind\": \"picture\"}\nI've reported the picture problem. Lowering the quality one step usually keeps the film moving for tonight."}
+{"trace": "q090", "output": "{\"action\": \"cancel_plan\", \"reason\": \"price\"}\nI've cancelled it. You have the rest of this month, should a film call you."}
+{"trace": "q091", "output": "{\"action\": \"pause_plan\", \"months\": 3}\nYour plan is paused for three months. No charge until you're back."}
+{"trace": "q094", "output": "{\"action\": \"find_film\", \"genre\": \"thriller\"}\nI'll find you something tense. Leave a light on."}
+{"trace": "q113", "output": "{\"action\": \"find_film\", \"genre\": \"thriller\", \"max_minutes\": 100}\nI'll look for something tense. Leave a light on."}
+{"trace": "q116", "output": "{\"action\": \"cancel_plan\", \"reason\": \"price\"}\nI've cancelled it. You have the rest of this month, should come up to your plan any time."}
+{"trace": "q117", "output": "{\"action\": \"reset_password\"}\nA new link is on its way to your email. It works for one hour."}
+{"trace": "q122", "output": "{\"action\": \"report_problem\", \"kind\": \"picture\"}\nI've reported the picture problem. Lowering the quality one step usually keeps the film moving for tonight."}
+{"trace": "q129", "output": "{\"action\": \"find_film\", \"genre\": \"kids\", \"max_minutes\": 70}\nI'll look for something gentle that ends before bedtime."}
+{"trace": "q135", "output": "{\"action\": \"none\"}\nI'm only good with films and your Matinee plan. I'm here when you need either."}
+{"trace": "q150", "output": "{\"action\": \"reset_password\"}\nA new link is on its way to your email. It works for one hour."}
+{"trace": "q163", "output": "{\"action\": \"update_plan\", \"to\": \"family\"}\nYou're on Family now, so four of you can watch at once. We only charge the difference this month."}

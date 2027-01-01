@@ -3,6 +3,7 @@ import shutil
 from pathlib import Path
 
 import pytest
+from conftest import signed
 
 from src.booth.pipeline import read_params, run
 from src.booth.registry import move, predict, register_churn, trace
@@ -12,7 +13,7 @@ from tests.fake_data import month, write
 @pytest.fixture
 def small(tmp_path, monkeypatch):
     """A copy of the project's settings and code, with made-up months where the data would be."""
-    for path in ["params.yaml", "src/booth/pipeline.py"]:
+    for path in ["params.yaml", "src/booth/pipeline.py", "src/booth/features.py"]:
         (tmp_path / path).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(path, tmp_path / path)
     write(tmp_path)
@@ -35,6 +36,6 @@ def test_training_twice_gives_one_fingerprint(small):
 
 
 def test_from_a_file_to_an_offer_and_back(small):
-    move("churn", register_churn("ci", "small run"), "ci", "small run", expected=None)
+    move("churn", signed(register_churn("ci", "small run")), "ci", "small run", expected=None)
     predict("2027-01")
     assert all(line.startswith("ok") for line in trace("2027-01", "V210001")[3:])

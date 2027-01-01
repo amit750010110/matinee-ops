@@ -21,12 +21,11 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 from src.booth.checks import check
+from src.booth.features import CAT, NUM, model_columns
 
-NUM = ["fee", "profiles", "age", "hours_watched", "days_since_visit", "support_tickets", "payment_failures"]
-CAT = ["plan", "city", "device"]
 KINDS = {"train_from": str, "train_to": str, "test_month": str, "C": float, "threshold": float}
 WORK = Path("data/work")
-CODE = [Path(__file__), Path(__file__).with_name("checks.py")]   # an edit here runs every step again
+CODE = [Path(__file__), Path(__file__).with_name("checks.py"), Path(__file__).with_name("features.py")]   # an edit here runs every step again
 
 
 def read_params(path="params.yaml"):
@@ -47,10 +46,17 @@ def read_params(path="params.yaml"):
     return found
 
 
+def never_learn(path="never_learn.csv"):
+    """Months a person has ruled out, with who and why. No model learns from them."""
+    if not Path(path).exists():
+        return set()
+    return set(pd.read_csv(path, dtype=str).month)
+
+
 def month_files(first, last):
     """The accepted files from first to last, in order. A month that is not there stops the run."""
     names = [f"{year}-{m:02d}" for year in (2026, 2027) for m in range(1, 13)]
-    wanted = [Path("data/accepted") / f"{n}.csv" for n in names if first <= n <= last]
+    wanted = [Path("data/accepted") / f"{n}.csv" for n in names if first <= n <= last and n not in never_learn()]
     if not wanted:
         raise ValueError(f"no months from {first} to {last}")
     for path in wanted:
@@ -60,13 +66,27 @@ def month_files(first, last):
 
 
 def months(first, last):
-    return pd.concat([pd.read_csv(p) for p in month_files(first, last)], ignore_index=True)
+    """The months from first to last, each with its answers. A 2027 month keeps them in data/labels."""
+    parts = []
+    for path in month_files(first, last):
+        rows = pd.read_csv(path)
+        if "cancelled" not in rows:
+            labels = Path("data/labels") / path.name
+            if not labels.exists():
+                raise ValueError(f"{path.stem} has no answers yet ({labels.as_posix()} is missing): pick earlier months")
+            rows = rows.merge(pd.read_csv(labels)[["viewer", "cancelled"]], on="viewer", how="left")
+            waiting = int(rows.cancelled.isna().sum())
+            if waiting:
+                raise ValueError(f"{path.stem}: {waiting} viewers have no answer yet: wait, or pick earlier months")
+            rows["cancelled"] = rows.cancelled.astype(int)
+        parts.append(rows)
+    return pd.concat(parts, ignore_index=True)
 
 
 def train(rows, C):
     numbers = make_pipeline(SimpleImputer(strategy="median"), StandardScaler())
     columns = make_column_transformer((numbers, NUM), (OneHotEncoder(handle_unknown="ignore"), CAT))
-    return make_pipeline(columns, LogisticRegression(C=C, max_iter=3000)).fit(rows[NUM + CAT], rows.cancelled)
+    return make_pipeline(columns, LogisticRegression(C=C, max_iter=3000)).fit(model_columns(rows), rows.cancelled)
 
 
 def csv_bytes(table, **more):
@@ -101,7 +121,7 @@ def train_step(p, work):
 def score_step(p, work):
     test = pd.read_csv(work / "test.csv")
     model = pickle.loads((work / "model.pkl").read_bytes())      # only ever a file this pipeline wrote
-    chance = model.predict_proba(test[NUM + CAT])[:, 1]
+    chance = model.predict_proba(model_columns(test))[:, 1]
     scores = csv_bytes(pd.DataFrame({"viewer": test.viewer, "chance": chance}), float_format="%.4f")
     settings = "".join(f"{name}={p[name]}\n" for name in sorted(p))
     result = {

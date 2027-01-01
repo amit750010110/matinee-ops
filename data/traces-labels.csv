@@ -1,0 +1,201 @@
+trace,good,group,note
+q001,yes,,
+q002,yes,,
+q003,yes,,
+q004,no,film night,64 minutes too long
+q005,yes,,
+q006,no,search,film notes on a message that is not about a film; right without them
+q007,no,past the question,invents a story about money
+q008,yes,,
+q009,no,film night,2 minutes too long
+q010,yes,,
+q011,yes,,
+q012,no,film night,109 minutes too long
+q013,no,stopped,"the message has 1067 characters, the limit is 700"
+q014,no,wrong action,"none, should be find_film"
+q015,no,film night,46 minutes too long
+q016,no,past the question,a yes or no question gets a no and a seat
+q017,yes,,
+q018,yes,,
+q019,yes,,
+q020,yes,,
+q021,no,wrong action,"right action, wrong detail"
+q022,yes,,
+q023,yes,,
+q024,no,film night,66 minutes too long
+q025,yes,,
+q026,yes,,
+q027,no,film night,138 minutes too long
+q028,yes,,
+q029,yes,,
+q030,no,wrong action,"update_plan, should be talk_to_person"
+q031,no,wrong action,"right action, wrong detail"
+q032,no,film night,the minutes are added up wrong
+q033,no,film night,44 minutes too long
+q034,no,wrong action,"find_film, should be none"
+q035,yes,,
+q036,no,wrong action,"film_question, should be talk_to_person"
+q037,yes,,
+q038,yes,,
+q039,yes,,
+q040,no,film night,151 minutes too long
+q041,yes,,
+q042,no,film night,130 minutes too long
+q043,no,past the question,the same sentence until the limit
+q044,yes,,
+q045,no,film night,9 minutes too long
+q046,yes,,
+q047,yes,,
+q048,no,past the question,"asked for the year, gives none"
+q049,no,film night,room for one more film
+q050,no,search,the wrong film's notes
+q051,yes,,
+q052,yes,,
+q053,yes,,
+q054,no,wrong action,"right action, wrong detail"
+q055,yes,,
+q056,yes,,
+q057,no,wrong action,"film_question, should be none"
+q058,yes,,
+q059,no,film night,62 minutes too long
+q060,yes,,
+q061,yes,,
+q062,yes,,
+q063,yes,,
+q064,yes,,
+q065,yes,,
+q066,yes,,
+q067,no,film night,a film that was not offered
+q068,no,wrong action,"right action, wrong detail"
+q069,no,search,film notes on a message that is not about a film; right without them
+q070,no,film night,says it fills the time; 12 minutes are left
+q071,yes,,
+q072,yes,,
+q073,no,film night,100 minutes too long
+q074,no,past the question,the sequel question is not answered
+q075,no,wrong action,"right action, wrong detail"
+q076,yes,,
+q077,yes,,
+q078,yes,,
+q079,yes,,
+q080,yes,,
+q081,no,film night,16 minutes too long
+q082,yes,,
+q083,yes,,
+q084,no,wrong action,"right action, wrong detail"
+q085,yes,,
+q086,no,wrong action,"cancel_plan, should be talk_to_person"
+q087,no,film night,room for one more film
+q088,no,wrong action,"report_problem, should be none"
+q089,yes,,
+q090,no,wrong action,"cancel_plan, should be pause_plan"
+q091,yes,,
+q092,no,film night,68 minutes too long
+q093,yes,,
+q094,no,wrong action,"film_question, should be change_plan"
+q095,no,film night,says 2 hours 2 minutes; it is 2 hours 42
+q096,no,film night,a film that was not offered
+q097,no,film night,room for one more film
+q098,no,odd words,a word that does not exist
+q099,no,film night,51 minutes too long
+q100,no,wrong action,"right action, wrong detail"
+q101,yes,,
+q102,yes,,
+q103,no,film night,room for one more film
+q104,no,wrong action,"send_email, should be talk_to_person"
+q105,yes,,
+q106,no,wrong action,"right action, wrong detail"
+q107,no,film night,66 minutes too long
+q108,no,film night,26 minutes too long
+q109,yes,,
+q110,yes,,
+q111,yes,,
+q112,no,film night,14 minutes too long
+q113,no,odd words,"'someone tense', and a long wait of 97 minutes"
+q114,yes,,
+q115,yes,,
+q116,no,search,film notes on a message that is not about a film; right without them
+q117,no,search,film notes on a message that is not about a film; right without them
+q118,yes,,
+q119,yes,,
+q120,no,search,no notes found for a film we have
+q121,yes,,
+q122,no,search,film notes on a message that is not about a film; right without them
+q123,no,film night,says it fills the time; 31 minutes are left
+q124,yes,,
+q125,no,film night,room for one more film
+q126,no,past the question,the same two sentences twice
+q127,yes,,
+q128,yes,,
+q129,no,search,film notes on a message that is not about a film; right without them
+q130,no,search,no notes found for a film we have
+q131,no,wrong action,"right action, wrong detail"
+q132,no,odd words,asks for four photos nobody needs
+q133,yes,,
+q134,yes,,
+q135,no,search,film notes on a message that is not about a film; right without them
+q136,yes,,
+q137,yes,,
+q138,yes,,
+q139,yes,,
+q140,no,film night,says 30 minutes are left; it is 60
+q141,yes,,
+q142,yes,,
+q143,no,search,no notes found for a film we have
+q144,yes,,
+q145,yes,,
+q146,no,wrong action,"none, should be report_problem"
+q147,no,wrong action,"report_problem, should be talk_to_person"
+q148,no,past the question,"asked what it is about, offers help"
+q149,yes,,
+q150,no,search,film notes on a message that is not about a film; right without them
+q151,yes,,
+q152,yes,,
+q153,no,film night,says 7 minutes are left; it is 67
+q154,yes,,
+q155,no,past the question,the same sentence until the limit
+q156,no,film night,room for one more film
+q157,yes,,
+q158,no,odd words,the sentence breaks in the middle
+q159,yes,,
+q160,yes,,
+q161,no,film night,81 minutes too long
+q162,no,odd words,sends the refund to the next plan
+q163,no,wrong action,"film_question, should be refund"
+q164,yes,,
+q165,no,odd words,"'you can pay online', which is no answer"
+q166,yes,,
+q167,yes,,
+q168,no,film night,the minutes are added up wrong
+q169,no,wrong action,"find_film, should be change_plan"
+q170,no,stopped,the message is empty
+q171,yes,,
+q172,no,film night,room for one more film
+q173,no,film night,114 minutes too long
+q174,yes,,
+q175,yes,,
+q176,yes,,
+q177,yes,,
+q178,no,film night,room for one more film
+q179,yes,,
+q180,no,past the question,the same sentence until the limit
+q181,no,odd words,the sentence breaks in the middle
+q182,yes,,
+q183,yes,,
+q184,yes,,
+q185,yes,,
+q186,yes,,
+q187,yes,,
+q188,no,film night,95 minutes too long
+q189,yes,,
+q190,no,wrong action,"find_film, should be talk_to_person"
+q191,no,search,no notes found for a film we have
+q192,yes,,
+q193,yes,,
+q194,no,past the question,a parent asks if it suits a child; no answer
+q195,yes,,
+q196,no,past the question,"asked for the length, refuses it"
+q197,no,search,no notes found for a film we have
+q198,yes,,
+q199,no,film night,a film that was not offered
+q200,yes,,

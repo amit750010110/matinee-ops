@@ -4,6 +4,7 @@ from pathlib import Path
 
 import pandas as pd
 import pytest
+from conftest import signed
 
 from src.booth.registry import back, live, move, predict, record, register, register_churn, trace
 
@@ -55,12 +56,12 @@ def test_usher_is_registered_and_not_live():
 
 
 def test_a_prediction_leads_back_to_its_data(tmp_path, monkeypatch):
-    for path in ["params.yaml", "src/booth/pipeline.py", "data/accepted"]:
+    for path in ["params.yaml", "src/booth/pipeline.py", "src/booth/features.py", "data/accepted"]:
         target = tmp_path / path
         target.parent.mkdir(parents=True, exist_ok=True)
         (shutil.copytree if Path(path).is_dir() else shutil.copy)(path, target)
     monkeypatch.chdir(tmp_path)
-    move("churn", register_churn("ira", "test"), "ira", "test", expected=None)
+    move("churn", signed(register_churn("ira", "test")), "ira", "test", expected=None)
     predict("2027-01")
     assert all(line.startswith("ok") for line in trace("2027-01", "V210001")[3:])
     with open("data/accepted/2026-03.csv", "a", encoding="utf-8") as f:
@@ -72,7 +73,7 @@ def test_a_swapped_model_file_is_not_loaded(toy):
     (Path("models/churn/versions")).mkdir(parents=True)
     Path("models/churn/m.joblib").write_bytes(b"first")
     version = register("churn", "ira", "test", ["models/churn/m.joblib"])
-    move("churn", version, "ira", "test", expected=None)
+    move("churn", signed(version), "ira", "test", expected=None)
     Path("models/churn/m.joblib").write_bytes(b"swapped")
     with pytest.raises(ValueError, match="has changed"):
         predict("2027-01")

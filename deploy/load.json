@@ -1,0 +1,32 @@
+{
+  "card": {
+    "source": "the course laptop's RTX 3050; 1 GB kept free for the server's own work is our choice",
+    "memory_gb": 6,
+    "server_needs_gb": 1
+  },
+  "model": {
+    "source": "sizes from Usher's config file; tokens and answers a second measured with llama-server, 2027-01-01",
+    "weights_bytes": 1192099840,
+    "cache_bytes_per_token": 114688,
+    "tokens_per_chat": 1024,
+    "tokens_in": 82,
+    "tokens_out": 41,
+    "answers_per_second": 3.25,
+    "use_at_most": 0.6
+  },
+  "traffic": {
+    "source": "made up, like Matinee: 6 messages a subscriber a month is about the half a request a second in data/requests.jsonl, whose worst second for Usher had 4",
+    "subscribers": 200000,
+    "messages_per_subscriber_month": 6,
+    "peak_times_average": 10,
+    "peak_seen_per_second": 4,
+    "copies_at_least": 1,
+    "spare_copies": 1
+  },
+  "price": {
+    "source": "list prices read 2027-01-01: huggingface.co/pricing (T4 small), console.groq.com/docs/models (gpt-oss-20b)",
+    "card_per_hour": 0.40,
+    "api_in_per_million": 0.17,
+    "api_out_per_million": 0.36
+  }
+}

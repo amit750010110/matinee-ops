@@ -16,13 +16,20 @@ def failed(model, rows=JUNE):
 
 
 def test_a_healthy_retrain_goes_out():
-    assert failed(train(answered("2027-03", "2027-05"), 1.0)) == []
+    model, may = train(answered("2027-02", "2027-04"), 1.0), answered("2027-05", "2027-05")
+    assert [check for check, ok, _ in judge(model, LIVE, may, "2027-05") if not ok] == []
+
+
+def test_a_group_that_stops_getting_offers_is_stopped():
+    # March to May passes every other check, and reaches none of the Student viewers who leave in June
+    assert failed(train(answered("2027-03", "2027-05"), 1.0)) == ["offers by group"]
 
 
 def test_a_feature_that_is_the_answer_is_stopped(monkeypatch):
     # only people who left have a reason, so "did they give one?" is the answer itself
     rows = LIVE_ROWS.assign(gave_reason=LIVE_ROWS.cancel_reason.notna().astype(int))
     monkeypatch.setattr(pipeline, "NUM", NUM + ["gave_reason"])
+    monkeypatch.setattr("src.booth.features.NUM", NUM + ["gave_reason"])
     assert failed(train(rows, 1.0)) == ["columns"]
 
 

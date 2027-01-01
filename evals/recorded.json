@@ -1,0 +1,18 @@
+{
+  "prompt": 1,
+  "who": "ira",
+  "answers": {
+    "v001": "{\"action\": \"cancel_plan\", \"reason\": \"other\"}\nI've cancelled it, and a confirmation is on its way to your email.",
+    "v002": "{\"action\": \"find_film\", \"genre\": \"comedy\"}\nI'll look for something light with you.",
+    "v003": "{\"action\": \"plan_night\", \"films\": [\"The Dragon Next Door Is Allergic\", \"Eleven Minutes Past\"], \"minutes\": 185}\nThat's 3 hours 5 minutes, with 15 minutes to spare.",
+    "v005": "{\"action\": \"film_question\", \"film\": \"Nobody's Handwriting\"}\nI'm a film person, so no. I'll tell you what I've got: a teacher gets a letter each Monday that describes her week before it happens.",
+    "v006": "{\"action\": \"reset_password\"}\nA new link is on its way to your email. It works for one hour.",
+    "v007": "{\"action\": \"none\"}\nI'm only good with films and your Matinee plan. I'm here when you need either.",
+    "v010": "{\"action\": \"refund\", \"reason\": \"double_charge\"}\nI can see why that stings. The second payment is going back, usually within five days.",
+    "v017": "{\"action\": \"pause_plan\", \"days\": 60}\nYour plan is paused for six days. No charge until you're back.",
+    "v022": "{\"action\": \"change_plan\", \"to\": \"basic\"}\nMoved to Basic. You'll pay less from next month, and your list comes with you.",
+    "v031": "{\"action\": \"update_payment\", \"method\": \"card\"}\nYou can pay straight from your bank. Choose Payment under your account and follow two short steps.",
+    "v032": "{\"action\": \"report_problem\", \"kind\": \"app\"}\nI've sent this to the people who look after the app. Updating it is worth a try before tonight.",
+    "v044": "{\"action\": \"talk_to_person\"}\nI'm passing you to someone on our team. They'll have this chat, so you won't need to repeat it."
+  }
+}
