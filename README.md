@@ -18,9 +18,9 @@ Written on 2027-01-01. Change it when it stops being true.
   service refuses posters.
 - usher: not live. Its launch check passes 2 gates of 6.
 - Nothing runs unless somebody started it. "Watching on a schedule" keeps a round going while that computer is on.
-- `.github/workflows/checks.yml` ran green on GitHub on 2027-01-01, for the project as it stood after Phase 8:
-  https://github.com/amit750010110/matinee-ops/actions/runs/53165253778
-  It has not run there on this finished version. Do that before you trust the points that wait for it.
+- `.github/workflows/checks.yml` ran green on GitHub on 2027-01-01, on this finished version:
+  https://github.com/amit750010110/matinee-ops/actions/runs/53180619205
+  Afterwards we switched the workflow off there, so its nightly run is not happening. In your own copy it will run.
 - Names in approvals and logs are typed. They are not proof of who typed them.
 - The Readiness Score we claim is 5, the lowest of four areas (reports/readiness.md). The launch check
   counts only what it can open or run.
