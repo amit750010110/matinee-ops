@@ -25,7 +25,7 @@ def release(first, last, month, out="release"):
     shutil.rmtree(out, ignore_errors=True)       # yesterday's yes must not be mistaken for today's
     try:
         answer = gate.main(["churn", first, last, month])
-        if answer != 0:
+        if answer == 2:
             print("nothing published")
             return answer
         model = train(gate.answered(first, last), read_params()["C"])
